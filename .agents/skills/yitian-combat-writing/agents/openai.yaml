@@ -1,0 +1,6 @@
+interface:
+  display_name: "倚天·战斗战力"
+  short_description: "规划或创作符合境界、伤势、地形、人数与战术条件的正式战斗"
+  default_prompt: "使用 $yitian-combat-writing 规划或检查当前战斗的胜负逻辑。"
+policy:
+  allow_implicit_invocation: true

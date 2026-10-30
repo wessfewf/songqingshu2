@@ -1,0 +1,6 @@
+interface:
+  display_name: "倚天·正文创作"
+  short_description: "按项目最新状态创作单章正文，并前置检查对白与连续性"
+  default_prompt: "使用 $yitian-chapter-writing 根据当前章纲创作一章待审正文。"
+policy:
+  allow_implicit_invocation: true

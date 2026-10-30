@@ -1,0 +1,6 @@
+interface:
+  display_name: "倚天·剧情规划"
+  short_description: "规划章节或阶段剧情，并检查动机、对手应变与长期因果"
+  default_prompt: "使用 $yitian-plot-planning 为当前需求制定可执行的剧情规划。"
+policy:
+  allow_implicit_invocation: true

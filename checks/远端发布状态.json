@@ -1,0 +1,46 @@
+{
+  "target": "wessfewf/songqingshu2",
+  "required_visibility": "private",
+  "status": "import_pending_verification",
+  "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "remote_commit": null,
+  "account_verified": "wessfewf",
+  "connector": "Chat官方GitHub连接（wessfewf）",
+  "content_source": {
+    "library_id": "libfile_74e3f4abd39c8191b24ac5d15e4f2ae0",
+    "file_id": "file_00000000898082308bb520f1b352e5dc",
+    "export_bytes": 494104,
+    "export_sha256": "acab2e86f946520fa51da6f6bf2032d4a7920f288fb5c1144c087254a83f641f",
+    "source_local_commit": "5d4cfc1830722d16b5a2f08d01860e8ff26b0273",
+    "file_count": 78,
+    "formal_chapters": "01—06 v3",
+    "formal_visible_chars": 13657
+  },
+  "current_execution": {
+    "operator": "Chat",
+    "method": "official GitHub connector",
+    "scope": "首次私有库导入及核验，不含07—14草稿和其他仓库",
+    "stage": "导入后待远端逐文件比对；此记录不代表已验收"
+  },
+  "historical_note": {
+    "prior_status": "waiting_device_authorization",
+    "prior_observations": [
+      "GitHub连接get_profile核实账号wessfewf（ID 289135774）",
+      "目标仓库GET返回404；不能据此区分不存在与连接不可见",
+      "工具目录无创建仓库接口",
+      "gh auth status报告GH_TOKEN无效；排除环境token后没有其他已登录GitHub会话",
+      "环境已实际启动gh auth login --web官方设备流程；本机没有浏览器，正等待用户在GitHub官方设备页授权。尚未生成已登录会话或执行建仓/推送。"
+    ],
+    "prior_next_requirement": "用户以wessfewf完成已启动的GitHub CLI官方设备授权；成功后核实实际账号、同名仓库和private，再创建/推送。若设备码过期须重新启动，不索取token。",
+    "old_codex_closeout": "用户转交Codex最终核实：未发送任何远端写入请求、未push、无不确定执行；原等待设备授权的记录仅属旧执行环境的历史。"
+  },
+  "verification": {
+    "file_count": null,
+    "chapters": null,
+    "all_content_matches": null,
+    "verified_import_commit": null
+  },
+  "remote_commit_note": "remote_commit将记录经核对的完整内容导入提交；如另以新提交写入本发布回执，最新main HEAD将不同，应实时读取GitHub。"
+}

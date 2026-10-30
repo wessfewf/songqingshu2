@@ -1,0 +1,120 @@
+{
+  "source_workspace": "/workspace/scratch/yitian-song-qingshu-rewrite-01-06-20261030",
+  "versions": {
+    "v1": [
+      {
+        "chapter": 1,
+        "file": "第01章_三叔未归.md",
+        "visible_chars": 2251,
+        "sha256": "91733e529a3269d4753a1e0d1fb1d13a4f22ae06b0dde696ab3d507940ffbf57"
+      },
+      {
+        "chapter": 2,
+        "file": "第02章_下山之前.md",
+        "visible_chars": 2340,
+        "sha256": "b666ab9f0cd1dc6a69fbe81fd66d9b324c5e5e543346ffc678ab5419282dda39"
+      },
+      {
+        "chapter": 3,
+        "file": "第03章_六个武当人.md",
+        "visible_chars": 2321,
+        "sha256": "b999120d0e04091c08d79898127bba7f4d3a91c88ca62f686c5acac5bc13ecb2"
+      },
+      {
+        "chapter": 4,
+        "file": "第04章_断指之前.md",
+        "visible_chars": 2317,
+        "sha256": "f07eb8620780da91eb42fc1afd2c6e30032a281045d3db020bc832b35455afb1"
+      },
+      {
+        "chapter": 5,
+        "file": "第05章_先带人回家.md",
+        "visible_chars": 2140,
+        "sha256": "18b13b0ec35b549d8a93f62d5c20236e2848b94242eb34ca73a9aaa4ed371aaa"
+      },
+      {
+        "chapter": 6,
+        "file": "第06章_三叔回山.md",
+        "visible_chars": 2275,
+        "sha256": "e23aa60a4bc622e38a18e2ff190226135df57d01bef6b312b1d8fecd3cfc33c5"
+      }
+    ],
+    "v2": [
+      {
+        "chapter": 1,
+        "file": "第01章_三叔未归.md",
+        "visible_chars": 2251,
+        "sha256": "91733e529a3269d4753a1e0d1fb1d13a4f22ae06b0dde696ab3d507940ffbf57"
+      },
+      {
+        "chapter": 2,
+        "file": "第02章_下山之前.md",
+        "visible_chars": 2340,
+        "sha256": "b666ab9f0cd1dc6a69fbe81fd66d9b324c5e5e543346ffc678ab5419282dda39"
+      },
+      {
+        "chapter": 3,
+        "file": "第03章_六个武当人.md",
+        "visible_chars": 2348,
+        "sha256": "0df71da37de58e3bd428d326d62d4491a79c8201781d9b5b540628c32c693843"
+      },
+      {
+        "chapter": 4,
+        "file": "第04章_断指之前.md",
+        "visible_chars": 2326,
+        "sha256": "42711936231e39caa0f6f250dbcbb3ef44cd5bef9bdd85ef861e1f0e9511320a"
+      },
+      {
+        "chapter": 5,
+        "file": "第05章_先带人回家.md",
+        "visible_chars": 2140,
+        "sha256": "18b13b0ec35b549d8a93f62d5c20236e2848b94242eb34ca73a9aaa4ed371aaa"
+      },
+      {
+        "chapter": 6,
+        "file": "第06章_三叔回山.md",
+        "visible_chars": 2278,
+        "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
+      }
+    ],
+    "v3": [
+      {
+        "chapter": 1,
+        "file": "第01章_三叔未归.md",
+        "visible_chars": 2225,
+        "sha256": "469d40802eb840adc0a38ba19e25e3549174f5a88afa8aed2051e042fb24eb73"
+      },
+      {
+        "chapter": 2,
+        "file": "第02章_下山之前.md",
+        "visible_chars": 2340,
+        "sha256": "b666ab9f0cd1dc6a69fbe81fd66d9b324c5e5e543346ffc678ab5419282dda39"
+      },
+      {
+        "chapter": 3,
+        "file": "第03章_六个武当人.md",
+        "visible_chars": 2348,
+        "sha256": "0df71da37de58e3bd428d326d62d4491a79c8201781d9b5b540628c32c693843"
+      },
+      {
+        "chapter": 4,
+        "file": "第04章_断指之前.md",
+        "visible_chars": 2326,
+        "sha256": "42711936231e39caa0f6f250dbcbb3ef44cd5bef9bdd85ef861e1f0e9511320a"
+      },
+      {
+        "chapter": 5,
+        "file": "第05章_先带人回家.md",
+        "visible_chars": 2140,
+        "sha256": "18b13b0ec35b549d8a93f62d5c20236e2848b94242eb34ca73a9aaa4ed371aaa"
+      },
+      {
+        "chapter": 6,
+        "file": "第06章_三叔回山.md",
+        "visible_chars": 2278,
+        "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
+      }
+    ]
+  },
+  "note": "本地旧版来源校验；v1/v2正文不重复放入当前正文目录，可用逆向补丁从v3还原。"
+}

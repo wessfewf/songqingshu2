@@ -1,0 +1,6 @@
+interface:
+  display_name: "倚天·人物关系"
+  short_description: "按当前阶段规划和检查人际关系、独立立场与感情线推进边界"
+  default_prompt: "使用 $yitian-character-relationship 检查并规划当前人物关系推进。"
+policy:
+  allow_implicit_invocation: true
