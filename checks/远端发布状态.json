@@ -1,12 +1,12 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "import_pending_verification",
+  "status": "published_verified",
   "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
   "verified_visibility": "private",
   "verified_default_branch": "main",
   "base_head": "a173305dfaefdbf4dcaa74cb12a8277e39a4196f",
-  "remote_commit": null,
+  "remote_commit": "8eb59993d67d5f2294b3c14054218ffb7eea3033",
   "authorized_scope": "新07—14 v2正式正文、原始交接历史、独立Work验收、衍生状态；01—06字节不动；15—19仅进度说明",
   "source_checks": {
     "chapters": 8,
@@ -16,5 +16,21 @@
     "independent_review": "v1全文审读加v2八处定点验收通过（据用户交接）"
   },
   "previous_v4_published_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
-  "pending_note": "本记录随内容提交，验收后单独回写确定的真实导入提交SHA与远端检查结果"
+  "pending_note": "本记录随内容提交，验收后单独回写确定的真实导入提交SHA与远端检查结果",
+  "verification": {
+    "chapters": 14,
+    "total_visible_chars": 31140,
+    "file_count": 94,
+    "first_six_chapter_git_blobs_unchanged": true,
+    "new_07_14_git_blobs_verified": true,
+    "all_14_chapter_counts_verified": true,
+    "assembly_blob": "53ba3f4f0ea9c515b5d2d685a3e9c41428c9b97e",
+    "manifest_version": "01—06_v4_07—14_v2",
+    "content_import_commit": "8eb59993d67d5f2294b3c14054218ffb7eea3033",
+    "source_review": "据交接：独立Work先v1全文审读、后v2定点验收通过",
+    "facts_through": "第14章H+3",
+    "next_stage": "15—19定向卡已通过、Codex起草中；无已审定后续正文",
+    "caveat": "发布回执自身提交形成后续新HEAD，按GitHub实际ref核实"
+  },
+  "publication_note": "本记录remote_commit是已实际核验的正文及证据导入提交SHA；最终main HEAD包括其后回执提交。"
 }
