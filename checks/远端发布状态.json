@@ -6,32 +6,33 @@
   "verified_visibility": "private",
   "verified_default_branch": "main",
   "base_head": "a173305dfaefdbf4dcaa74cb12a8277e39a4196f",
-  "remote_commit": "ac987e982eeffcff8728e9704be612c232056c05",
-  "authorized_scope": "用户授权Chat将独立Work审读通过的新15—19 v2正文归档，保持01—14逐字不变及private；未归档20以后。",
+  "remote_commit": "b1b8415bbd4da3f46ce5277a6e1db6e307978f02",
+  "authorized_scope": "新20—24 v2正文，v1全文与v2定点独立验收、原始作者账及必要现行状态；01—19字节不变；25及以后无正式正文；曾被拒施工卡不在本次归档",
   "source_checks": {
     "chapters_added": 5,
-    "chars_added": 13393,
+    "chars_added": 11661,
     "all_chapter_file_hashes_matched": true,
-    "final_total_chars": 44533,
-    "source_combined_sha256": "1d8fac45d0341989f1cc50f1caf27af14bd019d7ed80e3cad22502dbd715e1a1",
-    "author_manifest_sha256": "59c08a59bb6314477878e9ac80a2f81558f69fd6abb52e774d7d9cec1b98ac29",
-    "source_ledger_sha256": "8b801fa039bf6e7fec4cde6693bc4a5c946f0db39babb30b93ec17e49338daf5"
+    "final_total_chars": 56194,
+    "source_combined_sha256": "e189714fdb05384ac94f6f8c6398de6f7970235543a6f21a18b109c82ac32877",
+    "author_manifest_sha256": "a36219b85f743400c10c407d188c97103a81deb1120c34a0c428829867bb33bd",
+    "source_ledger_sha256": "ce892fb6abef39b24fe04e4238865ef27ccac420b4fb5c42b6d2b43151dd12dc"
   },
   "previous_v4_published_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
   "pending_note": "本记录随内容提交，验收后单独回写确定的真实导入提交SHA与远端检查结果",
   "verification": {
-    "chapters": 19,
-    "total_visible_chars": 44533,
-    "file_count": 111,
-    "first_14_chapter_blobs_unchanged": true,
-    "new_15_19_blobs_verified": true,
-    "combined_01_19_titles_contiguous": true,
-    "assembly_blob": "774aa75204bcd5aa4de56a3ee6041b543e549b6c",
-    "manifest_blob": "2632f075f1931d24200f70bb10dde3c70f9fcf3b",
-    "content_import_commit": "ac987e982eeffcff8728e9704be612c232056c05",
-    "source_review": "据用户完整交接：独立Work v1全文审读及v2三处局修定点复核通过",
-    "facts_through": "第19章：归山第五日；海外最后直接镜头H+10",
-    "next_stage": "新20以后无已审定正式正文"
+    "chapters": 24,
+    "total_visible_chars": 56194,
+    "file_count": 122,
+    "first_19_chapter_git_blobs_unchanged": true,
+    "new_20_24_git_blobs_verified": true,
+    "combined_01_24_titles_contiguous": true,
+    "assembly_blob": "ded9fdd871691a1b7a950e2ec9a21c70cd610c95",
+    "manifest_version": "01—06_v4_07—14_v2_15—19_v2_20—24_v2",
+    "content_import_commit": "b1b8415bbd4da3f46ce5277a6e1db6e307978f02",
+    "source_review": "v1全文审稿通过、v2唯一单字定点核验通过（据用户交接）",
+    "facts_through": "第24章婚后有限旁听",
+    "next_stage": "新25及以后没有已审定正式正文",
+    "refused_plan_20_24_not_archived": true
   },
-  "publication_note": "remote_commit是本次正文和状态材料内容提交；main在本回执提交后会再前进一步。旧base_head和previous_v4_published_commit是历史字段，不代表当前main。"
+  "publication_note": "remote_commit为正文和追踪内容导入提交；本回执更新后GitHub最终HEAD将再前进一步。历史base_head等字段不代表当前分支。"
 }
