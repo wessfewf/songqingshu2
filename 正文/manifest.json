@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—06_v4_07—14_v2",
+  "current_version": "01—06_v4_07—14_v2_15—19_v2",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-10-30",
-    "record": "versions/新07—14_v2版本记录.md",
-    "scope": "用户2026-10-30明确授权Chat将已由独立Work验收的07—14 v2八章归档；已归档01—06按v4/v3原文件原样保留，07—14不扩张到未写的15—18正文；不等于用户逐章终审。"
+    "record": "versions/新15—19_v2版本记录.md",
+    "scope": "用户明确授权当前实际Chat将完整新15—19 v2（独立Work已定点验收通过）归档到private wessfewf/songqingshu2，保护01—14正式正文；无新20及以后已审正文。此前01—14及历史版本授权另见其versions记录。本次归档不等于用户逐章终审。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 14,
-  "total_visible_chars": 31140,
+  "last_archived_chapter": 19,
+  "total_visible_chars": 44533,
   "chapters": [
     {
       "number": 1,
@@ -154,11 +154,66 @@
       "sha256": "f2373d62a1ccb915c2254835f007860b9d171c70a5a7b20e3ee1be01dbe661a2",
       "normalized_body_sha256": "b2714d806193c4e575730fca37db074533cbe0cb0fb8d6f601e5599c6dc7c705",
       "source_file_bytes": 7584
+    },
+    {
+      "number": 15,
+      "title": "王盘山之约",
+      "path": "正文/第15章_王盘山之约.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2803,
+      "sha256": "6ec3dd98a350e4d12999d11980f9adb70530916ea73992d05fb857777e1a7454",
+      "normalized_body_sha256": "5e663709c40dc9b51e26eccea8c4825102ec879834096bac34ad42f177710cd5",
+      "source_file_bytes": 8540
+    },
+    {
+      "number": 16,
+      "title": "还有一个人",
+      "path": "正文/第16章_还有一个人.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2539,
+      "sha256": "793b308c7e196a2ee84b31f07f4c1a695721b595c4c38cd271dc3e1eb266def2",
+      "normalized_body_sha256": "92d226cc54b7ac862873954701aa26533f8f79f18d2568caa38af95aa79dade3",
+      "source_file_bytes": 7756
+    },
+    {
+      "number": 17,
+      "title": "送他上岸",
+      "path": "正文/第17章_送他上岸.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2718,
+      "sha256": "4197bba6a3f550d5bacf5cf525ffc984da5bd78e1b0a4ced1262fe217e1470fc",
+      "normalized_body_sha256": "20e433b5b8318095b997664957d2c23506c0a5c5f168c204e8c616153cf1ca27",
+      "source_file_bytes": 8292
+    },
+    {
+      "number": 18,
+      "title": "三叔的证词",
+      "path": "正文/第18章_三叔的证词.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2919,
+      "sha256": "9c19a13a8e858227d26ec9f970335a809eaa9165d3c8e145c17dbd81e618531f",
+      "normalized_body_sha256": "678694ba82b8054998cb799c3a8916949f941c15e80da0b8bd521ceca31e01db",
+      "source_file_bytes": 8904
+    },
+    {
+      "number": 19,
+      "title": "走到窗前",
+      "path": "正文/第19章_走到窗前.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2414,
+      "sha256": "805d70fd6a9cc2ba3272f4273c7db32a5ed9043fc6c5104812d281f66823a658",
+      "normalized_body_sha256": "de29258bc2e07d3ab83313dd673421ad4ebc7c090619bd02778286aeda09a607",
+      "source_file_bytes": 7384
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "2cbd751c0cf015f5539f48d555c73ae1d584c2ec56e7a116c29712e4280e106d"
+    "sha256": "24fc5b59a9906a4751b16015d793d0b7463eb485e0da66161e0525c0973c05fa"
   }
 }
