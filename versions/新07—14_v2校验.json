@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "range": "07—14",
+  "formal_version": "v2",
+  "source_source_manifest": {
+    "path": "versions/新07—14_v2_草稿manifest_历史.json",
+    "bytes": 7477,
+    "sha256": "b79b6a2313d1e71778cd6616b7dccb1abbbc2e68bf42451a404d76ebb7222e82",
+    "historical_status": "待同一Work复核，仅为原导出时刻"
+  },
+  "source_historical_ledger": {
+    "path": "versions/新07—14_v2_历史状态账.txt",
+    "bytes": 16340,
+    "sha256": "57673706517403a93cc1597afd6e50d244cbc055e6f16656f2a48e6d9365a2f8"
+  },
+  "source_v2_combined": {
+    "bytes": 52415,
+    "sha256": "5498588ad212c8232b9fc48c2206406f79cc53527f93d0001c66bb2a9b37d6da",
+    "normalized_body_sha256": "f176fc746c4ca69329a5740b6ffccfe366fc6c93af18e67c28efe6e9abb46c5d"
+  },
+  "v1_to_v2_reconstructed": {
+    "revision_spans": 8,
+    "total_v1": 17174,
+    "total_v2": 17144,
+    "full_v1_packet_original_reported_sha256": "57a20c85b6b83285dbbb925a9b5b811311c876e9bb76d3a84c648fa3a83b7f5c",
+    "patch_path": "versions/新07—14_v1-to-v2.patch",
+    "patch_bytes": 5185,
+    "patch_sha256": "dfb70c8b84fd4c00d8e35a3a521944c367bacada1d965490672b84a7768a8005",
+    "note": "此补丁根据本次正文及八处原文差异重新生成，已在隔离环境正向/逆向git apply；它不是另一机器原始5245字节diff原件。"
+  },
+  "independent_work": {
+    "status": "v2定点验收通过",
+    "scope": "此前v1全文审稿＋v2八处差异及相邻依赖复核",
+    "source": "用户六段交接的实际Work验收文字；非本Chat重新执行独立文学审稿",
+    "report_path": "reviews/新07—14_v2_独立Work验收.md"
+  },
+  "checks": {
+    "chapter_bytes_and_hashes": "8/8 checked locally",
+    "normalized_body_count_and_hashes": "8/8 checked locally",
+    "merge_file_and_normalized_hash": "passed",
+    "old_chapters_01_to_06": "untouched",
+    "reference_repos_and_skill": "read-only",
+    "latest_status": "从历史待验收更新为实际独立Work已通过"
+  },
+  "chapters": [
+    {
+      "number": 7,
+      "title": "余波已起",
+      "visible_chars": 2048,
+      "bytes": 6254,
+      "full_sha256": "76a64cd9af5e1fabc43280464ccef572852754c9e4e5d5ed8274a27381874dc5",
+      "normalized_body_sha256": "33ea5ea014e381b2b2490fdd1fce60e448b3625e54c18149222a0e0a1a5a91c9",
+      "v1_visible_chars": 2048,
+      "delta": 0,
+      "v1_reconstructed_sha256": "76a64cd9af5e1fabc43280464ccef572852754c9e4e5d5ed8274a27381874dc5"
+    },
+    {
+      "number": 8,
+      "title": "龙门血夜",
+      "visible_chars": 2123,
+      "bytes": 6475,
+      "full_sha256": "3ae9b1b3fa54afcab085fb4284f4bb7cafcdb5c98a6406f1a0f0c927ca0ee46f",
+      "normalized_body_sha256": "f7d7d2acd845f506f53fc859af98e7144e75b21683c918fa339773ff0b6e6e7f",
+      "v1_visible_chars": 2091,
+      "delta": 32,
+      "v1_reconstructed_sha256": "ce3e5a6aba7ac25c63557bf586d25901294ec7272f92687ad4df86a72d3441dc"
+    },
+    {
+      "number": 9,
+      "title": "侧厢一战",
+      "visible_chars": 1994,
+      "bytes": 6108,
+      "full_sha256": "f8fffd9e448e5afb21d496f0fd8393a4925cb1f985bf3dfeff85e350f38d22e3",
+      "normalized_body_sha256": "f19ddf49e42eabba78b62f4786f417957dfa003b6ab24ab7c163f6f225c46762",
+      "v1_visible_chars": 2022,
+      "delta": -28,
+      "v1_reconstructed_sha256": "9743ec7787687b1579a8139f81d7241f28ab2c5e5237e73b43bea2e5847f5727"
+    },
+    {
+      "number": 10,
+      "title": "活下来的证人",
+      "visible_chars": 1926,
+      "bytes": 5896,
+      "full_sha256": "b6e5bce20e1d1afd47df20ff4f09a70120436b528c650f1f9cabeceac7d41332",
+      "normalized_body_sha256": "c2f7a58b0812586e28a6da444d6a58a274207937340b9e469b5f2221f683a1bf",
+      "v1_visible_chars": 1943,
+      "delta": -17,
+      "v1_reconstructed_sha256": "a023537ef3592f673014f75b093755b67847cff662cbb9c0b99fc23a150ce837"
+    },
+    {
+      "number": 11,
+      "title": "三枚梅花镖",
+      "visible_chars": 2221,
+      "bytes": 6808,
+      "full_sha256": "4fe2e2ffa90126df2420ead7b9d75cee3291eac8e550ebcd8675613ed6f30302",
+      "normalized_body_sha256": "a21a6018ab542d79378c0d6742632263e4b9162134f071ffc16d3660e9c1afa5",
+      "v1_visible_chars": 2215,
+      "delta": 6,
+      "v1_reconstructed_sha256": "0c2d89d5de96efbe5a26beaa8fa0910da523b18864c07dcce41bc5fb7ba56657"
+    },
+    {
+      "number": 12,
+      "title": "救人与认账",
+      "visible_chars": 2342,
+      "bytes": 7155,
+      "full_sha256": "9307300facfe5d8d78f00e1b592b321154360fd63ee5527aa1b203d93f5f27ee",
+      "normalized_body_sha256": "005fc1ff873e29efd956b650399838d0936c52b433314a855ff3fd730cac2c3c",
+      "v1_visible_chars": 2340,
+      "delta": 2,
+      "v1_reconstructed_sha256": "972927b69370c0b3666596616963de70d49e26e641f51747c0d05c11756e68a4"
+    },
+    {
+      "number": 13,
+      "title": "证词不能断",
+      "visible_chars": 2005,
+      "bytes": 6128,
+      "full_sha256": "85da410f0c1a4711c813f3e0b47ee68190c2f0c8fbcdcac0b0b08db1d3e5dc60",
+      "normalized_body_sha256": "6e0e1b7470e722ded0db1b1d63331b2401ededa54805de5af97f35fd667e7e6b",
+      "v1_visible_chars": 2005,
+      "delta": 0,
+      "v1_reconstructed_sha256": "85da410f0c1a4711c813f3e0b47ee68190c2f0c8fbcdcac0b0b08db1d3e5dc60"
+    },
+    {
+      "number": 14,
+      "title": "第二次灭口",
+      "visible_chars": 2485,
+      "bytes": 7584,
+      "full_sha256": "f2373d62a1ccb915c2254835f007860b9d171c70a5a7b20e3ee1be01dbe661a2",
+      "normalized_body_sha256": "b2714d806193c4e575730fca37db074533cbe0cb0fb8d6f601e5599c6dc7c705",
+      "v1_visible_chars": 2510,
+      "delta": -25,
+      "v1_reconstructed_sha256": "7b2b1d0c4798bb9231fe2dde66418ed5b16ffb97256431d46559aeb50b88a245"
+    }
+  ],
+  "notes": [
+    "原导出包含的其他控制文件如修改记录.json、独立Work前次v1全文报告之原始9092字节文件未随六段传输完整内容，故只保存交接中的出处与已核正文，不伪称原件已归档。",
+    "用户明确后续15—18仅规划进行中，无正文；已发生事实止于H+3。"
+  ]
+}

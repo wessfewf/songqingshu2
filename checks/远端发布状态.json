@@ -1,99 +1,20 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
+  "status": "import_pending_verification",
   "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
   "verified_visibility": "private",
   "verified_default_branch": "main",
-  "remote_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
-  "account_verified": "wessfewf",
-  "connector": "Chat官方GitHub连接（wessfewf）",
-  "content_source": {
-    "library_id": "libfile_74e3f4abd39c8191b24ac5d15e4f2ae0",
-    "file_id": "file_00000000898082308bb520f1b352e5dc",
-    "export_bytes": 494104,
-    "export_sha256": "acab2e86f946520fa51da6f6bf2032d4a7920f288fb5c1144c087254a83f641f",
-    "source_local_commit": "5d4cfc1830722d16b5a2f08d01860e8ff26b0273",
-    "file_count": 78,
-    "formal_chapters": "01—06 v3",
-    "formal_visible_chars": 13657
+  "base_head": "a173305dfaefdbf4dcaa74cb12a8277e39a4196f",
+  "remote_commit": null,
+  "authorized_scope": "新07—14 v2正式正文、原始交接历史、独立Work验收、衍生状态；01—06字节不动；15—19仅进度说明",
+  "source_checks": {
+    "chapters": 8,
+    "chars_added": 17144,
+    "all_chapter_file_hashes_matched": true,
+    "final_total_chars": 31140,
+    "independent_review": "v1全文审读加v2八处定点验收通过（据用户交接）"
   },
-  "current_execution": {
-    "operator": "Chat",
-    "method": "官方GitHub连接",
-    "scope": "2026-10-30第一章v4 r3定点归档；02—06字节不变；不改Skill、源仓、07—14草稿",
-    "stage": "Chat已验证v4内容导入提交、正文与汇编Git blob、manifest、private/main、02—06字节不变以及完整路径；发布回执另形成下一提交"
-  },
-  "historical_note": {
-    "prior_status": "waiting_device_authorization",
-    "prior_observations": [
-      "GitHub连接get_profile核实账号wessfewf（ID 289135774）",
-      "目标仓库GET返回404；不能据此区分不存在与连接不可见",
-      "工具目录无创建仓库接口",
-      "gh auth status报告GH_TOKEN无效；排除环境token后没有其他已登录GitHub会话",
-      "环境已实际启动gh auth login --web官方设备流程；本机没有浏览器，正等待用户在GitHub官方设备页授权。尚未生成已登录会话或执行建仓/推送。"
-    ],
-    "prior_next_requirement": "用户以wessfewf完成已启动的GitHub CLI官方设备授权；成功后核实实际账号、同名仓库和private，再创建/推送。若设备码过期须重新启动，不索取token。",
-    "old_codex_closeout": "用户转交Codex最终核实：未发送任何远端写入请求、未push、无不确定执行；原等待设备授权的记录仅属旧执行环境的历史。"
-  },
-  "verification": {
-    "file_count": 79,
-    "chapters": 6,
-    "total_visible_chars": 13996,
-    "all_content_matches": true,
-    "verified_import_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
-    "private_verified": true,
-    "default_branch": "main",
-    "verified_first_chapter_git_blob": "d1bafa4c6ae0b616fd532af24225690ff5b7aa63",
-    "verified_assembly_git_blob": "9aa4388589682df9fd7a371c163c3e5f89395844",
-    "verified_manifest_git_blob": "ffd76ed3789c1db5c98c63313a6860eaea1749e2",
-    "chapters_02_to_06_git_blobs_unchanged": true,
-    "changed_paths_before_receipt": 22,
-    "limits": "校验包含字节SHA256独立复算、Git blob一致、完整远端树、前后五章blob不变；未执行独立Work文学审稿，07—14未正式归档。"
-  },
-  "remote_commit_note": "remote_commit专指经核对的v4完整内容导入提交；本发布回执是后续独立提交，最新HEAD以GitHub main ref为准；v3历史依据见previous_verified_v3。",
-  "previous_verified_v3": {
-    "published_verified": true,
-    "verified_content_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
-    "verification": {
-      "file_count": 78,
-      "chapters": 6,
-      "total_visible_chars": 13657,
-      "all_content_matches": true,
-      "verified_import_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
-      "verified_tree_sha": "58e8566005eef87b584ed89b6476f9042cbd7de2",
-      "verified_blob_paths": 78,
-      "unchanged_export_files_exact": 59,
-      "revised_status_and_workflow_files": 19,
-      "revised_files_read_back": 19,
-      "source_skill_and_chapter_content_preserved": true,
-      "remote_private_verified": true,
-      "remote_default_branch_verified": "main",
-      "chapter_manifest_and_assembly_verified": true,
-      "reference_repository_unchanged_from_read_only_baseline": "6ac5a6f569b4f2b9be6e1a99c304b081e1ab7585",
-      "limits": "状态回执提交后的main HEAD另行读取，当前回执不含自身提交SHA，避免循环引用；文学审读结论不扩大。"
-    }
-  },
-  "latest_revision": {
-    "archive_batch": "v4",
-    "authoritative_file": "正文/第01章_三叔未归.md",
-    "source": "Codex v4候选r3全文经用户转交；Chat独立复算字节、哈希及r2差异",
-    "chapter_sha256": "90b462026972e651703816d8f3559c541fb153f2db3ec7d45cd0341bd37cebeb",
-    "chapter_visible_chars": 2564,
-    "chapter_bytes": 7838,
-    "r2_candidate_sha256": "04c0129d0897d1c3f36e0e91a6599c4ef5cf40a5fbe4559152be4b26ff9f5b9a",
-    "new_paragraph_visible_chars": 71,
-    "assembly_sha256": "c0a833371a6862dbb725cae57893d2971d2088a28f95a16bef740831cab0bdf8",
-    "combined_visible_chars": 13996,
-    "unchanged_formal_chapters": [
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "chapter_07_to_14": "用户交接有v1草稿，独立Work审稿中；非正式已归档正文",
-    "base_head": "f2e6fc768faa49315180268ac98ee8c707ec5701",
-    "import_commit": "e6e82439250bddf951321a18b315815c4a73ce50"
-  }
+  "previous_v4_published_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
+  "pending_note": "本记录随内容提交，验收后单独回写确定的真实导入提交SHA与远端检查结果"
 }

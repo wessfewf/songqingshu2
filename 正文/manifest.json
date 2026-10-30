@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "v4",
+  "current_version": "01—06_v4_07—14_v2",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-10-30",
-    "record": "versions/首批01—06版本记录.md",
-    "scope": "用户2026-10-30明确指示由实际Chat核验归档新01章v4候选r3（直接说明穿越、主动查讯、系统喜悦、称霸天下私愿）；02—06正文逐字沿用v3，不代表用户逐章终审或07—14草稿已审定。"
+    "record": "versions/新07—14_v2版本记录.md",
+    "scope": "用户2026-10-30明确授权Chat将已由独立Work验收的07—14 v2八章归档；已归档01—06按v4/v3原文件原样保留，07—14不扩张到未写的15—18正文；不等于用户逐章终审。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 6,
-  "total_visible_chars": 13996,
+  "last_archived_chapter": 14,
+  "total_visible_chars": 31140,
   "chapters": [
     {
       "number": 1,
@@ -66,11 +66,99 @@
       "status": "authorized_current",
       "visible_chars": 2278,
       "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
+    },
+    {
+      "number": 7,
+      "title": "余波已起",
+      "path": "正文/第07章_余波已起.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2048,
+      "sha256": "76a64cd9af5e1fabc43280464ccef572852754c9e4e5d5ed8274a27381874dc5",
+      "normalized_body_sha256": "33ea5ea014e381b2b2490fdd1fce60e448b3625e54c18149222a0e0a1a5a91c9",
+      "source_file_bytes": 6254
+    },
+    {
+      "number": 8,
+      "title": "龙门血夜",
+      "path": "正文/第08章_龙门血夜.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2123,
+      "sha256": "3ae9b1b3fa54afcab085fb4284f4bb7cafcdb5c98a6406f1a0f0c927ca0ee46f",
+      "normalized_body_sha256": "f7d7d2acd845f506f53fc859af98e7144e75b21683c918fa339773ff0b6e6e7f",
+      "source_file_bytes": 6475
+    },
+    {
+      "number": 9,
+      "title": "侧厢一战",
+      "path": "正文/第09章_侧厢一战.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 1994,
+      "sha256": "f8fffd9e448e5afb21d496f0fd8393a4925cb1f985bf3dfeff85e350f38d22e3",
+      "normalized_body_sha256": "f19ddf49e42eabba78b62f4786f417957dfa003b6ab24ab7c163f6f225c46762",
+      "source_file_bytes": 6108
+    },
+    {
+      "number": 10,
+      "title": "活下来的证人",
+      "path": "正文/第10章_活下来的证人.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 1926,
+      "sha256": "b6e5bce20e1d1afd47df20ff4f09a70120436b528c650f1f9cabeceac7d41332",
+      "normalized_body_sha256": "c2f7a58b0812586e28a6da444d6a58a274207937340b9e469b5f2221f683a1bf",
+      "source_file_bytes": 5896
+    },
+    {
+      "number": 11,
+      "title": "三枚梅花镖",
+      "path": "正文/第11章_三枚梅花镖.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2221,
+      "sha256": "4fe2e2ffa90126df2420ead7b9d75cee3291eac8e550ebcd8675613ed6f30302",
+      "normalized_body_sha256": "a21a6018ab542d79378c0d6742632263e4b9162134f071ffc16d3660e9c1afa5",
+      "source_file_bytes": 6808
+    },
+    {
+      "number": 12,
+      "title": "救人与认账",
+      "path": "正文/第12章_救人与认账.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2342,
+      "sha256": "9307300facfe5d8d78f00e1b592b321154360fd63ee5527aa1b203d93f5f27ee",
+      "normalized_body_sha256": "005fc1ff873e29efd956b650399838d0936c52b433314a855ff3fd730cac2c3c",
+      "source_file_bytes": 7155
+    },
+    {
+      "number": 13,
+      "title": "证词不能断",
+      "path": "正文/第13章_证词不能断.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2005,
+      "sha256": "85da410f0c1a4711c813f3e0b47ee68190c2f0c8fbcdcac0b0b08db1d3e5dc60",
+      "normalized_body_sha256": "6e0e1b7470e722ded0db1b1d63331b2401ededa54805de5af97f35fd667e7e6b",
+      "source_file_bytes": 6128
+    },
+    {
+      "number": 14,
+      "title": "第二次灭口",
+      "path": "正文/第14章_第二次灭口.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2485,
+      "sha256": "f2373d62a1ccb915c2254835f007860b9d171c70a5a7b20e3ee1be01dbe661a2",
+      "normalized_body_sha256": "b2714d806193c4e575730fca37db074533cbe0cb0fb8d6f601e5599c6dc7c705",
+      "source_file_bytes": 7584
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "c0a833371a6862dbb725cae57893d2971d2088a28f95a16bef740831cab0bdf8"
+    "sha256": "2cbd751c0cf015f5539f48d555c73ae1d584c2ec56e7a116c29712e4280e106d"
   }
 }
