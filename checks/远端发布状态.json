@@ -1,11 +1,11 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "import_pending_verification",
+  "status": "published_verified",
   "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
   "verified_visibility": "private",
   "verified_default_branch": "main",
-  "remote_commit": null,
+  "remote_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
   "account_verified": "wessfewf",
   "connector": "Chat官方GitHub连接（wessfewf）",
   "content_source": {
@@ -22,7 +22,7 @@
     "operator": "Chat",
     "method": "official GitHub connector",
     "scope": "首次私有库导入及核验，不含07—14草稿和其他仓库",
-    "stage": "导入后待远端逐文件比对；此记录不代表已验收"
+    "stage": "已核验导入提交中的78个文件、远端private/main和内容边界；回执提交另行更新"
   },
   "historical_note": {
     "prior_status": "waiting_device_authorization",
@@ -37,10 +37,22 @@
     "old_codex_closeout": "用户转交Codex最终核实：未发送任何远端写入请求、未push、无不确定执行；原等待设备授权的记录仅属旧执行环境的历史。"
   },
   "verification": {
-    "file_count": null,
-    "chapters": null,
-    "all_content_matches": null,
-    "verified_import_commit": null
+    "file_count": 78,
+    "chapters": 6,
+    "total_visible_chars": 13657,
+    "all_content_matches": true,
+    "verified_import_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
+    "verified_tree_sha": "58e8566005eef87b584ed89b6476f9042cbd7de2",
+    "verified_blob_paths": 78,
+    "unchanged_export_files_exact": 59,
+    "revised_status_and_workflow_files": 19,
+    "revised_files_read_back": 19,
+    "source_skill_and_chapter_content_preserved": true,
+    "remote_private_verified": true,
+    "remote_default_branch_verified": "main",
+    "chapter_manifest_and_assembly_verified": true,
+    "reference_repository_unchanged_from_read_only_baseline": "6ac5a6f569b4f2b9be6e1a99c304b081e1ab7585",
+    "limits": "状态回执提交后的main HEAD另行读取，当前回执不含自身提交SHA，避免循环引用；文学审读结论不扩大。"
   },
-  "remote_commit_note": "remote_commit将记录经核对的完整内容导入提交；如另以新提交写入本发布回执，最新main HEAD将不同，应实时读取GitHub。"
+  "remote_commit_note": "remote_commit表示已实际核验的完整内容导入提交；本状态回执形成下一提交，其SHA应以GitHub main HEAD实时读取为准。本地Codex旧SHA不是远端SHA。"
 }
