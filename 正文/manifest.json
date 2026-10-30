@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—06_v4_07—14_v2_15—19_v2",
+  "current_version": "01—06_v4_07—14_v2_15—19_v2_20—24_v2",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-10-30",
-    "record": "versions/新15—19_v2版本记录.md",
-    "scope": "用户明确授权当前实际Chat将完整新15—19 v2（独立Work已定点验收通过）归档到private wessfewf/songqingshu2，保护01—14正式正文；无新20及以后已审正文。此前01—14及历史版本授权另见其versions记录。本次归档不等于用户逐章终审。"
+    "date": "2026-10-31",
+    "record": "versions/新20—24_v2版本记录.md",
+    "scope": "用户授权Chat正式归档20—24五章v2（独立Work已全文审v1且单字局修v2定点验收通过），保护既有正式01—19原字节，20—23不混旧草稿，24仅删‘砚’字；25及以后无已验收正文。曾被安全审核拒绝的20—24规划施工卡仍未归档。本次授权不等于用户逐章终审。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 19,
-  "total_visible_chars": 44533,
+  "last_archived_chapter": 24,
+  "total_visible_chars": 56194,
   "chapters": [
     {
       "number": 1,
@@ -209,11 +209,66 @@
       "sha256": "805d70fd6a9cc2ba3272f4273c7db32a5ed9043fc6c5104812d281f66823a658",
       "normalized_body_sha256": "de29258bc2e07d3ab83313dd673421ad4ebc7c090619bd02778286aeda09a607",
       "source_file_bytes": 7384
+    },
+    {
+      "number": 20,
+      "title": "西入川蜀",
+      "path": "正文/第20章_西入川蜀.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2379,
+      "sha256": "d1be233655db6b02ebe10065bbf46f3ea4ab33af184e66f32a8f6530e6f18795",
+      "normalized_body_sha256": "1959d6e4f8c2bed6db3333599225ac9553536c8ebf3b7d7d12358fd1d28c1a38",
+      "source_file_bytes": 7243
+    },
+    {
+      "number": 21,
+      "title": "大树堡",
+      "path": "正文/第21章_大树堡.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2400,
+      "sha256": "4ed25a5bd2e0b226cdbffa4bf4ce2ef10400c14442ea295b0d15c94a19bb5b81",
+      "normalized_body_sha256": "e02de4953991fb7c1391f084c70b8f799e671bf8e829bb450053acec4d9acd76",
+      "source_file_bytes": 7331
+    },
+    {
+      "number": 22,
+      "title": "同行的日子",
+      "path": "正文/第22章_同行的日子.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2264,
+      "sha256": "7895be2d8bd139f13cd575abf0a5e606bd7548b77d6ef40445f5fef23593a787",
+      "normalized_body_sha256": "337b9b211bc743e978d3cb0deb0113a87ed9b0450de54ee904085d3ad360dbf8",
+      "source_file_bytes": 6917
+    },
+    {
+      "number": 23,
+      "title": "她的婚约",
+      "path": "正文/第23章_她的婚约.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2197,
+      "sha256": "34302c5e33dd4670d58270254936a6c19de13a28c355d29c7a9b94a1a9b84aff",
+      "normalized_body_sha256": "fb3c42ad1f2f238d8f822107b58e103f08a5f29ca8c99ff414395b094ae162c7",
+      "source_file_bytes": 6705
+    },
+    {
+      "number": 24,
+      "title": "成家以后",
+      "path": "正文/第24章_成家以后.md",
+      "version": "v2",
+      "status": "authorized_current",
+      "visible_chars": 2421,
+      "sha256": "7f533a1e1645c774a3d5032bfbe52431524fa6b7bf8fd04a578e3d8afca3a3d4",
+      "normalized_body_sha256": "c6a47a5d4437c4ad1a7fe4e3a2ed90bc0afd660cde43f9f71bb1ec5e489c23d7",
+      "source_file_bytes": 7377
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "24fc5b59a9906a4751b16015d793d0b7463eb485e0da66161e0525c0973c05fa"
+    "sha256": "d22e51ad448753602468b840ea0818c99986c50020352709320131331e196543"
   }
 }
