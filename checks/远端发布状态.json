@@ -1,11 +1,11 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "v4_import_pending_verification",
+  "status": "published_verified",
   "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
   "verified_visibility": "private",
   "verified_default_branch": "main",
-  "remote_commit": null,
+  "remote_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
   "account_verified": "wessfewf",
   "connector": "Chat官方GitHub连接（wessfewf）",
   "content_source": {
@@ -22,7 +22,7 @@
     "operator": "Chat",
     "method": "官方GitHub连接",
     "scope": "2026-10-30第一章v4 r3定点归档；02—06字节不变；不改Skill、源仓、07—14草稿",
-    "stage": "本次提交后须远端校验，并单独提交verified发布回执"
+    "stage": "Chat已验证v4内容导入提交、正文与汇编Git blob、manifest、private/main、02—06字节不变以及完整路径；发布回执另形成下一提交"
   },
   "historical_note": {
     "prior_status": "waiting_device_authorization",
@@ -37,15 +37,21 @@
     "old_codex_closeout": "用户转交Codex最终核实：未发送任何远端写入请求、未push、无不确定执行；原等待设备授权的记录仅属旧执行环境的历史。"
   },
   "verification": {
-    "file_count": null,
+    "file_count": 79,
     "chapters": 6,
     "total_visible_chars": 13996,
-    "all_content_matches": null,
-    "verified_import_commit": null,
-    "private_verified": null,
-    "notes": "待实际GitHub逐项核验后填写，不以本地通过冒充远端发布"
+    "all_content_matches": true,
+    "verified_import_commit": "e6e82439250bddf951321a18b315815c4a73ce50",
+    "private_verified": true,
+    "default_branch": "main",
+    "verified_first_chapter_git_blob": "d1bafa4c6ae0b616fd532af24225690ff5b7aa63",
+    "verified_assembly_git_blob": "9aa4388589682df9fd7a371c163c3e5f89395844",
+    "verified_manifest_git_blob": "ffd76ed3789c1db5c98c63313a6860eaea1749e2",
+    "chapters_02_to_06_git_blobs_unchanged": true,
+    "changed_paths_before_receipt": 22,
+    "limits": "校验包含字节SHA256独立复算、Git blob一致、完整远端树、前后五章blob不变；未执行独立Work文学审稿，07—14未正式归档。"
   },
-  "remote_commit_note": "remote_commit表示本次v4内容导入提交；后续发布回执另有HEAD，以GitHub实际ref为准。原v3导入提交及验收保留在previous_verified_v3中。",
+  "remote_commit_note": "remote_commit专指经核对的v4完整内容导入提交；本发布回执是后续独立提交，最新HEAD以GitHub main ref为准；v3历史依据见previous_verified_v3。",
   "previous_verified_v3": {
     "published_verified": true,
     "verified_content_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
@@ -88,6 +94,6 @@
     ],
     "chapter_07_to_14": "用户交接有v1草稿，独立Work审稿中；非正式已归档正文",
     "base_head": "f2e6fc768faa49315180268ac98ee8c707ec5701",
-    "import_commit": null
+    "import_commit": "e6e82439250bddf951321a18b315815c4a73ce50"
   }
 }
