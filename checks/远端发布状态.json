@@ -1,11 +1,11 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
+  "status": "v4_import_pending_verification",
   "verified_remote_url": "https://github.com/wessfewf/songqingshu2",
   "verified_visibility": "private",
   "verified_default_branch": "main",
-  "remote_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
+  "remote_commit": null,
   "account_verified": "wessfewf",
   "connector": "Chat官方GitHub连接（wessfewf）",
   "content_source": {
@@ -20,9 +20,9 @@
   },
   "current_execution": {
     "operator": "Chat",
-    "method": "official GitHub connector",
-    "scope": "首次私有库导入及核验，不含07—14草稿和其他仓库",
-    "stage": "已核验导入提交中的78个文件、远端private/main和内容边界；回执提交另行更新"
+    "method": "官方GitHub连接",
+    "scope": "2026-10-30第一章v4 r3定点归档；02—06字节不变；不改Skill、源仓、07—14草稿",
+    "stage": "本次提交后须远端校验，并单独提交verified发布回执"
   },
   "historical_note": {
     "prior_status": "waiting_device_authorization",
@@ -37,22 +37,57 @@
     "old_codex_closeout": "用户转交Codex最终核实：未发送任何远端写入请求、未push、无不确定执行；原等待设备授权的记录仅属旧执行环境的历史。"
   },
   "verification": {
-    "file_count": 78,
+    "file_count": null,
     "chapters": 6,
-    "total_visible_chars": 13657,
-    "all_content_matches": true,
-    "verified_import_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
-    "verified_tree_sha": "58e8566005eef87b584ed89b6476f9042cbd7de2",
-    "verified_blob_paths": 78,
-    "unchanged_export_files_exact": 59,
-    "revised_status_and_workflow_files": 19,
-    "revised_files_read_back": 19,
-    "source_skill_and_chapter_content_preserved": true,
-    "remote_private_verified": true,
-    "remote_default_branch_verified": "main",
-    "chapter_manifest_and_assembly_verified": true,
-    "reference_repository_unchanged_from_read_only_baseline": "6ac5a6f569b4f2b9be6e1a99c304b081e1ab7585",
-    "limits": "状态回执提交后的main HEAD另行读取，当前回执不含自身提交SHA，避免循环引用；文学审读结论不扩大。"
+    "total_visible_chars": 13996,
+    "all_content_matches": null,
+    "verified_import_commit": null,
+    "private_verified": null,
+    "notes": "待实际GitHub逐项核验后填写，不以本地通过冒充远端发布"
   },
-  "remote_commit_note": "remote_commit表示已实际核验的完整内容导入提交；本状态回执形成下一提交，其SHA应以GitHub main HEAD实时读取为准。本地Codex旧SHA不是远端SHA。"
+  "remote_commit_note": "remote_commit表示本次v4内容导入提交；后续发布回执另有HEAD，以GitHub实际ref为准。原v3导入提交及验收保留在previous_verified_v3中。",
+  "previous_verified_v3": {
+    "published_verified": true,
+    "verified_content_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
+    "verification": {
+      "file_count": 78,
+      "chapters": 6,
+      "total_visible_chars": 13657,
+      "all_content_matches": true,
+      "verified_import_commit": "562bd1ca95c76a086405b1dd56ea5b4967ee4c3d",
+      "verified_tree_sha": "58e8566005eef87b584ed89b6476f9042cbd7de2",
+      "verified_blob_paths": 78,
+      "unchanged_export_files_exact": 59,
+      "revised_status_and_workflow_files": 19,
+      "revised_files_read_back": 19,
+      "source_skill_and_chapter_content_preserved": true,
+      "remote_private_verified": true,
+      "remote_default_branch_verified": "main",
+      "chapter_manifest_and_assembly_verified": true,
+      "reference_repository_unchanged_from_read_only_baseline": "6ac5a6f569b4f2b9be6e1a99c304b081e1ab7585",
+      "limits": "状态回执提交后的main HEAD另行读取，当前回执不含自身提交SHA，避免循环引用；文学审读结论不扩大。"
+    }
+  },
+  "latest_revision": {
+    "archive_batch": "v4",
+    "authoritative_file": "正文/第01章_三叔未归.md",
+    "source": "Codex v4候选r3全文经用户转交；Chat独立复算字节、哈希及r2差异",
+    "chapter_sha256": "90b462026972e651703816d8f3559c541fb153f2db3ec7d45cd0341bd37cebeb",
+    "chapter_visible_chars": 2564,
+    "chapter_bytes": 7838,
+    "r2_candidate_sha256": "04c0129d0897d1c3f36e0e91a6599c4ef5cf40a5fbe4559152be4b26ff9f5b9a",
+    "new_paragraph_visible_chars": 71,
+    "assembly_sha256": "c0a833371a6862dbb725cae57893d2971d2088a28f95a16bef740831cab0bdf8",
+    "combined_visible_chars": 13996,
+    "unchanged_formal_chapters": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "chapter_07_to_14": "用户交接有v1草稿，独立Work审稿中；非正式已归档正文",
+    "base_head": "f2e6fc768faa49315180268ac98ee8c707ec5701",
+    "import_commit": null
+  }
 }

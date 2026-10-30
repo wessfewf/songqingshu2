@@ -114,7 +114,53 @@
         "visible_chars": 2278,
         "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
       }
+    ],
+    "v4": [
+      {
+        "chapter": 1,
+        "file": "第01章_三叔未归.md",
+        "visible_chars": 2564,
+        "sha256": "90b462026972e651703816d8f3559c541fb153f2db3ec7d45cd0341bd37cebeb"
+      },
+      {
+        "chapter": 2,
+        "file": "第02章_下山之前.md",
+        "visible_chars": 2340,
+        "sha256": "b666ab9f0cd1dc6a69fbe81fd66d9b324c5e5e543346ffc678ab5419282dda39"
+      },
+      {
+        "chapter": 3,
+        "file": "第03章_六个武当人.md",
+        "visible_chars": 2348,
+        "sha256": "0df71da37de58e3bd428d326d62d4491a79c8201781d9b5b540628c32c693843"
+      },
+      {
+        "chapter": 4,
+        "file": "第04章_断指之前.md",
+        "visible_chars": 2326,
+        "sha256": "42711936231e39caa0f6f250dbcbb3ef44cd5bef9bdd85ef861e1f0e9511320a"
+      },
+      {
+        "chapter": 5,
+        "file": "第05章_先带人回家.md",
+        "visible_chars": 2140,
+        "sha256": "18b13b0ec35b549d8a93f62d5c20236e2848b94242eb34ca73a9aaa4ed371aaa"
+      },
+      {
+        "chapter": 6,
+        "file": "第06章_三叔回山.md",
+        "visible_chars": 2278,
+        "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
+      }
     ]
   },
-  "note": "本地旧版来源校验；v1/v2正文不重复放入当前正文目录，可用逆向补丁从v3还原。"
+  "note": "v1/v2/v3为历史版本，v4是本轮仅改第01章的正式归档批次；第02—06章沿用v3原字节。v4 r2为未归档中间候选。v1→v2、v2→v3、v3→v4差异可用对应补丁定点恢复；当前正式版本以manifest为准。",
+  "v4_r2_unarchived_candidate": {
+    "chapter": 1,
+    "sha256": "04c0129d0897d1c3f36e0e91a6599c4ef5cf40a5fbe4559152be4b26ff9f5b9a",
+    "bytes": 7623,
+    "visible_chars": 2493,
+    "status": "候选中间稿，不是正式归档版本",
+    "delta_r2_to_r3": "仅在系统喜悦段后新增71个可见字符的称霸天下志向段，其他正文逐字不变"
+  }
 }

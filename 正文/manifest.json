@@ -2,25 +2,25 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "v3",
+  "current_version": "v4",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-10-30",
     "record": "versions/首批01—06版本记录.md",
-    "scope": "用户本轮授权将当前完成稿新01—06 v3归档；不代表逐章终审或未来自动采用。"
+    "scope": "用户2026-10-30明确指示由实际Chat核验归档新01章v4候选r3（直接说明穿越、主动查讯、系统喜悦、称霸天下私愿）；02—06正文逐字沿用v3，不代表用户逐章终审或07—14草稿已审定。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 6,
-  "total_visible_chars": 13657,
+  "total_visible_chars": 13996,
   "chapters": [
     {
       "number": 1,
       "title": "三叔未归",
       "path": "正文/第01章_三叔未归.md",
-      "version": "v3",
+      "version": "v4",
       "status": "authorized_current",
-      "visible_chars": 2225,
-      "sha256": "469d40802eb840adc0a38ba19e25e3549174f5a88afa8aed2051e042fb24eb73"
+      "visible_chars": 2564,
+      "sha256": "90b462026972e651703816d8f3559c541fb153f2db3ec7d45cd0341bd37cebeb"
     },
     {
       "number": 2,
@@ -71,6 +71,6 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "cec0b951189c099f81f89f8cbb6dd3bcc227260a920a3924c05d4d4bc329a7f0"
+    "sha256": "c0a833371a6862dbb725cae57893d2971d2088a28f95a16bef740831cab0bdf8"
   }
 }
