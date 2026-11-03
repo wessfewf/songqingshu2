@@ -2,125 +2,137 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—06_v4_07—14_v2_15—19_v2_20—24_v2",
+  "current_version": "01—11_2026-11-02作者归档版_12—14_v2_15—19_v2_20—24_v2",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-10-31",
-    "record": "versions/新20—24_v2版本记录.md",
-    "scope": "用户授权Chat正式归档20—24五章v2（独立Work已全文审v1且单字局修v2定点验收通过），保护既有正式01—19原字节，20—23不混旧草稿，24仅删‘砚’字；25及以后无已验收正文。曾被安全审核拒绝的20—24规划施工卡仍未归档。本次授权不等于用户逐章终审。"
+    "date": "2026-11-02",
+    "record": "versions/新01—11_2026-11-02作者归档记录.md",
+    "scope": "用户明确授权以本轮上传完整01—11章替换正式仓库同名章节，旧正文不在现行树中并行保留；12—24正文原字节不变；未授权修改87章以后。此授权不等于逐章终审或独立Work全文审稿。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 24,
-  "total_visible_chars": 56194,
+  "total_visible_chars": 56464,
   "chapters": [
     {
       "number": 1,
       "title": "三叔未归",
       "path": "正文/第01章_三叔未归.md",
-      "version": "v4",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2564,
-      "sha256": "90b462026972e651703816d8f3559c541fb153f2db3ec7d45cd0341bd37cebeb"
+      "visible_chars": 2299,
+      "sha256": "a60ba5324bd9e47e5ff4174f813ba79ebe45e3b5a88462df4efd5f13311e88ce",
+      "source_file_bytes": 7063,
+      "normalized_body_sha256": "e7a4bbf2c8cace8ac1cbb08d01e1386ef06a112a002206f9e012a9bfe519aace"
     },
     {
       "number": 2,
       "title": "下山之前",
       "path": "正文/第02章_下山之前.md",
-      "version": "v3",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2340,
-      "sha256": "b666ab9f0cd1dc6a69fbe81fd66d9b324c5e5e543346ffc678ab5419282dda39"
+      "visible_chars": 2295,
+      "sha256": "33ae658901a23279e8dfece568a70681942865f6413c4e64399462b7f369bb5f",
+      "source_file_bytes": 7039,
+      "normalized_body_sha256": "15ff356e6db5d59448e7a79c3bb36442dd90a7454643905e0ed3d000b610b624"
     },
     {
       "number": 3,
       "title": "六个武当人",
       "path": "正文/第03章_六个武当人.md",
-      "version": "v3",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2348,
-      "sha256": "0df71da37de58e3bd428d326d62d4491a79c8201781d9b5b540628c32c693843"
+      "visible_chars": 2300,
+      "sha256": "1d104f7c79554d364e405e274abce122d6ebd5a00f7ff014976a6df2854a3dd5",
+      "source_file_bytes": 7069,
+      "normalized_body_sha256": "240799255982d0e5d6f9dba1fce3739c55b2dd413e87ea7185222bb5765e6b0a"
     },
     {
       "number": 4,
       "title": "断指之前",
       "path": "正文/第04章_断指之前.md",
-      "version": "v3",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2326,
-      "sha256": "42711936231e39caa0f6f250dbcbb3ef44cd5bef9bdd85ef861e1f0e9511320a"
+      "visible_chars": 2293,
+      "sha256": "83dc83f3adc849fff8ed65a5bc6305a6906f6afbd3c6399094d72582aa210258",
+      "source_file_bytes": 7029,
+      "normalized_body_sha256": "b4209721edbb47d5bcb68476267affade271c1a6a3bf5bb39fd939332f9df81c"
     },
     {
       "number": 5,
       "title": "先带人回家",
       "path": "正文/第05章_先带人回家.md",
-      "version": "v3",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
       "visible_chars": 2140,
-      "sha256": "18b13b0ec35b549d8a93f62d5c20236e2848b94242eb34ca73a9aaa4ed371aaa"
+      "sha256": "47bb6d8c34d0716fa2e5d515059c09074000846fc6f3694fdff9eb3b467539b9",
+      "source_file_bytes": 6569,
+      "normalized_body_sha256": "97352f0512e910039a6c3d96398ee15557a9b49e0598d126ed27fbd5ee9712d9"
     },
     {
       "number": 6,
       "title": "三叔回山",
       "path": "正文/第06章_三叔回山.md",
-      "version": "v3",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2278,
-      "sha256": "55f3a12566d679777c1dd25ad6c4d388d9cf3b624ed181f6fc6fa7ecb85e818f"
+      "visible_chars": 2300,
+      "sha256": "09377d2d33e5a9c4a90c66ac4369b45b1c3028a4ede3efe7509b3938068753f4",
+      "source_file_bytes": 7070,
+      "normalized_body_sha256": "5ef7cfa967773d12a18af35df80b265e954e4b5c07f6c3fcdc752469b693739e"
     },
     {
       "number": 7,
       "title": "余波已起",
       "path": "正文/第07章_余波已起.md",
-      "version": "v2",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2048,
-      "sha256": "76a64cd9af5e1fabc43280464ccef572852754c9e4e5d5ed8274a27381874dc5",
-      "normalized_body_sha256": "33ea5ea014e381b2b2490fdd1fce60e448b3625e54c18149222a0e0a1a5a91c9",
-      "source_file_bytes": 6254
+      "visible_chars": 2249,
+      "sha256": "238a9425ccceff09907376a819e120ae6d4e2aa874b6b20a2fa31f6a1a2c1c6a",
+      "normalized_body_sha256": "d7aa0944c9a0297906131715ce069e9e35fe36fdcc6909c50ea3ad85ad7bac18",
+      "source_file_bytes": 6911
     },
     {
       "number": 8,
       "title": "龙门血夜",
       "path": "正文/第08章_龙门血夜.md",
-      "version": "v2",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2123,
-      "sha256": "3ae9b1b3fa54afcab085fb4284f4bb7cafcdb5c98a6406f1a0f0c927ca0ee46f",
-      "normalized_body_sha256": "f7d7d2acd845f506f53fc859af98e7144e75b21683c918fa339773ff0b6e6e7f",
-      "source_file_bytes": 6475
+      "visible_chars": 2296,
+      "sha256": "da3896cb4438ebddcecf94d1ac487398cc296c5cde20d99b9e6ecd272004bf9b",
+      "normalized_body_sha256": "dacf488da7321902c067bfe3fe5edc1b939df99a049b529916af319b0692c152",
+      "source_file_bytes": 7048
     },
     {
       "number": 9,
       "title": "侧厢一战",
       "path": "正文/第09章_侧厢一战.md",
-      "version": "v2",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 1994,
-      "sha256": "f8fffd9e448e5afb21d496f0fd8393a4925cb1f985bf3dfeff85e350f38d22e3",
-      "normalized_body_sha256": "f19ddf49e42eabba78b62f4786f417957dfa003b6ab24ab7c163f6f225c46762",
-      "source_file_bytes": 6108
+      "visible_chars": 2085,
+      "sha256": "50adfbe1475e50e4377cc6be0263dc709b6f413c9f4e7eebf78796cbbdd92fa8",
+      "normalized_body_sha256": "0db165924541e11fca0009f429a6b1c091b5d870963a009774ee45e8a203cfe2",
+      "source_file_bytes": 6401
     },
     {
       "number": 10,
       "title": "活下来的证人",
       "path": "正文/第10章_活下来的证人.md",
-      "version": "v2",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 1926,
-      "sha256": "b6e5bce20e1d1afd47df20ff4f09a70120436b528c650f1f9cabeceac7d41332",
-      "normalized_body_sha256": "c2f7a58b0812586e28a6da444d6a58a274207937340b9e469b5f2221f683a1bf",
-      "source_file_bytes": 5896
+      "visible_chars": 2022,
+      "sha256": "aa8c27edbbae73569f76f6ce31e26bd52658e22dc74562dc4af2fb3fbd53d905",
+      "normalized_body_sha256": "59acb5a09b625edf2a801b8bb284e6d597121a8f881edf485ac97bcc455c6b80",
+      "source_file_bytes": 6200
     },
     {
       "number": 11,
       "title": "三枚梅花镖",
       "path": "正文/第11章_三枚梅花镖.md",
-      "version": "v2",
+      "version": "2026-11-02作者归档版",
       "status": "authorized_current",
-      "visible_chars": 2221,
-      "sha256": "4fe2e2ffa90126df2420ead7b9d75cee3291eac8e550ebcd8675613ed6f30302",
-      "normalized_body_sha256": "a21a6018ab542d79378c0d6742632263e4b9162134f071ffc16d3660e9c1afa5",
-      "source_file_bytes": 6808
+      "visible_chars": 2299,
+      "sha256": "14b9d7d4fe2cd76d10b16f95eabe9ab66a6c1e24d86103969e3635f087532862",
+      "normalized_body_sha256": "6689787ee374d5dab2aa829e016643ed1d88c81c87c7e1023a0cba7182739652",
+      "source_file_bytes": 7070
     },
     {
       "number": 12,
@@ -269,6 +281,6 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "d22e51ad448753602468b840ea0818c99986c50020352709320131331e196543"
+    "sha256": "770653a36cd60b60a2bc73a4f1a8318154542bfcead443301e2dd79cd33d96a8"
   }
 }
