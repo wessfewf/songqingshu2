@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "project": "yitian2",
-  "version": "2.5.0",
-  "workflow": "WORKFLOW.md",
+  "project": "songqingshu2",
+  "version": "2.5.0-songqingshu2-titling-1.0",
+  "workflow": "创作工作流.md",
   "common_documents": [
     "AGENTS.md",
-    "WORKFLOW.md",
+    "创作工作流.md",
     ".agents/skills/README.md",
     ".agents/skills/ROUTING.json"
   ],
@@ -60,6 +60,10 @@
     },
     "yitian-text-audit": {
       "path": ".agents/skills/yitian-text-audit/SKILL.md",
+      "role": "primary"
+    },
+    "yitian-chapter-titles": {
+      "path": ".agents/skills/yitian-chapter-titles/SKILL.md",
       "role": "primary"
     }
   },
@@ -120,7 +124,7 @@
         "yitian-serial-pacing"
       ],
       "post": [
-        "webnovel-chapter-titling"
+        "yitian-chapter-titles"
       ],
       "documents": [
         "planning/INDEX.md",
@@ -139,7 +143,7 @@
         "yitian-jinyong-style"
       ],
       "post": [
-        "webnovel-chapter-titling"
+        "yitian-chapter-titles"
       ],
       "documents": [
         "tracking/当前状态.md",
@@ -156,7 +160,7 @@
         "yitian-jinyong-style"
       ],
       "post": [
-        "webnovel-chapter-titling"
+        "yitian-chapter-titles"
       ],
       "documents": [
         "tracking/当前状态.md",
@@ -220,14 +224,14 @@
     },
     "titling": {
       "owner": "Current",
-      "primary": "webnovel-chapter-titling",
+      "primary": "yitian-chapter-titles",
       "defaults": [],
       "post": [],
       "documents": [
-        "config/project.json",
-        ".agents/skills/webnovel-chapter-titling/references/fanqie-profile.md"
+        "正文/manifest.json",
+        "正文/章节索引.md"
       ],
-      "write_policy": "proposal_only"
+      "write_policy": "proposal_unless_explicitly_authorized"
     },
     "canon_check": {
       "owner": "Current",
@@ -302,6 +306,7 @@
     "番茄为本书适配取向，不是平台算法；重大成果先核已有主观体验，保持/补强/延后/无需添加皆可。experience_review只生成只读读单，不代表独立审读已执行。",
     "交付前择优嵌入原一次综合复核；实际规划默认读固定参考，不新增mode或审批。纯解释/只读审查不因此获写权；事件时点变更须回查知情、物件及后续接口。",
     "review与batch_review由yitian-text-audit统筹，均为read_only；未指定范围才默认manifest全部正式正文，明确局部请求不扩大。",
-    "批量审查逐章完整覆盖并维护带版本的跨批证据；默认聊天报告，作者明确授权才可保存reviews/text-audit下的审查材料，绝不自动修改正式资料或原著回执。"
+    "批量审查逐章完整覆盖并维护带版本的跨批证据；默认聊天报告，作者明确授权才可保存reviews/text-audit下的审查材料，绝不自动修改正式资料或原著回执。",
+    "2026-11-04本库命名统一走yitian-chapter-titles；相关新写/章纲post同步。其他端原样迁入的yitian2模式、专属人物和源仓路径尚未整体适配，本轮不作全部路由有效的保证，不得作为宋青书剧情或系统事实。"
   ]
 }

@@ -1,6 +1,8 @@
-# yitian2 Skill路由
+# songqingshu2 Skill路由
 
-先读 [AGENTS](../../AGENTS.md)、[WORKFLOW](../../WORKFLOW.md) 和 [当前状态](../../tracking/当前状态.md)。方法架构来自宋青书仓库：一个主流程交付，专项按问题追加；角色分工按本书最新工作流。
+先读本库 [AGENTS](../../AGENTS.md)、[创作工作流](../../创作工作流.md) 和 [当前状态](../../当前创作状态.md)。本轮章名任务统一使用 [yitian-chapter-titles](yitian-chapter-titles/SKILL.md)，依据宋青书现行正文与作者最新指令执行。
+
+迁移状态说明：提交 6fd53d6b666dd8967e7152835557db30003a162d 由其他端原样迁入 yitian2 的整套 Skill。除本轮明确更新的命名入口外，下方与相关文件中的顾长衡人物、反噬金手指和源仓路径尚未适配宋青书项目，不是本书事实或默认许可；本次保留该提交，不把它作为命名研究来源。
 
 **Pro定大方向 → Work逐章框架 → Codex正文 → 作者采用/授权 → ChatGPT归档。** 方法不负责自动调度应用，不假设跨窗口共享记忆。
 
@@ -11,7 +13,7 @@
 | 大方向、阶段、下一章构思、逐章或批次框架、施工卡、改线、后续讨论 | [yitian-plot-planning](yitian-plot-planning/SKILL.md) | **先默认加载 [canon-butterfly](yitian-canon-butterfly/SKILL.md)完成原著人物/行动前置检查，再加载 [crisis-expectation](yitian-crisis-expectation/SKILL.md) 和本书适配，设计事件动力；涉及章节分配再结合serial-pacing。** Pro上位/Work逐章，不重新做两套规划 |
 | 新章、补写、连续正文 | [yitian-chapter-writing](yitian-chapter-writing/SKILL.md) | 默认完整武侠文风＋本书番茄适配；最后核章名；按有效框架不重新规划。作者授权自行构思、补全缺失框架时，实际构思环节须加载crisis-expectation |
 | 局部改稿、整章精修、去机械表达 | [yitian-revision-executor](yitian-revision-executor/SKILL.md) | 只按实际问题追加专项，不扩大授权；事件重构才用crisis-expectation，不把只改台词变成改线 |
-| 起章名/改名/批量审名 | [webnovel-chapter-titling](webnovel-chapter-titling/SKILL.md) | 独立命名不调用正文或危机规划流程 |
+| 起章名/改名/批量审名 | [yitian-chapter-titles](yitian-chapter-titles/SKILL.md) | 本库现行命名入口；逐章核正文，正式更名同步文件与索引，不调用剧情规划 |
 | 单章/多章/整稿只读审查 | [yitian-text-audit](yitian-text-audit/SKILL.md) | 沿用[16_审校规则](../../16_审校规则.md)，review与batch_review均只交证据；反馈紧迫感、期待感、平、拖、路遇串联仍可用pressure_review |
 | 正式归档 | [归档协议](../../docs/ARCHIVE.md) | 非Skill，不生成新剧情 |
 | 架构/Skill维护 | [维护协议](../../docs/SKILL_MAINTENANCE.md) | 读方法不等于启动它写正文 |
@@ -73,7 +75,7 @@ discussion、stage_plan、chapter_plan默认加载canon-butterfly；每次构思
 
 已读且版本未变可复用。专项返回当前问题结论，合并一次检查；不要把流水线变成多个模型各重写全章。没有对应新资料时说明范围，不虚构路径。
 
-共有13个Skill；机器定义见 [ROUTING.json](ROUTING.json)。新增/改名必须同步机器定义、此页和config；一次性选题研究与项目设定不另做Skill。共同保真规则见 [写作约定](写作约定.md)。
+当前保留13个迁入Skill，并新增本库章节命名Skill；机器定义见 [ROUTING.json](ROUTING.json)。新增/改名必须同步机器定义、此页和config；一次性选题研究与项目设定不另做Skill。共同保真规则见 [写作约定](写作约定.md)。
 
 ## 2026-10-11：交付前择优
 

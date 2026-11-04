@@ -1,0 +1,4 @@
+interface:
+  display_name: "倚天章节命名"
+  short_description: "依据高热度倚天同人样本与实际正文，提炼人物、改命和爽点，重拟有吸引力的章名"
+  default_prompt: "使用 $yitian-chapter-titles 阅读现行正文，拟定有人物态度、改命期待与真实回报的章节名，并检查整组目录的重复。"

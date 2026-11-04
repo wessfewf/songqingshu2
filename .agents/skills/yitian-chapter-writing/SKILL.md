@@ -7,6 +7,10 @@ metadata:
 
 # 正文创作
 
+## songqingshu2 章节命名入口
+
+本库新写成稿后的起名与单独更名，使用 [yitian-chapter-titles](../yitian-chapter-titles/SKILL.md)。按实际正文选择题眼；仅改章名时保持章首以下正文原始字节。本页其余内容由其他端从 yitian2 原样迁入，其中顾长衡的人物、金手指和源仓事实不适用于宋青书；本轮只接入命名流程，没有完成其他内容的项目适配。
+
 按[共用约定](../写作约定.md)与[WORKFLOW](../../../WORKFLOW.md)处理。已有稿只改问题走[revision-executor](../yitian-revision-executor/SKILL.md)。新写产物是草稿，不能自行升级作者采用或归档。
 
 ## 开写前的最小包
