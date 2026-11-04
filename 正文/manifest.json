@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—10前版_11—16江船疗伤局修_17—23现行_01—23章名更新",
+  "current_version": "2026-11-04作者局修10、11、12、15、16；其余沿用正式稿",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/2026-11-04_全章更名与命名Skill更新.md",
-    "scope": "作者直接要求将当前章节名全部更换，研究番茄或其他平台高热度倚天同人章名，并吸收源仓 Skill，融合新章节命名 Skill 写入 songqingshu2；本次执行01—23全量更名、方法与配套引用同步。每章首行以下正文原始字节保持不变，正文来源授权与版本另行保留。"
+    "record": "versions/2026-11-04_交手脱身与宋青书王盘山预感局修.md",
+    "scope": "用户明确采用原书第19—20章的战斗中脱身、江船远遁、渔棚由张翠山亲自取三枚梅花镖的主要动作线，并要求补宋青书对五叔与殷素素相识、之后同赴王盘山的原著记忆。直接更改现行第10、11、12、15、16章及必要台账；保留殷素素已向张翠山承认伤俞、圆音右眼永久失明、龙门收网和新13—23其余事实。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 23,
-  "total_visible_chars": 51132,
+  "total_visible_chars": 51502,
   "chapters": [
     {
       "number": 1,
@@ -125,36 +125,36 @@
       "number": 10,
       "title": "烧不尽的龙门",
       "path": "正文/第10章_烧不尽的龙门.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
       "status": "authorized_current",
-      "visible_chars": 2022,
-      "sha256": "92c2fe40d1ae6c21dd156a4e1e1225488e2c24bda9d96225af09c31ff31011da",
-      "normalized_body_sha256": "59acb5a09b625edf2a801b8bb284e6d597121a8f881edf485ac97bcc455c6b80",
-      "source_file_bytes": 6200,
+      "visible_chars": 2334,
+      "sha256": "34d1441947373151166ee4d84fd0ddb29cc8db2a4c136c09ea85033619773cb2",
+      "normalized_body_sha256": "d91dcaa462e5fef4ffb7c6d63c1c6e739cac022dd27ecb737831fff12b514844",
+      "source_file_bytes": 7146,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
       "number": 11,
       "title": "这一步，算我张翠山的",
       "path": "正文/第11章_这一步，算我张翠山的.md",
-      "version": "2026-11-04作者授权江船疗伤局修",
+      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
       "status": "authorized_current",
-      "visible_chars": 3216,
-      "sha256": "4bb35900923a4d8eaa49d23b62e34c49dec57fb3f4148d7aa0ed8a001f86c67d",
-      "normalized_body_sha256": "4792c903e0ff6c30075a23279b2fa39e3efd37cb3dd957e5bebaaa6dbb4dda83",
-      "source_file_bytes": 9884,
+      "visible_chars": 3149,
+      "sha256": "0c6345dd59a062dd4d3b561fd63f5832f48c4d4cb6e3aa4dd6008f33a43f0e69",
+      "normalized_body_sha256": "7758d0df2defc17e938983ab5a51fa73de5199746b4ec7606e0b6c66e3104654",
+      "source_file_bytes": 9675,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
       "number": 12,
       "title": "救你，确有私心",
       "path": "正文/第12章_救你，确有私心.md",
-      "version": "2026-11-04作者授权江船疗伤局修",
+      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
       "status": "authorized_current",
-      "visible_chars": 2484,
-      "sha256": "11d5e21f6606fb10dc3645faee3b24fcf013736c37ec5ab026131e1346732927",
-      "normalized_body_sha256": "63478222fe37581820755efc6cd55f6f50d21a93b8da4694fef66aff936fae52",
-      "source_file_bytes": 7605,
+      "visible_chars": 2608,
+      "sha256": "084409e71e29a646b03a3b5ba9172ceac6aa44e9e9d4c3ce4da597e72363960c",
+      "normalized_body_sha256": "c97fd801ebc0488e7ccb1fc6963f1a7ff334fdeaa9bda009ab00914583bcd45f",
+      "source_file_bytes": 7983,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
@@ -185,24 +185,24 @@
       "number": 15,
       "title": "五叔，我等你回山",
       "path": "正文/第15章_五叔，我等你回山.md",
-      "version": "2026-11-04作者授权江船疗伤局修",
+      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
       "status": "authorized_current",
-      "visible_chars": 2105,
-      "sha256": "a758c26c1c4c8bd6420fa662dddb702292ec1bef3f9fc974b93e1a29a315c6a4",
-      "normalized_body_sha256": "9e8f55879e88f78e7fa02cd3dc6fcc5ab80da2f67b2c553bdc8494b42ec1947e",
-      "source_file_bytes": 6495,
+      "visible_chars": 2103,
+      "sha256": "c2bc6101bbbc8efd03fb79cddac42999010a5246cbd858f287e44574cb5a937e",
+      "normalized_body_sha256": "ecaba386c8cee4da7475d687d889dea5664c5d45fc300b8d6f6e0b6c7e609b2e",
+      "source_file_bytes": 6489,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
       "number": 16,
       "title": "谢逊要刀，也要船",
       "path": "正文/第16章_谢逊要刀，也要船.md",
-      "version": "2026-11-04作者授权江船疗伤局修",
+      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
       "status": "authorized_current",
-      "visible_chars": 2057,
-      "sha256": "4dff97e6bb2650d33780ae53925ca61344d4f7e5061c715a5fdec4afea381e51",
-      "normalized_body_sha256": "f53e397fd1cda307d4652dc18318603e8dbfcf04249c2d0e6b5f160c6891aabe",
-      "source_file_bytes": 6343,
+      "visible_chars": 2060,
+      "sha256": "3f903fa037e741f4fc5c4aa73a89c720e82358cb84ab9bea144f08144ab8c1fa",
+      "normalized_body_sha256": "0124084dc848c92f9b9f94d6f75ea335d18c5dfd8828887e16a43d76b172dbb9",
+      "source_file_bytes": 6352,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
@@ -293,7 +293,7 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da"
+    "sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36"
   },
   "content_version": "01—10前版_11—16江船疗伤局修_17—23现行",
   "content_authorization": {
