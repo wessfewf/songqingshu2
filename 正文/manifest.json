@@ -2,38 +2,38 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—11_2026-11-02作者归档版_12—14_v2_15—19_v2_20—24_v2",
+  "current_version": "01—11_2026-11-04作者局修版_12—14_v2_15—19_v2_20—24_v2",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-02",
-    "record": "versions/新01—11_2026-11-02作者归档记录.md",
-    "scope": "用户明确授权以本轮上传完整01—11章替换正式仓库同名章节，旧正文不在现行树中并行保留；12—24正文原字节不变；未授权修改87章以后。此授权不等于逐章终审或独立Work全文审稿。"
+    "date": "2026-11-04",
+    "record": "versions/新01—11_2026-11-04作者局修记录.md",
+    "scope": "用户明确授权直接修改GitHub正式前11章，局修01、02、04、06、09的系统机制与圆满梯云纵体现；其余03、05、07—08、10—11以及12—24字节不变，历史稿版本保留于Git和版本记录。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 24,
-  "total_visible_chars": 56464,
+  "total_visible_chars": 56648,
   "chapters": [
     {
       "number": 1,
       "title": "三叔未归",
       "path": "正文/第01章_三叔未归.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权局修版",
       "status": "authorized_current",
-      "visible_chars": 2299,
-      "sha256": "a60ba5324bd9e47e5ff4174f813ba79ebe45e3b5a88462df4efd5f13311e88ce",
-      "source_file_bytes": 7063,
-      "normalized_body_sha256": "e7a4bbf2c8cace8ac1cbb08d01e1386ef06a112a002206f9e012a9bfe519aace"
+      "visible_chars": 2359,
+      "sha256": "dfc1f9eef9eac27b98d27ead8cecc1bf0aa8f52b34636a3cf3d9a6aee0e1c0da",
+      "source_file_bytes": 7247,
+      "normalized_body_sha256": "961ce60a2d2cfd68377f24bc4f432c7dad9c13cff6b0d22b6db8d58e9ba683e9"
     },
     {
       "number": 2,
       "title": "下山之前",
       "path": "正文/第02章_下山之前.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权局修版",
       "status": "authorized_current",
-      "visible_chars": 2295,
-      "sha256": "33ae658901a23279e8dfece568a70681942865f6413c4e64399462b7f369bb5f",
-      "source_file_bytes": 7039,
-      "normalized_body_sha256": "15ff356e6db5d59448e7a79c3bb36442dd90a7454643905e0ed3d000b610b624"
+      "visible_chars": 2380,
+      "sha256": "32bcb192107c275636d60ce1455cad996178e93f282aba9c9ebb0d5be6272861",
+      "source_file_bytes": 7292,
+      "normalized_body_sha256": "50bcedc14ef5920675cfd687eaec57b1d0558f72f472e27aac69a875c1843500"
     },
     {
       "number": 3,
@@ -50,12 +50,12 @@
       "number": 4,
       "title": "断指之前",
       "path": "正文/第04章_断指之前.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权局修版",
       "status": "authorized_current",
-      "visible_chars": 2293,
-      "sha256": "83dc83f3adc849fff8ed65a5bc6305a6906f6afbd3c6399094d72582aa210258",
-      "source_file_bytes": 7029,
-      "normalized_body_sha256": "b4209721edbb47d5bcb68476267affade271c1a6a3bf5bb39fd939332f9df81c"
+      "visible_chars": 2318,
+      "sha256": "ff8211e3009cddfe33056464293aaff199ccbb4712567ceddb58b3b94960f4c9",
+      "source_file_bytes": 7104,
+      "normalized_body_sha256": "9984540deb67e462da3da526af2f6b81b981f7702bdbe9872906ca52ed7132a4"
     },
     {
       "number": 5,
@@ -72,12 +72,12 @@
       "number": 6,
       "title": "三叔回山",
       "path": "正文/第06章_三叔回山.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权局修版",
       "status": "authorized_current",
-      "visible_chars": 2300,
-      "sha256": "09377d2d33e5a9c4a90c66ac4369b45b1c3028a4ede3efe7509b3938068753f4",
-      "source_file_bytes": 7070,
-      "normalized_body_sha256": "5ef7cfa967773d12a18af35df80b265e954e4b5c07f6c3fcdc752469b693739e"
+      "visible_chars": 2304,
+      "sha256": "66a3682620e121743a4d77de3bb670553735042e6464ff3423837a5b7587c164",
+      "source_file_bytes": 7081,
+      "normalized_body_sha256": "4804d7455b10cfedad397a5def13cd9a6b987a5d9297a1c12cb06d9e4ce4ac11"
     },
     {
       "number": 7,
@@ -105,12 +105,12 @@
       "number": 9,
       "title": "侧厢一战",
       "path": "正文/第09章_侧厢一战.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权局修版",
       "status": "authorized_current",
-      "visible_chars": 2085,
-      "sha256": "50adfbe1475e50e4377cc6be0263dc709b6f413c9f4e7eebf78796cbbdd92fa8",
-      "normalized_body_sha256": "0db165924541e11fca0009f429a6b1c091b5d870963a009774ee45e8a203cfe2",
-      "source_file_bytes": 6401
+      "visible_chars": 2095,
+      "sha256": "157687168b77b7813ff7a56f0f0e1a650eba5bb79511f61ae9940b75442e67ef",
+      "normalized_body_sha256": "740a9ac21d81496f92309a2b0f92783a913d6d99b229456572069fdd8fea8e84",
+      "source_file_bytes": 6431
     },
     {
       "number": 10,
@@ -281,6 +281,6 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "770653a36cd60b60a2bc73a4f1a8318154542bfcead443301e2dd79cd33d96a8"
+    "sha256": "ec4b267cd2fe38427cd897db0950509990a7c2c198e6c52bd2666f36c929c27e"
   }
 }
