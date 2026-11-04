@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—11_2026-11-04作者局修版_12—14_v2_15—19_v2_20—24_v2",
+  "current_version": "01—11_2026-11-04作者局修版_12—14_v2_15—19_v2_20—24_v2_2026-11-04龙门索药动机局修",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/新01—11_2026-11-04作者局修记录.md",
-    "scope": "用户明确授权直接修改GitHub正式前11章，局修01、02、04、06、09的系统机制与圆满梯云纵体现；其余03、05、07—08、10—11以及12—24字节不变，历史稿版本保留于Git和版本记录。"
+    "record": "versions/2026-11-04_龙门索药动机局修记录.md",
+    "scope": "用户在核对原著与新稿殷素素赴龙门动机后明确要求‘补进仓库直接’；只对正式08、11、12章补足梅花镖求药、少林线索属未证推测、张翠山装束借名和证据边界；其他正文不改。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 24,
-  "total_visible_chars": 56648,
+  "total_visible_chars": 56952,
   "chapters": [
     {
       "number": 1,
@@ -94,12 +94,12 @@
       "number": 8,
       "title": "龙门血夜",
       "path": "正文/第08章_龙门血夜.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权龙门动机局修",
       "status": "authorized_current",
-      "visible_chars": 2296,
-      "sha256": "da3896cb4438ebddcecf94d1ac487398cc296c5cde20d99b9e6ecd272004bf9b",
-      "normalized_body_sha256": "dacf488da7321902c067bfe3fe5edc1b939df99a049b529916af319b0692c152",
-      "source_file_bytes": 7048
+      "visible_chars": 2301,
+      "sha256": "63bbc46ec5e46f3bf9d539006ecbb4a68c2de15ce1df70e7e97758a74c3b9ddd",
+      "normalized_body_sha256": "d1198f0980ebb9723358a13ab787046a3c35d1f9c0cf266a7ef7b3610e300c21",
+      "source_file_bytes": 7063
     },
     {
       "number": 9,
@@ -127,23 +127,23 @@
       "number": 11,
       "title": "三枚梅花镖",
       "path": "正文/第11章_三枚梅花镖.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-04作者授权龙门动机局修",
       "status": "authorized_current",
-      "visible_chars": 2299,
-      "sha256": "14b9d7d4fe2cd76d10b16f95eabe9ab66a6c1e24d86103969e3635f087532862",
-      "normalized_body_sha256": "6689787ee374d5dab2aa829e016643ed1d88c81c87c7e1023a0cba7182739652",
-      "source_file_bytes": 7070
+      "visible_chars": 2560,
+      "sha256": "8cd0a41c2ef9abd163ad85319beb72085972d5903c1458cb27b5176b431e8034",
+      "normalized_body_sha256": "5601b4a7e0e889858d36ec54b5245c4eea702ac06ec3adde2c6e81dbc267cedc",
+      "source_file_bytes": 7869
     },
     {
       "number": 12,
       "title": "救人与认账",
       "path": "正文/第12章_救人与认账.md",
-      "version": "v2",
+      "version": "2026-11-04作者授权龙门动机局修",
       "status": "authorized_current",
-      "visible_chars": 2342,
-      "sha256": "9307300facfe5d8d78f00e1b592b321154360fd63ee5527aa1b203d93f5f27ee",
-      "normalized_body_sha256": "005fc1ff873e29efd956b650399838d0936c52b433314a855ff3fd730cac2c3c",
-      "source_file_bytes": 7155
+      "visible_chars": 2380,
+      "sha256": "9a4e0e044a9dbadc767e76146a848521c806437edb7b00fbb24e9cff12e87ac6",
+      "normalized_body_sha256": "766529b1da788e8ef9f6f7a8c14be6146053f6a3d2c307a6b9325235ccdcfefb",
+      "source_file_bytes": 7273
     },
     {
       "number": 13,
@@ -281,6 +281,6 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "ec4b267cd2fe38427cd897db0950509990a7c2c198e6c52bd2666f36c929c27e"
+    "sha256": "34891c1e29b1e5f9094d5e962acc5590b526953657281f05f80caffa08a2c33f"
   }
 }
