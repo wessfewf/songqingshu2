@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "01—11_2026-11-04作者局修版_12—14_v2_15—19_v2_20—24_v2_2026-11-04龙门索药动机局修",
+  "current_version": "2026-11-04作者上传新12—23完整替换（01—11沿用现行）",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/2026-11-04_龙门索药动机局修记录.md",
-    "scope": "用户在核对原著与新稿殷素素赴龙门动机后明确要求‘补进仓库直接’；只对正式08、11、12章补足梅花镖求药、少林线索属未证推测、张翠山装束借名和证据边界；其他正文不改。"
+    "record": "versions/2026-11-04_新12—23完整替换归档记录.md",
+    "scope": "用户提供包含连续第12—23章的全文，明确要求“先把这个归档把，把原来的12章及以后全删了”；保留第01—11章，旧第12—24章正式路径全部删除，以新12—23逐字归档。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 24,
-  "total_visible_chars": 56952,
+  "last_archived_chapter": 23,
+  "total_visible_chars": 50088,
   "chapters": [
     {
       "number": 1,
@@ -136,151 +136,140 @@
     },
     {
       "number": 12,
-      "title": "救人与认账",
-      "path": "正文/第12章_救人与认账.md",
-      "version": "2026-11-04作者授权龙门动机局修",
+      "title": "救人之后",
+      "path": "正文/第12章_救人之后.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2380,
-      "sha256": "9a4e0e044a9dbadc767e76146a848521c806437edb7b00fbb24e9cff12e87ac6",
-      "normalized_body_sha256": "766529b1da788e8ef9f6f7a8c14be6146053f6a3d2c307a6b9325235ccdcfefb",
-      "source_file_bytes": 7273
+      "visible_chars": 2147,
+      "sha256": "f5ce5fc69b144673777641cd5d05b5bad8c27b31fc27025a76afb0f1b6d8cc09",
+      "normalized_body_sha256": "c5ddce5a68424531ff85f81cf88e6c35a46105e79c700cf30ca398b6bd972cf7",
+      "source_file_bytes": 6641
     },
     {
       "number": 13,
-      "title": "证词不能断",
-      "path": "正文/第13章_证词不能断.md",
-      "version": "v2",
+      "title": "这药从哪里来",
+      "path": "正文/第13章_这药从哪里来.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2005,
-      "sha256": "85da410f0c1a4711c813f3e0b47ee68190c2f0c8fbcdcac0b0b08db1d3e5dc60",
-      "normalized_body_sha256": "6e0e1b7470e722ded0db1b1d63331b2401ededa54805de5af97f35fd667e7e6b",
-      "source_file_bytes": 6128
+      "visible_chars": 2087,
+      "sha256": "2ba1bef33d46f965d8b8b3bf62c8409236f01899eb4a3d6d024cfa73659c26c3",
+      "normalized_body_sha256": "fee8a3cf714b9287fc770b0c7b32ce92944489418ba0447751c84135eedeb448",
+      "source_file_bytes": 6431
     },
     {
       "number": 14,
-      "title": "第二次灭口",
-      "path": "正文/第14章_第二次灭口.md",
-      "version": "v2",
+      "title": "这次轮到武当",
+      "path": "正文/第14章_这次轮到武当.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2485,
-      "sha256": "f2373d62a1ccb915c2254835f007860b9d171c70a5a7b20e3ee1be01dbe661a2",
-      "normalized_body_sha256": "b2714d806193c4e575730fca37db074533cbe0cb0fb8d6f601e5599c6dc7c705",
-      "source_file_bytes": 7584
+      "visible_chars": 2126,
+      "sha256": "bd3ee5ef3ad24f634997fdaf709d6d424f25c4393228f6ac7afb08d782d444fe",
+      "normalized_body_sha256": "567bbb520150c3fcb08eb32dec364d9abc836e85e35740372cf708af02a17753",
+      "source_file_bytes": 6565
     },
     {
       "number": 15,
-      "title": "王盘山之约",
-      "path": "正文/第15章_王盘山之约.md",
-      "version": "v2",
+      "title": "多一条退路",
+      "path": "正文/第15章_多一条退路.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2803,
-      "sha256": "6ec3dd98a350e4d12999d11980f9adb70530916ea73992d05fb857777e1a7454",
-      "normalized_body_sha256": "5e663709c40dc9b51e26eccea8c4825102ec879834096bac34ad42f177710cd5",
-      "source_file_bytes": 8540
+      "visible_chars": 2064,
+      "sha256": "be67818e3a620201af15010379ff49cfda72ce94ec24573d61c764636f46f275",
+      "normalized_body_sha256": "d5b65bc7e5d36fb8d3e2a10ea677345d67de019e8541d17394307bebf1811083",
+      "source_file_bytes": 6363
     },
     {
       "number": 16,
-      "title": "还有一个人",
-      "path": "正文/第16章_还有一个人.md",
-      "version": "v2",
+      "title": "王盘山之会",
+      "path": "正文/第16章_王盘山之会.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2539,
-      "sha256": "793b308c7e196a2ee84b31f07f4c1a695721b595c4c38cd271dc3e1eb266def2",
-      "normalized_body_sha256": "92d226cc54b7ac862873954701aa26533f8f79f18d2568caa38af95aa79dade3",
-      "source_file_bytes": 7756
+      "visible_chars": 2052,
+      "sha256": "2926840b2d652051c07877e0a2aef134a49214904355b7c10b6ecac300b99f9c",
+      "normalized_body_sha256": "6de21a154fa35c5b41f8dd15a9844f5f3352c958f4391587020951739c5923f7",
+      "source_file_bytes": 6319
     },
     {
       "number": 17,
-      "title": "送他上岸",
-      "path": "正文/第17章_送他上岸.md",
-      "version": "v2",
+      "title": "还有一个人",
+      "path": "正文/第17章_还有一个人.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2718,
-      "sha256": "4197bba6a3f550d5bacf5cf525ffc984da5bd78e1b0a4ced1262fe217e1470fc",
-      "normalized_body_sha256": "20e433b5b8318095b997664957d2c23506c0a5c5f168c204e8c616153cf1ca27",
-      "source_file_bytes": 8292
+      "visible_chars": 2085,
+      "sha256": "616046b1becfb60d87e9778c87c98a38e2a88c6eae58cbd21c302179593c65e0",
+      "normalized_body_sha256": "c2814b92c55b460e26f0a6deb2322a1c1235a6e4324ad9ee791d93a24030b82c",
+      "source_file_bytes": 6438
     },
     {
       "number": 18,
-      "title": "三叔的证词",
-      "path": "正文/第18章_三叔的证词.md",
-      "version": "v2",
+      "title": "先送他上岸",
+      "path": "正文/第18章_先送他上岸.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2919,
-      "sha256": "9c19a13a8e858227d26ec9f970335a809eaa9165d3c8e145c17dbd81e618531f",
-      "normalized_body_sha256": "678694ba82b8054998cb799c3a8916949f941c15e80da0b8bd521ceca31e01db",
-      "source_file_bytes": 8904
+      "visible_chars": 2101,
+      "sha256": "004ee1a7733858b53d5660e02e5ea51a25cf4a84daf9b44f6cdea61cb68a58da",
+      "normalized_body_sha256": "abee23514961cb9b6768ed79e6b7c47bad4f62ec34305f2ad907e3b1cf1d3eec",
+      "source_file_bytes": 6476
     },
     {
       "number": 19,
-      "title": "走到窗前",
-      "path": "正文/第19章_走到窗前.md",
-      "version": "v2",
+      "title": "三叔来看拳",
+      "path": "正文/第19章_三叔来看拳.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2414,
-      "sha256": "805d70fd6a9cc2ba3272f4273c7db32a5ed9043fc6c5104812d281f66823a658",
-      "normalized_body_sha256": "de29258bc2e07d3ab83313dd673421ad4ebc7c090619bd02778286aeda09a607",
-      "source_file_bytes": 7384
+      "visible_chars": 2102,
+      "sha256": "cd0e032f714743090a929bb3885de5e248eddca1d7eefbd4b505e72f71ec5842",
+      "normalized_body_sha256": "749d2299de521e67c335ee89e804180e8723b96a4bd1c0c66062fd62f072e3c8",
+      "source_file_bytes": 6483
     },
     {
       "number": 20,
-      "title": "西入川蜀",
-      "path": "正文/第20章_西入川蜀.md",
-      "version": "v2",
+      "title": "来武当的纪姑娘",
+      "path": "正文/第20章_来武当的纪姑娘.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2379,
-      "sha256": "d1be233655db6b02ebe10065bbf46f3ea4ab33af184e66f32a8f6530e6f18795",
-      "normalized_body_sha256": "1959d6e4f8c2bed6db3333599225ac9553536c8ebf3b7d7d12358fd1d28c1a38",
-      "source_file_bytes": 7243
+      "visible_chars": 2054,
+      "sha256": "6aa8f64f710947e30cbde5d960c9aae88ae0bfdc1979c92a297fd3e1e4b7ab5c",
+      "normalized_body_sha256": "124b2a41bafb4295379cceb1debc53df954a962d9937e5750dc1e0dbc80cd2a2",
+      "source_file_bytes": 6319
     },
     {
       "number": 21,
-      "title": "大树堡",
-      "path": "正文/第21章_大树堡.md",
-      "version": "v2",
+      "title": "武道新途",
+      "path": "正文/第21章_武道新途.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2400,
-      "sha256": "4ed25a5bd2e0b226cdbffa4bf4ce2ef10400c14442ea295b0d15c94a19bb5b81",
-      "normalized_body_sha256": "e02de4953991fb7c1391f084c70b8f799e671bf8e829bb450053acec4d9acd76",
-      "source_file_bytes": 7331
+      "visible_chars": 2028,
+      "sha256": "ba6d3e34387335c82de3e217f9cb5770404b88a3b78ad3b518fe261090f7ac74",
+      "normalized_body_sha256": "8d42d4d3b4da2ea88cf53b931bf49984d20096e73e54415e7c5a4768148fc976",
+      "source_file_bytes": 6245
     },
     {
       "number": 22,
-      "title": "同行的日子",
-      "path": "正文/第22章_同行的日子.md",
-      "version": "v2",
+      "title": "七叔换了招",
+      "path": "正文/第22章_七叔换了招.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2264,
-      "sha256": "7895be2d8bd139f13cd575abf0a5e606bd7548b77d6ef40445f5fef23593a787",
-      "normalized_body_sha256": "337b9b211bc743e978d3cb0deb0113a87ed9b0450de54ee904085d3ad360dbf8",
-      "source_file_bytes": 6917
+      "visible_chars": 2082,
+      "sha256": "468608cf11591f58b52aba2c5afdf047f2d9641fd6ae54df62d59b3191057dd5",
+      "normalized_body_sha256": "25b20e10c1b7dbfd46df6250094b88ba4f00ce6127937e84e58daec686c9e2f2",
+      "source_file_bytes": 6401
     },
     {
       "number": 23,
-      "title": "她的婚约",
-      "path": "正文/第23章_她的婚约.md",
-      "version": "v2",
+      "title": "这一次，自己走",
+      "path": "正文/第23章_这一次，自己走.md",
+      "version": "2026-11-04作者上传新版正文",
       "status": "authorized_current",
-      "visible_chars": 2197,
-      "sha256": "34302c5e33dd4670d58270254936a6c19de13a28c355d29c7a9b94a1a9b84aff",
-      "normalized_body_sha256": "fb3c42ad1f2f238d8f822107b58e103f08a5f29ca8c99ff414395b094ae162c7",
-      "source_file_bytes": 6705
-    },
-    {
-      "number": 24,
-      "title": "成家以后",
-      "path": "正文/第24章_成家以后.md",
-      "version": "v2",
-      "status": "authorized_current",
-      "visible_chars": 2421,
-      "sha256": "7f533a1e1645c774a3d5032bfbe52431524fa6b7bf8fd04a578e3d8afca3a3d4",
-      "normalized_body_sha256": "c6a47a5d4437c4ad1a7fe4e3a2ed90bc0afd660cde43f9f71bb1ec5e489c23d7",
-      "source_file_bytes": 7377
+      "visible_chars": 2132,
+      "sha256": "f9d987c77a281be08a243bd8aaf1fb84c5ae073d496fe94b4192b3b39db58600",
+      "normalized_body_sha256": "0230ca655176f1d441cfd40fc0ce273e66f86f7ef597e372ebd5c4068a7dee39",
+      "source_file_bytes": 6577
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "34891c1e29b1e5f9094d5e962acc5590b526953657281f05f80caffa08a2c33f"
+    "sha256": "e06ab3d7450d00c324fc4e2bf838ce0dbe12f70cf55d9617a1d8d6f1bf593e00"
   }
 }
