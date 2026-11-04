@@ -1,6 +1,0 @@
-interface:
-  display_name: "倚天·原著与蝶变"
-  short_description: "定点核对原著事件成因，并判断既有改写产生的必要蝴蝶效应"
-  default_prompt: "使用 $yitian-canon-butterfly 核对当前原著节点及其蝴蝶效应。"
-policy:
-  allow_implicit_invocation: true

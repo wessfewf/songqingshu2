@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "project": "yitian2",
+  "version": "2.5.0",
+  "workflow": "WORKFLOW.md",
+  "common_documents": [
+    "AGENTS.md",
+    "WORKFLOW.md",
+    ".agents/skills/README.md",
+    ".agents/skills/ROUTING.json"
+  ],
+  "registry": {
+    "yitian-plot-planning": {
+      "path": ".agents/skills/yitian-plot-planning/SKILL.md",
+      "role": "primary"
+    },
+    "yitian-chapter-writing": {
+      "path": ".agents/skills/yitian-chapter-writing/SKILL.md",
+      "role": "primary"
+    },
+    "yitian-revision-executor": {
+      "path": ".agents/skills/yitian-revision-executor/SKILL.md",
+      "role": "primary"
+    },
+    "webnovel-chapter-titling": {
+      "path": ".agents/skills/webnovel-chapter-titling/SKILL.md",
+      "role": "primary"
+    },
+    "yitian-crisis-expectation": {
+      "path": ".agents/skills/yitian-crisis-expectation/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-serial-pacing": {
+      "path": ".agents/skills/yitian-serial-pacing/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-canon-butterfly": {
+      "path": ".agents/skills/yitian-canon-butterfly/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-character-portrayal": {
+      "path": ".agents/skills/yitian-character-portrayal/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-character-relationship": {
+      "path": ".agents/skills/yitian-character-relationship/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-dialogue-writing": {
+      "path": ".agents/skills/yitian-dialogue-writing/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-combat-writing": {
+      "path": ".agents/skills/yitian-combat-writing/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-jinyong-style": {
+      "path": ".agents/skills/yitian-jinyong-style/SKILL.md",
+      "role": "specialist"
+    },
+    "yitian-text-audit": {
+      "path": ".agents/skills/yitian-text-audit/SKILL.md",
+      "role": "primary"
+    }
+  },
+  "features": {
+    "character": "yitian-character-portrayal",
+    "relationship": "yitian-character-relationship",
+    "dialogue": "yitian-dialogue-writing",
+    "combat": "yitian-combat-writing",
+    "canon": "yitian-canon-butterfly",
+    "prose": "yitian-jinyong-style",
+    "serial": "yitian-serial-pacing",
+    "crisis": "yitian-crisis-expectation",
+    "expectation": "yitian-crisis-expectation"
+  },
+  "modes": {
+    "discussion": {
+      "owner": "ChatPro",
+      "primary": "yitian-plot-planning",
+      "defaults": [
+        "yitian-canon-butterfly",
+        "yitian-crisis-expectation"
+      ],
+      "post": [],
+      "documents": [
+        "planning/INDEX.md",
+        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "docs/CANON_COVERAGE.md",
+        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+      ],
+      "write_policy": "proposal_only"
+    },
+    "stage_plan": {
+      "owner": "ChatPro",
+      "primary": "yitian-plot-planning",
+      "defaults": [
+        "yitian-canon-butterfly",
+        "yitian-crisis-expectation",
+        "yitian-serial-pacing"
+      ],
+      "post": [],
+      "documents": [
+        "docs/REFERENCE_RESEARCH.md",
+        "templates/pro-direction.md",
+        "planning/INDEX.md",
+        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "docs/CANON_COVERAGE.md",
+        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+      ],
+      "write_policy": "authorized_planning_only"
+    },
+    "chapter_plan": {
+      "owner": "Work",
+      "primary": "yitian-plot-planning",
+      "defaults": [
+        "yitian-canon-butterfly",
+        "yitian-crisis-expectation",
+        "yitian-serial-pacing"
+      ],
+      "post": [
+        "webnovel-chapter-titling"
+      ],
+      "documents": [
+        "planning/INDEX.md",
+        "templates/construction-card-short.md",
+        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "docs/CANON_COVERAGE.md",
+        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+      ],
+      "write_policy": "authorized_planning_only"
+    },
+    "draft": {
+      "owner": "Codex",
+      "primary": "yitian-chapter-writing",
+      "defaults": [
+        "yitian-jinyong-style"
+      ],
+      "post": [
+        "webnovel-chapter-titling"
+      ],
+      "documents": [
+        "tracking/当前状态.md",
+        "planning/INDEX.md",
+        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        "docs/CANON_COVERAGE.md"
+      ],
+      "write_policy": "draft_only"
+    },
+    "batch_draft": {
+      "owner": "Codex",
+      "primary": "yitian-chapter-writing",
+      "defaults": [
+        "yitian-jinyong-style"
+      ],
+      "post": [
+        "webnovel-chapter-titling"
+      ],
+      "documents": [
+        "tracking/当前状态.md",
+        "templates/chapter-batch-framework.md",
+        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        "docs/CANON_COVERAGE.md"
+      ],
+      "write_policy": "draft_only"
+    },
+    "revise_local": {
+      "owner": "Codex",
+      "primary": "yitian-revision-executor",
+      "defaults": [],
+      "post": [],
+      "documents": [],
+      "write_policy": "explicit_scope_only"
+    },
+    "revise_full": {
+      "owner": "Codex",
+      "primary": "yitian-revision-executor",
+      "defaults": [],
+      "post": [],
+      "documents": [],
+      "write_policy": "explicit_scope_only"
+    },
+    "review": {
+      "owner": "Work",
+      "primary": "yitian-text-audit",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "16_审校规则.md"
+      ],
+      "write_policy": "read_only"
+    },
+    "batch_review": {
+      "owner": "Work",
+      "primary": "yitian-text-audit",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "16_审校规则.md",
+        ".agents/skills/yitian-text-audit/references/batch-protocol.md"
+      ],
+      "write_policy": "read_only"
+    },
+    "pressure_review": {
+      "owner": "Work",
+      "primary": null,
+      "protocol": "16_审校规则.md",
+      "defaults": [
+        "yitian-crisis-expectation",
+        "yitian-serial-pacing"
+      ],
+      "post": [],
+      "documents": [
+        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        ".agents/skills/yitian-crisis-expectation/references/audit-and-handoff.md"
+      ],
+      "write_policy": "read_only"
+    },
+    "titling": {
+      "owner": "Current",
+      "primary": "webnovel-chapter-titling",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "config/project.json",
+        ".agents/skills/webnovel-chapter-titling/references/fanqie-profile.md"
+      ],
+      "write_policy": "proposal_only"
+    },
+    "canon_check": {
+      "owner": "Current",
+      "primary": "yitian-canon-butterfly",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "project/01_原著核验.md"
+      ],
+      "write_policy": "evidence_only"
+    },
+    "archive": {
+      "owner": "ChatGPTArchive",
+      "primary": null,
+      "protocol": "docs/ARCHIVE.md",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "正文/manifest.json",
+        "tracking/当前状态.md"
+      ],
+      "write_policy": "explicit_authorization_required"
+    },
+    "maintenance": {
+      "owner": "Current",
+      "primary": null,
+      "protocol": "docs/SKILL_MAINTENANCE.md",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "docs/ARCHITECTURE.md"
+      ],
+      "write_policy": "explicit_scope_only"
+    },
+    "canon_coverage_review": {
+      "owner": "Work",
+      "primary": "yitian-canon-butterfly",
+      "defaults": [],
+      "post": [],
+      "documents": [
+        "docs/CANON_COVERAGE.md",
+        "handoff/Work_原著覆盖复核.md"
+      ],
+      "write_policy": "read_only"
+    },
+    "experience_review": {
+      "owner": "Work",
+      "primary": null,
+      "protocol": "16_审校规则.md",
+      "defaults": [
+        "yitian-jinyong-style"
+      ],
+      "post": [],
+      "documents": [
+        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        "docs/FANQIE_STYLE_ACCEPTANCE.md"
+      ],
+      "write_policy": "read_only"
+    }
+  },
+  "notes": [
+    "每轮仅一个primary或protocol负责交付，专项不另起流程",
+    "owner是默认分工不是应用调用或权限证明",
+    "features由当前任务需要选择，工具只生成读取清单，不代表已读",
+    "写库授权始终来自作者实际指令，配置不授予权限",
+    "正文默认读取完整pro-final-v1.0方法和fanqie-wuxia适配；可选prose专项同样按SKILL入口读取两层，研究来源不加入常规读单",
+    "discussion用于实际后续构思而非纯事实问答；stage_plan和chapter_plan无需显式feature便默认加载crisis-expectation及本书适配",
+    "没有紧迫感或期待感的只读诊断用pressure_review；一般review按问题追加crisis或expectation，二者同指一技能并去重",
+    "按有效框架写正文不重复规划；获准自行构思或重构时，在实际规划环节加载crisis-expectation。自动触发不等于自动启动任何应用",
+    "实际构思先完成canon-butterfly的原著人物与行动前置检查；已有证据可复用，当前覆盖不可省略。正文核框架接口，关键遗漏定点补核，不重复全卷规划。",
+    "阶段覆盖先原著后方案；独立审查见canon_coverage_review。draft/batch_draft命令行须通过当前框架覆盖关卡；resolve仍只生成读单。",
+    "番茄为本书适配取向，不是平台算法；重大成果先核已有主观体验，保持/补强/延后/无需添加皆可。experience_review只生成只读读单，不代表独立审读已执行。",
+    "交付前择优嵌入原一次综合复核；实际规划默认读固定参考，不新增mode或审批。纯解释/只读审查不因此获写权；事件时点变更须回查知情、物件及后续接口。",
+    "review与batch_review由yitian-text-audit统筹，均为read_only；未指定范围才默认manifest全部正式正文，明确局部请求不扩大。",
+    "批量审查逐章完整覆盖并维护带版本的跨批证据；默认聊天报告，作者明确授权才可保存reviews/text-audit下的审查材料，绝不自动修改正式资料或原著回执。"
+  ]
+}

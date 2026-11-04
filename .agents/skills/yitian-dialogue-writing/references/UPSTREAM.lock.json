@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "status": "pinned_partial_reference",
+  "scope": "dialogue_conditions_reference_and_evidence_index_only",
+  "upstream": {
+    "repository": "wessfewf/muban",
+    "commit": "3325e64f6d8f3f9f7e39cf9508052ed0c9b9cf5d",
+    "release": "0.3.0-dialogue-conditions-v1",
+    "release_manifest": "releases/0.3.0-dialogue-conditions-v1.json",
+    "active_root_tree": "53f60f599d2bc6fc9d96912364b7985f1817a55a"
+  },
+  "mirrors": [
+    {
+      "local_path": ".agents/skills/yitian-dialogue-writing/references/dialogue-conditions.md",
+      "source_path": "versions/0.3.0/references/dialogue-conditions.md",
+      "git_blob_sha": "b340c1c6d4f34231740deb7221ab07fb521396d6",
+      "sha256": "350e618f94808ebcb539e7a3f7ca18ed9a6a96c094ca801e7b5d7da4f3470b30"
+    },
+    {
+      "local_path": "research/dialogue-conditions-v1/INDEX.tsv",
+      "source_path": "versions/0.3.0/research/books/yanyulou-dialogue-v1/INDEX.tsv",
+      "git_blob_sha": "3d806a0a2ac5b3479c240120b6a895f0536c20e2",
+      "sha256": "4e8b5e1fe786d3bd194a7457e778f9b1999f588650393a4580b42cd0f053a910"
+    }
+  ],
+  "host_adapter": ".agents/skills/yitian-dialogue-writing/references/wuxia-dialogue.md",
+  "host_base_commit": "097936e9b6229b4c3d4d2bd1e895f66f939d8c65",
+  "full_mother_installation": false,
+  "automatic_sync": false,
+  "fiction_adoption": false,
+  "independent_literary_certification": false,
+  "policy": "Mirrored bytes are immutable; project-specific changes belong to host_adapter. Upgrade explicitly from a verified upstream commit. No fixed rule counts, no chapter archive authorization.",
+  "prepared_on": "2026-10-10"
+}

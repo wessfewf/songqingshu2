@@ -1,43 +1,82 @@
-# 《倚天宋青书》重写版写作 Skill 路由
+# yitian2 Skill路由
 
-本目录从 `wessfewf/yitian-song-qingshu` 的固定版本迁入现有有效方法，不是新一轮 Skill 开发。来源及适配范围见 [Skill迁移记录](../../references/Skill迁移记录.md)。
+先读 [AGENTS](../../AGENTS.md)、[WORKFLOW](../../WORKFLOW.md) 和 [当前状态](../../tracking/当前状态.md)。方法架构来自宋青书仓库：一个主流程交付，专项按问题追加；角色分工按本书最新工作流。
 
-先读 [项目入口](../../AGENTS.md)、[创作工作流](../../创作工作流.md) 和 [当前创作快照](../../当前创作快照.md)。本目录只回答怎么写；新库的正文、真实状态和作者最新决定优先。源仓库旧章、阶段冻结方向及卡内原著经历不能当成本重写当前事实或已确认未来方案。
+**Pro定大方向 → Work逐章框架 → Codex正文 → 作者采用/授权 → ChatGPT归档。** 方法不负责自动调度应用，不假设跨窗口共享记忆。
 
-## 主流程与按需专项
+## 主流程
 
-| 本次请求 | 主流程 | 按问题追加的方法 |
+| 本轮任务 | 负责交付 | 默认追加/边界 |
 | --- | --- | --- |
-| 按有效框架新写正文 | [chapter-writing](yitian-chapter-writing/SKILL.md) | 默认配合 [jinyong-style](yitian-jinyong-style/SKILL.md)；人物、对白、战斗按本章实际需要读取 |
-| 局修、执行作者反馈、整章表达精修 | [revision-executor](yitian-revision-executor/SKILL.md) | 只围绕明确问题；不因修句重新设计剧情 |
-| 阶段方向、章纲、分章、改线 | [plot-planning](yitian-plot-planning/SKILL.md) | 默认配合 [crisis-expectation](yitian-crisis-expectation/SKILL.md) 及 [serial-pacing](yitian-serial-pacing/SKILL.md)；已有有效框架不由正文端重开规划 |
-| 单独起、改章节名 | [revision-executor](yitian-revision-executor/SKILL.md) | 定点读取 [章节命名](yitian-chapter-writing/references/chapter-titles.md) |
-| 只评价、只读复核 | 项目入口规定的只读范围 | 对事件平、拖、缺少牵引的问题读 [危机与期待审查页](yitian-crisis-expectation/references/audit-and-handoff.md)，其他专项按问题选用；评价不自动授权改稿 |
-| 已授权归档 | [项目入口](../../AGENTS.md) 与 [工作流](../../创作工作流.md) | 归档不是新写 Skill，不重做章节规划 |
+| 大方向、阶段、下一章构思、逐章或批次框架、施工卡、改线、后续讨论 | [yitian-plot-planning](yitian-plot-planning/SKILL.md) | **先默认加载 [canon-butterfly](yitian-canon-butterfly/SKILL.md)完成原著人物/行动前置检查，再加载 [crisis-expectation](yitian-crisis-expectation/SKILL.md) 和本书适配，设计事件动力；涉及章节分配再结合serial-pacing。** Pro上位/Work逐章，不重新做两套规划 |
+| 新章、补写、连续正文 | [yitian-chapter-writing](yitian-chapter-writing/SKILL.md) | 默认完整武侠文风＋本书番茄适配；最后核章名；按有效框架不重新规划。作者授权自行构思、补全缺失框架时，实际构思环节须加载crisis-expectation |
+| 局部改稿、整章精修、去机械表达 | [yitian-revision-executor](yitian-revision-executor/SKILL.md) | 只按实际问题追加专项，不扩大授权；事件重构才用crisis-expectation，不把只改台词变成改线 |
+| 起章名/改名/批量审名 | [webnovel-chapter-titling](webnovel-chapter-titling/SKILL.md) | 独立命名不调用正文或危机规划流程 |
+| 单章/多章/整稿只读审查 | [yitian-text-audit](yitian-text-audit/SKILL.md) | 沿用[16_审校规则](../../16_审校规则.md)，review与batch_review均只交证据；反馈紧迫感、期待感、平、拖、路遇串联仍可用pressure_review |
+| 正式归档 | [归档协议](../../docs/ARCHIVE.md) | 非Skill，不生成新剧情 |
+| 架构/Skill维护 | [维护协议](../../docs/SKILL_MAINTENANCE.md) | 读方法不等于启动它写正文 |
 
-## 新章的最小读取包
+## 正文批量审查（2026-10-13）
 
-首次进入或缺少上下文时，读取入口、当前快照、上一章足以承接的正文、Work最新有效框架、一个主Skill及真正相关人物卡／专项。已读未变内容复用；出现具体疑点才补台账、旧章或原著资料。一个主流程负责交付，专项结论并入同一次检查，不接力全章重写。
+“审前N章”“整本体检”“让Work批量审稿”使用[yitian-text-audit](yitian-text-audit/SKILL.md)，多批加读[分批协议](yitian-text-audit/references/batch-protocol.md)。未指定范围才默认manifest全部正式正文；明确单章/局部则不扩大。先逐章完整阅读，再定点核证，最后检查跨批依赖并去重；不能拿目录、摘要或脚本遍历代替实审。
 
-完整分工遵循项目工作流：Chat Pro逐段大纲 → 作者与Chat／Work收敛唯一有效稿 → Work按实际故事自然分章 → Codex连续写作、自修与实测 → 作者确认或明确授权归档 → 回写实际状态，再调整下一自然批。用户本轮授权例外按当前指令执行，不把一次例外变成永久改制。
+普通review与新增batch_review保持read_only。默认聊天报告；作者明确授权才可保存`reviews/text-audit/<run-id>/`内的审查材料，不能改正文、设定、规划、正式台账或原著放行回执。未实际启动子Agent就写单Work分轨审查，不冒称多人盲审。零问题合法，不用AI率、固定钩子或问题配额验收。
 
-## 专项入口
+[Work启动交接](../../handoff/Work_正文批量审查.md)｜[本书核查表](yitian-text-audit/references/yitian2-checklist.md)｜[证据报告](yitian-text-audit/references/evidence-and-report.md)｜[来源与取舍](yitian-text-audit/references/SOURCES.md)。不为每章增加固定二审，不改变原生产分工。
 
-- [人物表现](yitian-character-portrayal/SKILL.md)：需要关键决策、重要对白或高压反应的人格差异时，按 [七人人物索引](yitian-character-portrayal/references/INDEX.md) 定向读卡。仅提及或普通短答不批量加载。
-- [对白](yitian-dialogue-writing/SKILL.md)：重要交流的信息组织、谈判试探或关系互动需要细化时读取；普通对白不触发全覆盖终审。
-- [战斗](yitian-combat-writing/SKILL.md)：复杂交锋、群战、追逃、空间与胜负条件。
-- [人物关系](yitian-character-relationship/SKILL.md)：实质关系转变或作者专项检查；稳定关系日常互动不自动加载。
-- [原著与蝴蝶效应](yitian-canon-butterfly/SKILL.md)：原著成立条件有具体疑点时定点查证；不恢复被正文改变的结果。
-- [传统武侠文风](yitian-jinyong-style/SKILL.md)：完整创作默认表达层，不决定知情、胜负或当前状态。
-- [危机与期待](yitian-crisis-expectation/SKILL.md)：规划任务的事件结构专项，配合 [项目适配](yitian-crisis-expectation/references/project-profile.md)；[案例库](yitian-crisis-expectation/references/canon-cases.md) 按难点选读，不每章通读。
-- [连续节奏](yitian-serial-pacing/SKILL.md)：在同一份规划中复核章节功能、回报分配和重复，不另造第二套主方案。
+## 原著推演的默认触发
 
-## 资料与授权边界
+discussion、stage_plan、chapter_plan默认加载canon-butterfly；每次构思都核相关原著人物行动，按本书变化逐项推演，记录顾的记忆与准备。完整规则见该Skill“构思前置检查”，入口硬要求见AGENTS 2.1。正文只核有效框架的接口，遗漏则定点补核；不强制所有原著人物照常入场，不把核验变成第二个主规划。
 
-人物卡只供稳定表现方法，实时位置、伤势、知情、物件和能力从本库快照及tracking读取。迁入的旧章例证、原著证据评级和源项目冻结方向均保留出处层级，不能由复制文件自动升级为新库事实。
+## 危机与期待的默认触发
 
-本轮已允许内部交接；实际收到且需保存的有效框架可依项目工作流放入handoff并标明版本、范围和状态。未收到完整内容的总纲／71卡只登记来源与待办，不假称全文已存。此项为本轮明确授权适配，不沿用源仓“施工卡一概不入库”的旧存储限制。
+“下一部分怎么写”“下一章框架”“给施工卡”“自己规划后续”“光明顶路上没有紧迫感”等自然语言请求，按实际任务选择discussion、stage_plan、chapter_plan或只读pressure_review。前三种规划模式的defaults已经包含新技能，使用者不必再手工指定crisis功能。
 
-新写或修订默认仍是草稿。作者明确授权的归档按入口执行，不把“已写出”“审读建议”“已授权归档当前稿”混为用户逐章终审。未经确认的候选Skill规则不迁入，也不因本次开头反馈增设新的永久写作规则。
+先读 [技能主文件](yitian-crisis-expectation/SKILL.md) 和 [顾长衡适配](yitian-crisis-expectation/references/project-profile.md)。需要具体参照时选读 [原著五十例](yitian-crisis-expectation/references/canon-cases.md)，审读看 [审查与交付](yitian-crisis-expectation/references/audit-and-handoff.md)。不每章重复通读全部案例，也不把技能中的示例当成新剧情授权。
 
-共用保真、修改与交付要求见 [写作约定](写作约定.md)。
+普通review可按问题加crisis或expectation；两者映射同一技能，读取列表去重。纯事实核验用canon_check，不为一个事实问题启动阶段规划。配置只生成读单，不证明已读或已启动其他应用。
+
+## 专项
+
+| 专项 | 触发 | 不负责 |
+| --- | --- | --- |
+| [crisis-expectation](yitian-crisis-expectation/SKILL.md) | 规划默认；事件平、路遇可删、画外不推进、危机接力、期待空转 | 擅改事实/采用稿、封金手指、凭空杀人、另起一套大纲 |
+| [serial-pacing](yitian-serial-pacing/SKILL.md) | 连续章作用、回报/压力、现场同构、期待拖延 | 新剧情、事实、战力、正文；不重复设计主悬事 |
+| [canon-butterfly](yitian-canon-butterfly/SKILL.md) | 实际构思默认前置检查；原著疑点或条件已变时定点延伸 | 全书例行考据、重新定大纲 |
+| [character-portrayal](yitian-character-portrayal/SKILL.md) | 重要个性对白、决策、高压反应 | 当前能力/伤势/关系状态 |
+| [character-relationship](yitian-character-relationship/SKILL.md) | 拜师、结盟、信任、决裂、感情实质变化 | 普通短答、稳定性格 |
+| [dialogue-writing](yitian-dialogue-writing/SKILL.md) | 成段交流，包括医治、引路、教学、熟人相处与谈判；孤立短答不强制展开 | 改剧情、强加互怼、每句必须独特 |
+| [combat-writing](yitian-combat-writing/SKILL.md) | 正式战斗、追逃、阵法、救援 | 一般拿物动作、另造战力体系 |
+| [jinyong-style](yitian-jinyong-style/SKILL.md) | 完整正文或明确文风任务；保留pro-final-v1.0全部13部分 | 仿写原著段落、剧情/关系改线 |
+
+## 默认文风的两层读取
+
+完整创作默认读取[yitian-jinyong-style完整版](yitian-jinyong-style/SKILL.md)与[fanqie-wuxia适配层](yitian-jinyong-style/references/fanqie-wuxia.md)。前者保留13部分完整方法和4组原创正例，后者叠加本书修炼简写、反噬直接增功、回报清楚与口语取向，不能用适配页替代完整方法。
+
+修订或只读评价确需文风专项时，也读取这两层，但不改变原任务的修改/只读范围。已读且文件未变可复用。[来源与保留核对](yitian-jinyong-style/references/SOURCE.md)只在维护或溯源时读取，不要求每章加载旧研究包。该适配层仍属于原Skill，不单独计为一个Skill。
+
+## 番茄适配的执行与验收
+
+当前默认叠加层为[fanqie-wuxia](yitian-jinyong-style/references/fanqie-wuxia.md)，旧faloo-wuxia路径只作兼容导航，不再持有第二套现行规则。保留完整13部分底层。重大成果先检查主观体验是否已有，再作保持、补强、延后或无需添加的裁决；不按心理字数验收。
+
+只诊断此问题可用experience_review，仍只读、仍一次综合检查。普通修稿按问题追加文风；不要求每章Work再审。方法对照见[案例](yitian-jinyong-style/references/fanqie-cases.md)，真实验证分工见[验收说明](../../docs/FANQIE_STYLE_ACCEPTANCE.md)。规划继续按作者要求在聊天输出，本次维护不把新规划写库。
+
+## 当前对白条件参考（2026-10-10）
+
+正文、对白、修稿与审读入口已接入[条件参考](yitian-dialogue-writing/references/dialogue-conditions.md)，以[UPSTREAM.lock.json](yitian-dialogue-writing/references/UPSTREAM.lock.json)锁定母版`0.3.0-dialogue-conditions-v1`。这是现有对白Skill的一份参考快照，不是全套母版安装，也不新增第13个Skill。首次需要时读短参考，后续同版本复用；有具体困难才选案例。
+
+本书关系取[武侠适配](yitian-dialogue-writing/references/wuxia-dialogue.md)，[六处带原稿候选](../../research/dialogue-conditions-v1/CANDIDATES.md)只供比较，[20项条件题](../../research/dialogue-conditions-v1/EVALUATION.json)不冒充已通过的文学测试。原文A/B交接继续可读，不再默认重复同两场测试。来源范围和工程验证见[接入说明](../../docs/DIALOGUE_CONDITIONS_ADOPTION.md)，生产使用见[Codex交接](../../handoff/Codex_对白条件化生产使用.md)。
+
+## 读取原则
+
+普通章读当前有效前文、Work框架、相关事实和一个主Skill。卡里出现高手名字不意味着加载所有人物卡；角色真正承担个性表现时才按人物INDEX读取。角色别称不得让顾自动识破真身。
+
+已读且版本未变可复用。专项返回当前问题结论，合并一次检查；不要把流水线变成多个模型各重写全章。没有对应新资料时说明范围，不虚构路径。
+
+共有13个Skill；机器定义见 [ROUTING.json](ROUTING.json)。新增/改名必须同步机器定义、此页和config；一次性选题研究与项目设定不另做Skill。共同保真规则见 [写作约定](写作约定.md)。
+
+## 2026-10-11：交付前择优
+
+实际discussion、stage_plan、chapter_plan在原综合检查中默认读取[择优方法](yitian-plot-planning/references/choice-review.md)，同版本可复用。它检查成立之外的时点、必要性与呈现选择，并回查改后接口；原案、安静回报和最新作者决定都受保护。不加顶层Skill、审批、必改配额或文学评分。[固定来源](yitian-plot-planning/references/CHOICE_REVIEW.lock.json)｜[本书适配与验证边界](../../docs/PLANNING_CHOICE_REVIEW.md)。
+
+只接入这一份方法快照，未迁移整套剧情母版，未改变已有对白来源锁。正文按有效卡写作、纯解释、只读审查、格式和归档仍受各自权限约束；维护不替换已采纳剧情，也不自动把旧原著覆盖回执改为ready。

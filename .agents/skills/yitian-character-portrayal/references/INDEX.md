@@ -1,21 +1,27 @@
-# 首批及近期接口人物表现卡索引
+# 人物表现卡索引
 
-本文件只索引本次从源仓迁入的七张卡，不是全书角色清单。源仓完整索引保留在[固定版本](https://github.com/wessfewf/yitian-song-qingshu/blob/6ac5a6f569b4f2b9be6e1a99c304b081e1ab7585/.agents/skills/yitian-character-portrayal/references/INDEX.md)。别称须结合实际辈分、阶段与场景判断，不代表视角人物知道伪装真身。
+先按实际需要读取，不因同场或被提到就全读。模糊“师父/教主/师太”结合说话人、时间与在场判断。使用边界见 CANON-BASELINE.md。卡不替代 project/04_人物与资源.md 或实时台账。
 
-| 标准人物 | 常见称呼（须结合场景） | 本地表现卡 | 来源类型 |
+## 当前生产卡
+
+| 人物 | 检索提示（不是视角知情） | 卡 | 来源状态 |
 | --- | --- | --- | --- |
-| 宋青书 | 青书 | [宋青书](song-qingshu.md) | 源项目重写人格方法 |
-| 宋远桥 | 父亲、宋大侠、大师兄 | [宋远桥](song-yuanqiao.md) | 原著人格方法 |
-| 张三丰 | 张真人、太师父 | [张三丰](zhang-sanfeng.md) | 原著人格方法 |
-| 俞岱岩 | 三叔、俞三侠、三师兄 | [俞岱岩](yu-daiyan.md) | 原著人格方法 |
-| 张松溪 | 四叔、张四侠、四师兄 | [张松溪](zhang-songxi.md) | 原著人格方法 |
-| 张翠山 | 五叔、张五侠、五师兄 | [张翠山](zhang-cuishan.md) | 原著人格方法 |
-| 莫声谷 | 七叔、莫七侠、七师弟 | [莫声谷](mo-shenggu.md) | 原著人格方法 |
+| 顾长衡 | 顾师弟、顾少侠 | gu-changheng.md | project-guidance |
+| 宗维侠 | 宗前辈；顾的师父 | zong-weixia.md | project-guidance |
+| 许定川 | 许师兄 | xu-dingchuan.md | project-guidance |
+| 孙明 | 同门弟子 | sun-ming.md | project-guidance |
+| 邵景山 | 崆峒同辈对头；当前留山 | shao-jingshan.md | project-guidance |
+| 罗嵩 | 地方旧敌 | chisha-opponents.md | deprecated-mixed；只读其中当前罗嵩墓碑说明 |
+| 张无忌 | 曾阿牛；教主称呼限相应阶段 | zhang-wuji.md | adapted-guidance |
+| 殷离 | 阿离、蛛儿；顾须有识别来源 | yin-li.md | project-guidance |
+| 周芷若 | 周姑娘；不能提前称掌门 | zhou-zhiruo.md | adapted-guidance |
+| 灭绝师太 | 峨眉师太/掌门需结合上下文 | mie-jue.md | adapted-guidance |
+| 韦一笑 | 青翼蝠王；不能据蒙面自动定真身 | wei-yixiao.md | adapted-guidance |
+| 张三丰 | 张真人 | zhang-sanfeng.md | project-guidance |
 
-## 使用边界
+## 已废弃卡
 
-- 本次迁入一张项目重写卡、六张原著卡；源卡的`evidence-backed`等评级是既有建设记录，不表示本次重新核验原著。证据边界见 [CANON-BASELINE](CANON-BASELINE.md)。
-- 卡片中的年龄、原著生死、伤势、后期经历及源项目冻结方向不得代替本库实时状态，也不自动成为本重写已确认未来方案。当前事实看 [快照](../../../../当前创作快照.md) 和 [人物与知情](../../../../tracking/人物与知情.md)。
-- 人格归纳按阶段、关系对象和压力条件使用，不把一次表现升级为每场必然；普通应答不要求句句独有口吻。
-- 已读未变资料复用。仅定向补读相关人物，缺少某卡不自动发起建卡或全库阅读。后续确实需要其他角色时，再按授权从固定来源补入或以实际正文判断。
-- 尚未迁入的角色不建立空卡；仅提及不等于需要新增卡。
+- he-yingyan.md：status=deprecated；何应岩/催脉退出当前首卷。
+- chisha-opponents.md：赵横、丘茂、赤砂堡/催脉部分全部废弃；仅罗嵩“地方旧敌”当前功能可参考。
+
+未列人物先用可靠本书资料和定点核验，不借旧仓库卡自动带入关系、能力和未来。

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "repository": "wessfewf/muban",
+  "commit": "dbb6e6990e482e029153bc27a7cf217523506cad",
+  "release": "0.1.1",
+  "source_path": "plot/references/choice-review.md",
+  "local_path": ".agents/skills/yitian-plot-planning/references/choice-review.md",
+  "sha256": "77e71480092de102848b09040b3ec5fc83540137fd2179a4239de89e02b29b1b",
+  "git_blob": "c9bea055ee6804ddb03ea85b200b50b83a084bef",
+  "bytes": 4967,
+  "scope": "single_reference_snapshot_not_full_plot_install",
+  "policy": "edit_upstream_then_explicitly_sync",
+  "independent_literary_validation": false
+}

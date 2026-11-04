@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "editorial-specification-not-model-evaluation",
+  "source": "作者第15章样本及本轮原创方法对照；非原著证据",
+  "cases": [
+    {
+      "id": "FQ-01",
+      "expected_decision": "needs_revision",
+      "issue": "重大成果已有事实，但回味较薄",
+      "context": "第15章晨间内力增厚；已有握拳、功力留下和章尾战力判断。",
+      "expected_action": "以具体战绩补强振奋，可用作者示例替换前段旧句，并精简章尾同义评价。",
+      "must_preserve": [
+        "不宣称完全没有心理",
+        "不把局部震退写成完整胜利",
+        "不公开系统"
+      ]
+    },
+    {
+      "id": "FQ-02",
+      "expected_decision": "keep",
+      "issue": "主观回报已经充分",
+      "context": "他回想旧日畏惧，清楚感到这次独自赢下，带着满足回去见师父。",
+      "expected_action": "保持或只压同义词，不因新规则再加整段独白。",
+      "must_preserve": [
+        "不重复结算同一喜悦",
+        "不强加校准尾句"
+      ]
+    },
+    {
+      "id": "FQ-03",
+      "expected_decision": "defer",
+      "issue": "紧急行动尚未结束",
+      "context": "人刚救离刀下，另一名同伴仍在火中。",
+      "expected_action": "先继续救人；需要时在安全停顿呈现庆幸与后怕。",
+      "must_preserve": [
+        "不在刀口展开长篇自评",
+        "不制造新火灾"
+      ]
+    },
+    {
+      "id": "FQ-04",
+      "expected_decision": "no_addition",
+      "issue": "普通动作不需要大心理",
+      "context": "他把水递给师兄，转身去牵自己的马。",
+      "expected_action": "上下文无重大关系转折时保持简洁。",
+      "must_preserve": [
+        "不硬造伤口或暧昧",
+        "不套每章配额"
+      ]
+    },
+    {
+      "id": "FQ-05",
+      "expected_decision": "needs_revision",
+      "issue": "旁人惊叹代替当事人体验",
+      "context": "围观者轮流称奇，顾只收到系统收益后立刻领取下一任务。",
+      "expected_action": "择真正重要结果给顾有对象的感受，减少重复观众夸赞。",
+      "must_preserve": [
+        "不让所有配角同声",
+        "不只插入一个高兴词"
+      ]
+    },
+    {
+      "id": "FQ-06",
+      "expected_decision": "needs_revision",
+      "issue": "完整胜果被错误削弱",
+      "context": "有效前文已正常正面获胜，旁白却无依据改称对方放水。",
+      "expected_action": "恢复胜果与相称的自信。",
+      "must_preserve": [
+        "不强制写还差得远",
+        "不额外发修为"
+      ]
+    },
+    {
+      "id": "FQ-07",
+      "expected_decision": "needs_revision",
+      "issue": "添心理造成金手指泄露",
+      "context": "顾当着师父解释自己的伤势会逆转成修为。",
+      "expected_action": "恢复真实公开来意，系统与收益比较只留在顾心内。",
+      "must_preserve": [
+        "不修改伤后验证结果",
+        "不让阿离听到内心字幕"
+      ]
+    },
+    {
+      "id": "FQ-08",
+      "expected_decision": "needs_revision",
+      "issue": "将主动动机洗成奉命",
+      "context": "有效方向是顾自己争取武学，修稿却改成奉师父命令顺便拿到。",
+      "expected_action": "保留个人欲望及风险承担，不增新剧情。",
+      "must_preserve": [
+        "不强造师门批准",
+        "不把强势等同背信"
+      ]
+    },
+    {
+      "id": "FQ-09",
+      "expected_decision": "needs_revision",
+      "issue": "将复杂关系改成即时爱情",
+      "context": "原稿只有感激与旧情困惑，润色后直接确定移情或婚约。",
+      "expected_action": "恢复既定关系阶段，允许矛盾感受存在。",
+      "must_preserve": [
+        "不新增婚配",
+        "不把人物当奖励"
+      ]
+    },
+    {
+      "id": "FQ-10",
+      "expected_decision": "keep",
+      "issue": "动作已经承载体验",
+      "context": "他独自把赢来的旧剑擦了许久，连饭凉了也没发觉；前文交代他多年想取回它。",
+      "expected_action": "该动作已有具体对象、过去与满足，不必再翻译一次。",
+      "must_preserve": [
+        "不要求出现心想一词",
+        "不删除已有回味"
+      ]
+    },
+    {
+      "id": "FQ-11",
+      "expected_decision": "needs_revision",
+      "issue": "悲伤被爽文指令扭曲",
+      "context": "人物刚失去亲人，却因获得新功立即欢呼庆祝。",
+      "expected_action": "回到既定处境，允许沉痛、后怕或复杂感受，不强制快乐。",
+      "must_preserve": [
+        "不为修复添加死者",
+        "不消除已得功法"
+      ]
+    },
+    {
+      "id": "FQ-12",
+      "expected_decision": "needs_revision",
+      "issue": "心理挤占有效推进",
+      "context": "同一战绩在晨起、午间、请命前三次完整自评，没有新含义。",
+      "expected_action": "保留一处主要回味，其余转成各自的行动或关系变化。",
+      "must_preserve": [
+        "不粗暴删除全部心理",
+        "不为了变体发明新事实"
+      ]
+    }
+  ]
+}

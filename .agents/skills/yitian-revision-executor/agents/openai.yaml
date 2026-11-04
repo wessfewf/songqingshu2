@@ -1,6 +1,0 @@
-interface:
-  display_name: "倚天·正文修改"
-  short_description: "按用户范围执行正文修订、表达精修与去AI味，并保护剧情连续性"
-  default_prompt: "使用 $yitian-revision-executor 按用户指定范围修订或精修当前正文，保留未授权改变的剧情。"
-policy:
-  allow_implicit_invocation: true
