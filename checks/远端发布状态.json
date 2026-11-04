@@ -4,37 +4,36 @@
   "status": "published_verified",
   "source_date": "2026-11-04",
   "publication_date": "2026-11-04",
-  "source_sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36",
-  "base_commit": "73a3ea901887e3ba7b801d9001d5d0c2a6f41666",
-  "content_commit": "53fb783e5982b87d6cc6381f3e703d83c8a4bf99",
-  "remote_commit": "53fb783e5982b87d6cc6381f3e703d83c8a4bf99",
+  "source_sha256": "ec82b043c3725dd93d591f5fef5921714555ddce0e89320bf8c766a9fb5ed6d3",
+  "base_commit": "790d4a6ece992db9bfa1def86c877efc164cd935",
+  "content_commit": "c1381d2fc808c88f15d27e1c4efcc104e8bb8b32",
+  "remote_commit": "c1381d2fc808c88f15d27e1c4efcc104e8bb8b32",
   "verified_visibility": "private",
   "verified_default_branch": "main",
   "total_chapters": 23,
-  "total_visible_chars": 51502,
+  "total_visible_chars": 51535,
   "first_11_visible_chars": 25929,
   "chapters_modified": [
-    10,
-    11,
-    12,
-    15,
-    16
+    13
   ],
-  "other_chapter_bodies": "unchanged from predecessor of the content commit",
-  "combined_sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36",
-  "latest_version_record": "versions/2026-11-04_交手脱身与宋青书王盘山预感局修.md",
+  "other_chapter_bodies": "unchanged from previous content commit",
+  "combined_sha256": "ec82b043c3725dd93d591f5fef5921714555ddce0e89320bf8c766a9fb5ed6d3",
+  "latest_version_record": "versions/2026-11-04_第13章对话归属局修.md",
   "prior_verified_publication": {
     "content_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
     "source_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da"
   },
-  "review_status": "author-authorized targeted fiction revision; no new independent Work full-text review",
+  "review_status": "author requested targeted dialogue speaker clarification; no independent full-text review",
   "validation_scope": {
-    "git_main_head": "verified at content commit",
+    "git_main_head": "verified",
     "private_repository": true,
     "five_modified_files": "all five Git blob SHAs and visible-character counts verified after remote commit",
     "plot_markers": "Song Qingshu's Wangpanshan memory, active boat escape, Zhang's personal extraction, Yuan Yin's permanent eye injury, unchanged Longmen reward and chapter 23 exit verified",
     "full_project_script": "not rerun; previously disclosed cross-project link validation errors are not reclassified as passed",
-    "previous_project_check_errors": 46
+    "previous_project_check_errors": 46,
+    "chapter13_blob": "verified",
+    "chapter13_visible_chars": 2125,
+    "manifest_visible_total": 51535
   },
-  "note": "The following commit updates only this publication-status file; content_commit and remote_commit point to the actual verified prose/manifest commit."
+  "note": "content_commit is verified prose/manifest content commit; this metadata-only update follows it."
 }
