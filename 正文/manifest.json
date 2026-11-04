@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-04第13章对话归属局修，其他章节原字节保留",
+  "current_version": "2026-11-04作者确认第10章心理精简版；第13章候选尚未入库",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/2026-11-04_第13章对话归属局修.md",
-    "scope": "作者指出第13章开头阿顺与宋青书对话说话人不清，已授权定点修订并写回仓库；明确阿顺两句、宋青书回答以及阿顺与俞莲舟之间的场景切换，其他剧情与章节不变。"
+    "record": "versions/2026-11-04_第10章心理精简归档记录.md",
+    "scope": "作者仅明确采用上一条完整第10章候选稿：删去第10章宋青书过早回忆王盘山/谢逊/十年失踪，只保留他确认追出去的是张翠山、认定文士为殷素素和两人眼前暂可无虞的心理；本轮第13章重写候选未获授权，保持现行正文逐字不变。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 23,
-  "total_visible_chars": 51535,
+  "total_visible_chars": 51322,
   "chapters": [
     {
       "number": 1,
@@ -125,12 +125,12 @@
       "number": 10,
       "title": "烧不尽的龙门",
       "path": "正文/第10章_烧不尽的龙门.md",
-      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
+      "version": "2026-11-04作者确认第10章精简心理版",
       "status": "authorized_current",
-      "visible_chars": 2334,
-      "sha256": "34d1441947373151166ee4d84fd0ddb29cc8db2a4c136c09ea85033619773cb2",
-      "normalized_body_sha256": "d91dcaa462e5fef4ffb7c6d63c1c6e739cac022dd27ecb737831fff12b514844",
-      "source_file_bytes": 7146,
+      "visible_chars": 2121,
+      "sha256": "88da22b87c5a43cd08a07b189acd195ebe8d581a0d05371237714e9a96d7c0fb",
+      "normalized_body_sha256": "f86337b39177da06999dd422ef4a0ae207c9e858cbff4e92aa42b2a32cd7b2a7",
+      "source_file_bytes": 6499,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
@@ -293,7 +293,7 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "ec82b043c3725dd93d591f5fef5921714555ddce0e89320bf8c766a9fb5ed6d3"
+    "sha256": "64daaccf36492c9477db1ea832dc479c7307d341f888ba82b1865ac93431f26d"
   },
   "content_version": "01—10前版_11—16江船疗伤局修_17—23现行",
   "content_authorization": {
