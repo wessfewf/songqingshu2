@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-04作者局修10、11、12、15、16；其余沿用正式稿",
+  "current_version": "2026-11-04第13章对话归属局修，其他章节原字节保留",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/2026-11-04_交手脱身与宋青书王盘山预感局修.md",
-    "scope": "用户明确采用原书第19—20章的战斗中脱身、江船远遁、渔棚由张翠山亲自取三枚梅花镖的主要动作线，并要求补宋青书对五叔与殷素素相识、之后同赴王盘山的原著记忆。直接更改现行第10、11、12、15、16章及必要台账；保留殷素素已向张翠山承认伤俞、圆音右眼永久失明、龙门收网和新13—23其余事实。"
+    "record": "versions/2026-11-04_第13章对话归属局修.md",
+    "scope": "作者指出第13章开头阿顺与宋青书对话说话人不清，已授权定点修订并写回仓库；明确阿顺两句、宋青书回答以及阿顺与俞莲舟之间的场景切换，其他剧情与章节不变。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 23,
-  "total_visible_chars": 51502,
+  "total_visible_chars": 51535,
   "chapters": [
     {
       "number": 1,
@@ -161,12 +161,12 @@
       "number": 13,
       "title": "催命药",
       "path": "正文/第13章_催命药.md",
-      "version": "2026-11-04作者授权江船疗伤局修",
+      "version": "2026-11-04作者授权第13章说话人澄清局修",
       "status": "authorized_current",
-      "visible_chars": 2092,
-      "sha256": "68e3f9bd899c5e0dc88206a703be1154fa4522efbd936c2cf112c0db03c412a0",
-      "normalized_body_sha256": "0a785883fc11764cfc2a6c5468641e987bb0b2cd31902834529c56d66d23630d",
-      "source_file_bytes": 6437,
+      "visible_chars": 2125,
+      "sha256": "699d223274496e17c36f7db05acf1fdef6f0c045fd7a541d1f624870769fbe5d",
+      "normalized_body_sha256": "3ca598c7b14039e36e2d9507b97ff0089206f2e55ee66c9263680fae9a662194",
+      "source_file_bytes": 6530,
       "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
     },
     {
@@ -293,7 +293,7 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36"
+    "sha256": "ec82b043c3725dd93d591f5fef5921714555ddce0e89320bf8c766a9fb5ed6d3"
   },
   "content_version": "01—10前版_11—16江船疗伤局修_17—23现行",
   "content_authorization": {
