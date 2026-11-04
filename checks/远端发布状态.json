@@ -1,12 +1,12 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "source_date": "2026-11-04",
   "source_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da",
   "base_commit": "6fd53d6b666dd8967e7152835557db30003a162d",
-  "content_commit": null,
-  "remote_commit": null,
+  "content_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
+  "remote_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
   "chapters_renamed": 23,
   "body_changed_chapters": 0,
   "total_chapters": 23,
@@ -22,7 +22,7 @@
     "verified_default_branch": "main"
   },
   "review_status": "author-authorized chapter-title and skill update; no prose rewrite or independent full-text review",
-  "note": "content_commit will identify the verified title/content commit; recording its readback is a subsequent metadata-only commit.",
+  "note": "content_commit identifies the verified title/content commit. Publishing this status file is a subsequent metadata-only commit; remaining cross-project link failures are separately disclosed.",
   "validation_scope": {
     "title_skill": "passed",
     "titling_route": "passed",
@@ -31,5 +31,13 @@
     "preexisting_remaining_errors": 46,
     "new_errors": 0,
     "report": "versions/2026-11-04_章节更名检查报告.json"
-  }
+  },
+  "publication_date": "2026-11-04",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_tree": "2a468a3b945e624a3c09cfcf2175127defecfd60",
+  "remote_files_verified_by_tree": 162,
+  "changed_files_read_back": 48,
+  "chapter_files_read_back": 23,
+  "readback": "Fetched all 48 changed files at the content commit and compared full UTF-8 content with the validated intended files; all matched. The full 162-file tree also matched expected Git blob hashes. All 23 chapter bodies after the first LF remain byte-identical to the baseline. Main branch and private visibility verified."
 }
