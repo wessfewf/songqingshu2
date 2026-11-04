@@ -3,41 +3,38 @@
   "required_visibility": "private",
   "status": "published_verified",
   "source_date": "2026-11-04",
-  "source_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da",
-  "base_commit": "6fd53d6b666dd8967e7152835557db30003a162d",
-  "content_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
-  "remote_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
-  "chapters_renamed": 23,
-  "body_changed_chapters": 0,
-  "total_chapters": 23,
-  "total_visible_chars": 51132,
-  "new_01_23_assembly_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da",
-  "title_version": "2026-11-04_章节命名Skill_v1.0全量更名",
-  "verification_record": "versions/2026-11-04_全章更名正文保真核验.json",
-  "prior_verified_publication": {
-    "content_commit": "937d2452a6b5267aa0ba8c0c59bc3873612dcb38",
-    "remote_commit": "937d2452a6b5267aa0ba8c0c59bc3873612dcb38",
-    "source_sha256": "7b4d4b33d38e0e77282ce743529cac3d4bfb2b06c8e1f0eba8575878362a03d4",
-    "verified_visibility": "private",
-    "verified_default_branch": "main"
-  },
-  "review_status": "author-authorized chapter-title and skill update; no prose rewrite or independent full-text review",
-  "note": "content_commit identifies the verified title/content commit. Publishing this status file is a subsequent metadata-only commit; remaining cross-project link failures are separately disclosed.",
-  "validation_scope": {
-    "title_skill": "passed",
-    "titling_route": "passed",
-    "body_bytes_unchanged": true,
-    "project_check": "failed_with_preexisting_cross_project_links",
-    "preexisting_remaining_errors": 46,
-    "new_errors": 0,
-    "report": "versions/2026-11-04_章节更名检查报告.json"
-  },
   "publication_date": "2026-11-04",
+  "source_sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36",
+  "base_commit": "73a3ea901887e3ba7b801d9001d5d0c2a6f41666",
+  "content_commit": "53fb783e5982b87d6cc6381f3e703d83c8a4bf99",
+  "remote_commit": "53fb783e5982b87d6cc6381f3e703d83c8a4bf99",
   "verified_visibility": "private",
   "verified_default_branch": "main",
-  "verified_tree": "2a468a3b945e624a3c09cfcf2175127defecfd60",
-  "remote_files_verified_by_tree": 162,
-  "changed_files_read_back": 48,
-  "chapter_files_read_back": 23,
-  "readback": "Fetched all 48 changed files at the content commit and compared full UTF-8 content with the validated intended files; all matched. The full 162-file tree also matched expected Git blob hashes. All 23 chapter bodies after the first LF remain byte-identical to the baseline. Main branch and private visibility verified."
+  "total_chapters": 23,
+  "total_visible_chars": 51502,
+  "first_11_visible_chars": 25929,
+  "chapters_modified": [
+    10,
+    11,
+    12,
+    15,
+    16
+  ],
+  "other_chapter_bodies": "unchanged from predecessor of the content commit",
+  "combined_sha256": "d48db2fcabf139e9bc34a278db39163127e9bd999b24366bdb01423374e2fb36",
+  "latest_version_record": "versions/2026-11-04_交手脱身与宋青书王盘山预感局修.md",
+  "prior_verified_publication": {
+    "content_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
+    "source_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da"
+  },
+  "review_status": "author-authorized targeted fiction revision; no new independent Work full-text review",
+  "validation_scope": {
+    "git_main_head": "verified at content commit",
+    "private_repository": true,
+    "five_modified_files": "all five Git blob SHAs and visible-character counts verified after remote commit",
+    "plot_markers": "Song Qingshu's Wangpanshan memory, active boat escape, Zhang's personal extraction, Yuan Yin's permanent eye injury, unchanged Longmen reward and chapter 23 exit verified",
+    "full_project_script": "not rerun; previously disclosed cross-project link validation errors are not reclassified as passed",
+    "previous_project_check_errors": 46
+  },
+  "note": "The following commit updates only this publication-status file; content_commit and remote_commit point to the actual verified prose/manifest commit."
 }
