@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-04作者上传新12—23完整替换（01—11沿用现行）",
+  "current_version": "01—10前版_11—16江船疗伤局修_17—23现行",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-04",
-    "record": "versions/2026-11-04_新12—23完整替换归档记录.md",
-    "scope": "用户提供包含连续第12—23章的全文，明确要求“先把这个归档把，把原来的12章及以后全删了”；保留第01—11章，旧第12—24章正式路径全部删除，以新12—23逐字归档。"
+    "record": "versions/2026-11-04_张殷江船疗伤局修记录.md",
+    "scope": "作者明确采用：殷素素此前向张翠山坦白伤俞；第11章圆音伤眼后张翠山带殷素素脱离，分开就医；第12章江船医治、少林医舍另线、俞莲舟通过船家陆成得证词；第13、15、16章仅改地点医者和会期衔接。除此之外全部现行正文事件与新12—23版存续。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 23,
-  "total_visible_chars": 50088,
+  "total_visible_chars": 51132,
   "chapters": [
     {
       "number": 1,
@@ -127,34 +127,34 @@
       "number": 11,
       "title": "三枚梅花镖",
       "path": "正文/第11章_三枚梅花镖.md",
-      "version": "2026-11-04作者授权龙门动机局修",
+      "version": "2026-11-04作者授权江船疗伤局修",
       "status": "authorized_current",
-      "visible_chars": 2560,
-      "sha256": "8cd0a41c2ef9abd163ad85319beb72085972d5903c1458cb27b5176b431e8034",
-      "normalized_body_sha256": "5601b4a7e0e889858d36ec54b5245c4eea702ac06ec3adde2c6e81dbc267cedc",
-      "source_file_bytes": 7869
+      "visible_chars": 3216,
+      "sha256": "8a5c11419ca22a24c99a6a1b59ba5d810b66bd56849546d4d17071969405d482",
+      "normalized_body_sha256": "4792c903e0ff6c30075a23279b2fa39e3efd37cb3dd957e5bebaaa6dbb4dda83",
+      "source_file_bytes": 9869
     },
     {
       "number": 12,
       "title": "救人之后",
       "path": "正文/第12章_救人之后.md",
-      "version": "2026-11-04作者上传新版正文",
+      "version": "2026-11-04作者授权江船疗伤局修",
       "status": "authorized_current",
-      "visible_chars": 2147,
-      "sha256": "f5ce5fc69b144673777641cd5d05b5bad8c27b31fc27025a76afb0f1b6d8cc09",
-      "normalized_body_sha256": "c5ddce5a68424531ff85f81cf88e6c35a46105e79c700cf30ca398b6bd972cf7",
-      "source_file_bytes": 6641
+      "visible_chars": 2484,
+      "sha256": "dfa7a0a90e1a96da37b9ead8e0374ac0a1ce550453e5cbc0af4caa14a3f71174",
+      "normalized_body_sha256": "63478222fe37581820755efc6cd55f6f50d21a93b8da4694fef66aff936fae52",
+      "source_file_bytes": 7596
     },
     {
       "number": 13,
       "title": "这药从哪里来",
       "path": "正文/第13章_这药从哪里来.md",
-      "version": "2026-11-04作者上传新版正文",
+      "version": "2026-11-04作者授权江船疗伤局修",
       "status": "authorized_current",
-      "visible_chars": 2087,
-      "sha256": "2ba1bef33d46f965d8b8b3bf62c8409236f01899eb4a3d6d024cfa73659c26c3",
-      "normalized_body_sha256": "fee8a3cf714b9287fc770b0c7b32ce92944489418ba0447751c84135eedeb448",
-      "source_file_bytes": 6431
+      "visible_chars": 2092,
+      "sha256": "32bd7952e03ce31045f1f8e468b68abe7f2993bc9aebdb071ec6860c0ec40cad",
+      "normalized_body_sha256": "0a785883fc11764cfc2a6c5468641e987bb0b2cd31902834529c56d66d23630d",
+      "source_file_bytes": 6446
     },
     {
       "number": 14,
@@ -171,23 +171,23 @@
       "number": 15,
       "title": "多一条退路",
       "path": "正文/第15章_多一条退路.md",
-      "version": "2026-11-04作者上传新版正文",
+      "version": "2026-11-04作者授权江船疗伤局修",
       "status": "authorized_current",
-      "visible_chars": 2064,
-      "sha256": "be67818e3a620201af15010379ff49cfda72ce94ec24573d61c764636f46f275",
-      "normalized_body_sha256": "d5b65bc7e5d36fb8d3e2a10ea677345d67de019e8541d17394307bebf1811083",
-      "source_file_bytes": 6363
+      "visible_chars": 2105,
+      "sha256": "50f3b14dc1c9558da73243de0ef596f318820633fa0319ddd6813a3717d5ebc6",
+      "normalized_body_sha256": "9e8f55879e88f78e7fa02cd3dc6fcc5ab80da2f67b2c553bdc8494b42ec1947e",
+      "source_file_bytes": 6486
     },
     {
       "number": 16,
       "title": "王盘山之会",
       "path": "正文/第16章_王盘山之会.md",
-      "version": "2026-11-04作者上传新版正文",
+      "version": "2026-11-04作者授权江船疗伤局修",
       "status": "authorized_current",
-      "visible_chars": 2052,
-      "sha256": "2926840b2d652051c07877e0a2aef134a49214904355b7c10b6ecac300b99f9c",
-      "normalized_body_sha256": "6de21a154fa35c5b41f8dd15a9844f5f3352c958f4391587020951739c5923f7",
-      "source_file_bytes": 6319
+      "visible_chars": 2057,
+      "sha256": "66b40e3176a6b57ec355fba1f1c4230548570802430171ad70a0090ef541d926",
+      "normalized_body_sha256": "f53e397fd1cda307d4652dc18318603e8dbfcf04249c2d0e6b5f160c6891aabe",
+      "source_file_bytes": 6334
     },
     {
       "number": 17,
@@ -270,6 +270,6 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "e06ab3d7450d00c324fc4e2bf838ce0dbe12f70cf55d9617a1d8d6f1bf593e00"
+    "sha256": "7b4d4b33d38e0e77282ce743529cac3d4bfb2b06c8e1f0eba8575878362a03d4"
   }
 }
