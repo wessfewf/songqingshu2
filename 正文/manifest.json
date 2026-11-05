@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-05_正式01—13_新13章作者全文",
+  "current_version": "2026-11-05_第13章Word精简正式版",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-05",
-    "record": "versions/2026-11-05_第13章归档及清理记录.md",
-    "scope": "作者明确要求保留现行第01—12章、删除原第13章及以后所有正式章节和相关未来剧情设定，改以本轮全文《第13章 龙门还有人作证》归档，现行进度止于13章。其余未写后续不继承旧规划与已删奖励。"
+    "record": "versions/2026-11-05_第13章Word精简版归档记录.md",
+    "scope": "作者上传《第13章_龙门还有人作证.docx》并明确要求以此稿归档、删除此前正式第13章版本。仅同路径覆盖第13章；01—12章原字节保持不变，第14章及以后仍无现行正式正文或有效未来设定。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 13,
-  "total_visible_chars": 31480,
+  "total_visible_chars": 30643,
   "chapters": [
     {
       "number": 1,
@@ -161,23 +161,23 @@
       "number": 13,
       "title": "龙门还有人作证",
       "path": "正文/第13章_龙门还有人作证.md",
-      "version": "2026-11-05作者提供全文",
+      "version": "2026-11-05作者Word精简版",
       "status": "authorized_current",
-      "visible_chars": 3156,
-      "sha256": "7f9b68992bfd5b67c00ab5f7b9d936b51fd7eb086af709ff552f65d28ecfbd3e",
-      "normalized_body_sha256": "49374afd69b798f88b76926079368c6113d7b5b59bd20ae52180509faf7eeba1",
-      "source_file_bytes": 9644
+      "visible_chars": 2319,
+      "sha256": "0d2c250d6f36c51b65b37c524d89f2f6ac4bff29afa0719d5f5f10c2443b5fd2",
+      "normalized_body_sha256": "b22f1a9464bb8874d03fa17c09f718923fb1a76705fa566f7429128d2720b44b",
+      "source_file_bytes": 7103
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "e228b7322664f8180f09cc8340052ec8cf26515d2515e54d36963ccbc167b203"
+    "sha256": "55a42c3d3814064aa48eb3e4115b9f2d8719750a7592904f24ed041dec74aac0"
   },
-  "content_version": "前12章原字节保留；第13章采用2026-11-05作者完整稿",
+  "content_version": "01—12沿用先前正式版；第13章为2026-11-05 Word精简正式版",
   "content_authorization": {
     "date": "2026-11-05",
-    "record": "versions/2026-11-05_第13章归档及清理记录.md",
-    "scope": "全文采用新第13章；旧第13—23章及超前设定退出当前分支；01—12原字节保持"
+    "record": "versions/2026-11-05_第13章Word精简版归档记录.md",
+    "scope": "采用第13章Word全文替换现行第13章，标题不变；前12章不改；不恢复第14章及以后被撤销的剧情"
   }
 }
