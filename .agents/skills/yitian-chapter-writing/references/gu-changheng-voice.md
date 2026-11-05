@@ -1,9 +1,5 @@
-# 顾长衡入口
+# 历史路径兼容入口｜不适用于宋青书
 
-唯一稳定设定在 project/04_人物与资源.md，表现应用见 yitian-character-portrayal/references/gu-changheng.md。本页只是正文入口，不维护第二套人设。
+原文件属于顾长衡项目，不是本书人物或系统规则。当前正文使用[宋青书入口](song-qingshu-voice.md)。
 
-当前能力、知情与伤势读 tracking/当前状态.md、08_人物知情范围表.md 及相关台账。
-
-顾已明确为幼年穿越者，记得《倚天》主要人物与大事件，但没有精确日期、实时位置、密谈和自动证据。正文可以让这些粗略记忆形成提前警觉与判断，但不能把作者全知直接塞给他，也不能为了复原原著让他明明记得风险却突然失忆。
-
-不得迁入旧宋青书项目的命运系统、武当经历、感情关系或旧主角台词。高速成长原因是本书金手指把修炼副作用/反噬直接转成修为，不另补“靠毅力硬扛极限”的第二解释。
+需要追溯迁移时才查[源仓固定版本](https://github.com/wessfewf/yitian2/blob/ff81b176cec4a5493b9d1a22011d9ad8a6670a3c/.agents/skills/yitian-chapter-writing/references/gu-changheng-voice.md)。其反噬转修为、源库项目路径与禁止命运系统的条款在songqingshu2无效，不按关键词自动加载执行。

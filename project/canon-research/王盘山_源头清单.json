@@ -1,0 +1,306 @@
+{
+  "schema_version": 2,
+  "event_id": "wangpanshan",
+  "scope": "原著王盘山夺刀、离岛交通与消息限制，及第九回转述的追查后果；给本书已采用接应救船工改编提供因果基线，不要求恢复原桥段。",
+  "status": "source_inventory_only_not_plan_approval",
+  "source_windows": [
+    {
+      "source_id": "S01",
+      "asset_id": "F01",
+      "start": "C05-P0076",
+      "end": "C05-P0081"
+    },
+    {
+      "source_id": "S01",
+      "asset_id": "F01",
+      "start": "C05-P0140",
+      "end": "C05-P0175"
+    },
+    {
+      "source_id": "S01",
+      "asset_id": "F01",
+      "start": "C05-P0184",
+      "end": "C05-P0259"
+    },
+    {
+      "source_id": "S01",
+      "asset_id": "F02",
+      "start": "C06-P0001",
+      "end": "C06-P0060"
+    },
+    {
+      "source_id": "S01",
+      "asset_id": "F02",
+      "start": "C06-P0082",
+      "end": "C06-P0093"
+    },
+    {
+      "source_id": "S01",
+      "asset_id": "F02",
+      "start": "C09-P0042",
+      "end": "C09-P0058"
+    }
+  ],
+  "items": [
+    {
+      "id": "WPS-01",
+      "category": "faction",
+      "subject": "王盘山大会的组织者",
+      "baseline_claim": "白龟寿、常金鹏属于天鹰教此次大会的主持人，江南来客赴会观看屠龙刀。",
+      "evidence_ids": [
+        "S01-WPS-01"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-02",
+      "category": "object",
+      "subject": "赴会船只先被破坏",
+      "baseline_claim": "赴会者船只被毁、探查者死伤的消息先出现，然后谢逊公开现身。",
+      "evidence_ids": [
+        "S01-WPS-02"
+      ],
+      "importance": "critical"
+    },
+    {
+      "id": "WPS-03",
+      "category": "information",
+      "subject": "谢逊身份何时被报出",
+      "baseline_claim": "重伤舵主临死前报出金毛狮王外号，谢逊随后现身并自报姓名；人物获得外号与姓名有先后。",
+      "evidence_ids": [
+        "S01-WPS-03"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-04",
+      "category": "actor",
+      "subject": "常金鹏的结果",
+      "baseline_claim": "常金鹏在与谢逊的当场冲突中被杀。",
+      "evidence_ids": [
+        "S01-WPS-04"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-05",
+      "category": "martial",
+      "subject": "张翠山对谢逊武力的判断",
+      "baseline_claim": "张翠山当场判断自己不敌谢逊，并比较师兄和师父可能的胜负。",
+      "evidence_ids": [
+        "S01-WPS-05"
+      ],
+      "importance": "critical",
+      "qualification": "这是张翠山当时的内心评估，不是审计者认证的全书绝对战力排名。"
+    },
+    {
+      "id": "WPS-06",
+      "category": "actor",
+      "subject": "白龟寿被击昏而非当场写死",
+      "baseline_claim": "白龟寿遭谢逊酒箭打中后昏倒。",
+      "evidence_ids": [
+        "S01-WPS-06"
+      ],
+      "importance": "critical"
+    },
+    {
+      "id": "WPS-07",
+      "category": "relationship",
+      "subject": "张翠山维护无辜与师门",
+      "baseline_claim": "张翠山不肯接受滥杀，并在谢逊辱及张三丰后出面回应。",
+      "evidence_ids": [
+        "S01-WPS-07"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-08",
+      "category": "information",
+      "subject": "谢逊封口的自述理由",
+      "baseline_claim": "谢逊说要独自参悟屠龙刀秘密、防备争刀者追来，因此不愿让在场人泄露消息。",
+      "evidence_ids": [
+        "S01-WPS-08"
+      ],
+      "importance": "critical",
+      "qualification": "保留谢逊自述的主体和当时时点；不把他的强弱自评当全知旁白。"
+    },
+    {
+      "id": "WPS-09",
+      "category": "martial",
+      "subject": "二十四字是限定赌约",
+      "baseline_claim": "张翠山用二十四字笔意完成限定赌约，谢逊认输，张翠山以饶众人性命为要求。",
+      "evidence_ids": [
+        "S01-WPS-09"
+      ],
+      "importance": "critical"
+    },
+    {
+      "id": "WPS-10",
+      "category": "martial",
+      "subject": "吼声与避声方式",
+      "baseline_claim": "谢逊私告张、殷塞耳再掩耳；吼声中其余人倒地，谢逊随后声称他们醒来将失智而不能吐露往事。",
+      "evidence_ids": [
+        "S01-WPS-10"
+      ],
+      "importance": "critical",
+      "qualification": "塞耳和倒地有现场描写；醒来后的普遍结果是谢逊当时声称。后续高蒋与白龟寿状态须另核，不能据此认定全体永久失智或已死。"
+    },
+    {
+      "id": "WPS-11",
+      "category": "relationship",
+      "subject": "张殷的共同豁免",
+      "baseline_claim": "张翠山与殷素素共同得到谢逊事前避声提醒，随后与他离开现场并登船。",
+      "evidence_ids": [
+        "S01-WPS-11"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-12",
+      "category": "object",
+      "subject": "谢逊自备三桅船",
+      "baseline_claim": "离岛所用是谢逊预先藏在西港、原先未被发现的三桅大船。",
+      "evidence_ids": [
+        "S01-WPS-12"
+      ],
+      "importance": "critical"
+    },
+    {
+      "id": "WPS-13",
+      "category": "actor",
+      "subject": "船工的被控制状态",
+      "baseline_claim": "船上有十六七名以手势应对的船工；谢逊自述先选不识字者，又使其失聪和不能说话以控制消息。",
+      "evidence_ids": [
+        "S01-WPS-13"
+      ],
+      "importance": "critical",
+      "qualification": "数量与手势有现场描写；造成失聪失语的手段是谢逊自述。后来打算加害不能记作已实施。"
+    },
+    {
+      "id": "WPS-14",
+      "category": "timeline",
+      "subject": "留岛者的交通限制",
+      "baseline_claim": "张翠山指出岛上船只已被毁、留岛者无船回去，并担忧无人来救的后果。",
+      "evidence_ids": [
+        "S01-WPS-14"
+      ],
+      "importance": "supporting",
+      "qualification": "毁船与离岛为现场条件；未来无人救援将死及引起门派追查是张翠山当时担忧，不是已发生结果。"
+    },
+    {
+      "id": "WPS-15",
+      "category": "timeline",
+      "subject": "返陆预期变为远海东行",
+      "baseline_claim": "张、殷先以为回大陆，随后从太阳方位发现船在东行，才面对被带往远海的局面。",
+      "evidence_ids": [
+        "S01-WPS-15"
+      ],
+      "importance": "critical"
+    },
+    {
+      "id": "WPS-16",
+      "category": "information",
+      "subject": "远海强留的理由",
+      "baseline_claim": "谢逊说要到远处海岛，并要求张、殷同行以避免回陆泄露行踪。",
+      "evidence_ids": [
+        "S01-WPS-16"
+      ],
+      "importance": "critical",
+      "qualification": "动机为人物自述；新活口和身份已经暴露会改变封口可行性。"
+    },
+    {
+      "id": "WPS-17",
+      "category": "timeline",
+      "subject": "风浪与此前消耗",
+      "baseline_claim": "海上风浪、桅杆损坏、船工遭浪及张翠山此前的交手消耗共同影响后续脱险。",
+      "evidence_ids": [
+        "S01-WPS-17"
+      ],
+      "importance": "supporting"
+    },
+    {
+      "id": "WPS-18",
+      "category": "information",
+      "subject": "白龟寿后来生还清醒",
+      "baseline_claim": "俞莲舟后来告诉张翠山白龟寿幸存且神智清醒，张翠山由早先昏倒推想其免受吼声。",
+      "evidence_ids": [
+        "S01-WPS-18"
+      ],
+      "importance": "critical",
+      "qualification": "俞莲舟的转述与张翠山的推断分开，不冒充此时重新上演全程客观叙述。"
+    },
+    {
+      "id": "WPS-19",
+      "category": "information",
+      "subject": "白龟寿拒答与武当留字线索",
+      "baseline_claim": "俞莲舟讲述白龟寿拒答消息，武当诸侠从石壁二十四字得知张翠山曾到王盘山。",
+      "evidence_ids": [
+        "S01-WPS-19"
+      ],
+      "importance": "critical",
+      "qualification": "这是后来的追查转述；如果新版本没留下二十四字，就不能无因沿用石壁线索。"
+    },
+    {
+      "id": "WPS-20",
+      "category": "faction",
+      "subject": "天鹰教的刀踪控制",
+      "baseline_claim": "张翠山推想天鹰教为抢夺屠龙刀而隐瞒独有消息；俞莲舟接着说明由此形成的误会与纷争。",
+      "evidence_ids": [
+        "S01-WPS-20"
+      ],
+      "importance": "critical",
+      "qualification": "独占刀讯动机在本段由张翠山提出推断，俞莲舟随后说明后果；不得全写成俞独立证明的旁白事实。"
+    },
+    {
+      "id": "WPS-21",
+      "category": "aftermath",
+      "subject": "各派损失与问罪对象",
+      "baseline_claim": "俞莲舟讲述三路归责：武当因张翠山失踪，昆仑因高、蒋受害，巨鲸帮、海沙派、神拳门因首脑丧命，分别在消息不全时向天鹰教追查问罪。",
+      "evidence_ids": [
+        "S01-WPS-21"
+      ],
+      "importance": "critical",
+      "qualification": "失踪、失智和死亡是三类不同结果，各自证据也不同；新版本有目击者或救援消息后，须分别判断每派还能相信什么。"
+    },
+    {
+      "id": "WPS-22",
+      "category": "aftermath",
+      "subject": "搜索泄密与仇怨扩大",
+      "baseline_claim": "俞莲舟讲述天鹰教搜索船只走漏谢逊消息，牵动更多门派的旧怨和追查。",
+      "evidence_ids": [
+        "S01-WPS-22"
+      ],
+      "importance": "critical",
+      "qualification": "保留转述主体、信息路径与先后；新增圆业、船工或武当见闻须重新分配知情范围。"
+    },
+    {
+      "id": "WPS-23",
+      "category": "relationship",
+      "subject": "张翠山赴会的查案动机",
+      "baseline_claim": "殷素素先提出让张翠山回临安；张翠山因俞岱岩之伤与屠龙刀相关，推想伤俞之人可能赴会，遂与殷同往。",
+      "evidence_ids": [
+        "S01-WPS-23"
+      ],
+      "importance": "critical",
+      "qualification": "追查方向是张翠山的推想，不是已经确认凶手到场。须接本书俞岱岩已获救、张殷已有坦白等变化，不强行恢复原著不知情。"
+    },
+    {
+      "id": "WPS-24",
+      "category": "information",
+      "subject": "昆仑归责殷素素的消息路径",
+      "baseline_claim": "俞莲舟转述高、蒋失智后高则成反复念殷素素的名字，昆仑据此认定她害了二人；这不是二人清醒完整的指认。",
+      "evidence_ids": [
+        "S01-WPS-24"
+      ],
+      "importance": "critical",
+      "qualification": "这是俞莲舟事后的转述；高则成反复念名的心理解释也不是法证式证明。若改编另有清醒见证或不同伤害结果，须重新建立归责理由。"
+    }
+  ],
+  "exclusions": [],
+  "boundaries": [
+    "未把同人现行接应船、圆业到场或老罗获救判为错误；这些须按作者决定检验新因果。",
+    "此清单未覆盖冰火岛整段、后续归来寿宴或全部海上搏斗；涉及这些内容时扩展窗口和事项。",
+    "逐项核验并不要求逐项演出。具体规划可保留、画外处理、改变或取消，但须落实相应因果。"
+  ],
+  "independent_source_review": "project/canon-research/2026-11-05_王盘山独立复核.md"
+}

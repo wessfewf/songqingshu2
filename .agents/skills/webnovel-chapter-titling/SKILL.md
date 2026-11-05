@@ -1,6 +1,6 @@
 ---
 name: webnovel-chapter-titling
-description: 其他端迁入的通用参考；songqingshu2当前命名任务使用yitian-chapter-titles。本页为中文网文生成、优化、批量设计和审计章节标题。用户要起章名、改章名、强化标题看点、检查目录重复或剧透时使用。依据本章正文或章纲核对兑现，结合近20章去重；本项目默认番茄取向，显式要求时仍可参照飞卢配置。只负责章节名，不负责书名、卷名或正文重写。
+description: 其他端迁入的通用命名方法参考，仅在明确比较通用方法时使用；songqingshu2当前命名任务使用yitian-chapter-titles。本页保留依正文或章纲核对兑现、比较已知近章、避免重复和剧透的方法；源项目的默认配置与例句不构成本书剧情或系统规则。只负责章节名，不负责书名、卷名或正文重写。
 metadata:
   version: "0.2.0"
 ---
@@ -59,8 +59,8 @@ metadata:
 
 每个候选附实际材料锚点；不要把抽象模板换一个人名就算新候选。标题只能选择正文中的看点，不能创造一个看点再逼正文配合。
 
-- 默认读取[番茄配置](references/fanqie-profile.md)，与config/project.json的title_profile及title_profile_path一致：看点具体、正文能兑现，也允许人物选择和情绪余味，不强制长标题、震惊词。
-- 只有作者显式要求飞卢取向时才读[旧faloo配置](references/faloo-profile.md)，不再作为本项目默认。
+- 比较番茄方法时可读[源项目番茄配置](references/fanqie-profile.md)：看点具体、正文能兑现，也允许人物选择和情绪余味，不强制长标题、震惊词。源仓曾由 `config/project.json` 选择配置，该路径不是本库依赖；本书现行默认以 `yitian-chapter-titles` 为准。
+- 只有作者显式要求飞卢取向时才读[旧faloo配置](references/faloo-profile.md)，不作为本项目默认。
 - “回山”“宗师”这类短标题不一律淘汰；结合上下文判断是否承载真实情绪或身份变化。
 - 台词不在原文时可作语义准确的转述型标题，但不能加引号冒充逐字原话，不能虚构说话者态度。
 - 禁止添加“求订阅”等正文之外的营销尾注。
@@ -95,7 +95,7 @@ metadata:
 ## 按需参考
 
 - [公式与原创示例](references/formulas-and-examples.md)：缺少候选变化时读。
-- [番茄章节标题适配](references/fanqie-profile.md)：本项目默认，现有章名不自动重写。
+- [源项目番茄章节标题适配](references/fanqie-profile.md)：历史方法参考，不决定本书默认，不自动重写现有章名。
 - [飞卢取向与前三章](references/faloo-profile.md)：仅作者明确指定faloo时参考。
 - [审计与评分](references/audit-and-scoring.md)：筛选、改名、去重时读。
 - [输入输出](references/input-output.md)：批量/结构化交付时读。

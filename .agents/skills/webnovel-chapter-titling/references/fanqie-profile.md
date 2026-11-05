@@ -1,6 +1,6 @@
 # 番茄取向章节命名｜yitian2 v1.0
 
-本项目默认取向，由config/project.json的title_profile与title_profile_path选择。沿用[命名主流程](../SKILL.md)，不把正文改成标题的广告脚本；以下是本书偏好，不是平台统一排名公式。
+本页保留源项目 yitian2 的配置说明与命名对照，是历史方法参考。源仓由 `config/project.json` 的 `title_profile` 与 `title_profile_path` 选择配置；songqingshu2 不依赖该文件，现行流程使用 [yitian-chapter-titles](../../yitian-chapter-titles/SKILL.md)。下文的“本书”“第15章”和例句均指源项目语境，不代表宋青书正文、系统或当前章节状态。沿用[通用命名方法](../SKILL.md)时只取兑现和去重方法，不把正文改成标题的广告脚本，也不把本页当平台统一排名公式。
 
 标题先对应本章已经发生的具体变化。可以直写结果，也可以取人物选择、关系余味、有依据的对白或具体悬事；避免只有“震惊”“无敌”而没有对象、用下章才发生的胜负欺骗本章阅读期待。
 

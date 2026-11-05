@@ -2,8 +2,11 @@
 character: 赵横、罗嵩、丘茂
 source_type: project-original
 scope: portrayal
-status: deprecated-mixed
+status: historical-yitian2-not-applicable
+legacy_status: deprecated-mixed
 ---
+
+> 历史隔离：本卡属于 `wessfewf/yitian2` 顾长衡小说。下文“当前”“本书”“已发生”“必须”只指源仓语境，不是 songqingshu2 的人物、系统、关系或写作约束。本书默认不加载；仅供维护溯源。
 
 # 旧赤砂堡敌手卡：当前只保留罗嵩名字与旧敌功能
 

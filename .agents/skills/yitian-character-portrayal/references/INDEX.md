@@ -1,27 +1,32 @@
-# 人物表现卡索引
+# 人物表现入口｜songqingshu2
 
-先按实际需要读取，不因同场或被提到就全读。模糊“师父/教主/师太”结合说话人、时间与在场判断。使用边界见 CANON-BASELINE.md。卡不替代 project/04_人物与资源.md 或实时台账。
+先按实际需要取资料，不因同场或被提到便全读。别称、师父／教主／师太与当时知情相连。卡不替代[正文清单](../../../../正文/manifest.json)及[人物与知情](../../../../tracking/人物与知情.md)，所有历史观察遵守[来源边界](CANON-BASELINE.md)。
 
-## 当前生产卡
+## 当前本书入口
 
-| 人物 | 检索提示（不是视角知情） | 卡 | 来源状态 |
-| --- | --- | --- | --- |
-| 顾长衡 | 顾师弟、顾少侠 | gu-changheng.md | project-guidance |
-| 宗维侠 | 宗前辈；顾的师父 | zong-weixia.md | project-guidance |
-| 许定川 | 许师兄 | xu-dingchuan.md | project-guidance |
-| 孙明 | 同门弟子 | sun-ming.md | project-guidance |
-| 邵景山 | 崆峒同辈对头；当前留山 | shao-jingshan.md | project-guidance |
-| 罗嵩 | 地方旧敌 | chisha-opponents.md | deprecated-mixed；只读其中当前罗嵩墓碑说明 |
-| 张无忌 | 曾阿牛；教主称呼限相应阶段 | zhang-wuji.md | adapted-guidance |
-| 殷离 | 阿离、蛛儿；顾须有识别来源 | yin-li.md | project-guidance |
-| 周芷若 | 周姑娘；不能提前称掌门 | zhou-zhiruo.md | adapted-guidance |
-| 灭绝师太 | 峨眉师太/掌门需结合上下文 | mie-jue.md | adapted-guidance |
-| 韦一笑 | 青翼蝠王；不能据蒙面自动定真身 | wei-yixiao.md | adapted-guidance |
-| 张三丰 | 张真人 | zhang-sanfeng.md | project-guidance |
+| 人物 | 入口与使用范围 |
+| --- | --- |
+| 宋青书 | [本书场景导航](songqingshu2-cast.md)：穿越后的独立主角、武当家人、学习与主动争取；不套原著宋青书的既定堕落轨迹。 |
+| 宋远桥、张三丰 | [本书场景导航](songqingshu2-cast.md)：父子／师门关系和已写判断；重大原著动作另核源。 |
+| 俞莲舟、俞岱岩、张松溪、张翠山、殷梨亭、莫声谷 | [本书场景导航](songqingshu2-cast.md)：按实际场景分读，不以七侠排行推定固定脾气或互换全部职责。 |
+| 纪晓芙、殷素素、谢逊 | [本书场景导航](songqingshu2-cast.md)：核各自目的、行动条件与改写后关系；人物不充当命运奖励。 |
 
-## 已废弃卡
+本表是可执行的查证入口，不表示这些人物已经建立全书人格卡。缺独立卡时回正文、作者采用决定与原著索引，不从模型印象补满二十项。
 
-- he-yingyan.md：status=deprecated；何应岩/催脉退出当前首卷。
-- chisha-opponents.md：赵横、丘茂、赤砂堡/催脉部分全部废弃；仅罗嵩“地方旧敌”当前功能可参考。
+## 可复用的原著人物历史观察
 
-未列人物先用可靠本书资料和定点核验，不借旧仓库卡自动带入关系、能力和未来。
+以下文件保留源研究的表现分析，均非本轮原文认证，也不保存 yitian2 剧情或本书实时状态。具体出场前只核当前所需的原著条件，已可定位的结论直接复用。
+
+| 人物 | 观察页 | 额外边界 |
+| --- | --- | --- |
+| 张无忌 | [zhang-wuji](zhang-wuji.md) | 年龄、医术、九阳、乾坤和身份公开按真实时点；不继承顾张平手或教主归属。 |
+| 殷离 | [yin-li](yin-li.md) | 不继承顾的女性线、同行或传功；别称需有识别来源。 |
+| 周芷若 | [zhou-zhiruo](zhou-zhiruo.md) | 师承、感情、掌门身份与晚期武功不前置。 |
+| 灭绝师太 | [mie-jue](mie-jue.md) | 恩情、师命和旧怨分别核，不靠标签定所有选择。 |
+| 韦一笑 | [wei-yixiao](wei-yixiao.md) | 寒患、吸血与出手条件需要实际依据；不得关联反噬奖励。 |
+| 张三丰 | [zhang-sanfeng](zhang-sanfeng.md) | 长者经验不等于全知、远程盖章或洞悉系统。 |
+| 宗维侠 | [zong-weixia](zong-weixia.md) | 不与宋青书建立源项目师徒关系。 |
+
+## 停用的 yitian2 专用卡
+
+[顾长衡](gu-changheng.md)、[许定川](xu-dingchuan.md)、[孙明](sun-ming.md)、[邵景山](shao-jingshan.md)、[何应岩](he-yingyan.md)、[赤砂堡旧敌](chisha-opponents.md)保留作迁移历史，不是本书生产输入。维护溯源时才打开；任何“当前”“已发生”“必须”都只属于原 yitian2 语境，不对宋青书生效。

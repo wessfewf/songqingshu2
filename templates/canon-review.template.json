@@ -1,85 +1,43 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "pending",
-  "scope": "填写实际核验事件；无原著文本不能标ready",
+  "scope": "填写本次具体规划范围；模板不代表已经核验",
+  "major_change": false,
+  "author_id": null,
   "target": {
-    "path": "planning/填写具体章卡.md",
+    "path": null,
     "sha256": null
   },
-  "source_index_sha256": null,
-  "dependencies": {
-    "正文/manifest.json": null,
-    "当前创作快照.md": null
+  "inventory": {
+    "path": null,
+    "sha256": null
   },
-  "evidence_ids": [],
-  "coverage": [
-    {
-      "kind": "actor",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "faction",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "relationship",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "martial",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "object",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "information",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "timeline",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    },
-    {
-      "kind": "aftermath",
-      "disposition": "unresolved",
-      "reason": "待从原著与现行正文核验",
-      "plan_anchor": null,
-      "downstream": null
-    }
-  ],
+  "evidence_bindings": {},
+  "dependencies": {
+    "正文/manifest.json": null
+  },
+  "edition_policy": "source_text_only",
+  "coverage": [],
   "changes": [],
   "blockers": [
-    "等待作者原著全文与确定版次"
+    "尚未填写本次目标、具体源头清单、相关正文依赖和实际审读结果；不能标记 ready。"
   ],
   "reviewer": {
-    "mode": "not_yet_reviewed",
-    "context": null,
+    "mode": "self",
+    "id": null,
     "source_first": false,
     "verdict": "pending",
-    "report_path": null
+    "report_path": null,
+    "report_sha256": null
   },
-  "note": "占位模板不能作为已通过的原著核验回执；真正回执需绑定章卡、来源及本书状态的哈希。"
+  "template_notes": [
+    "若重大改线，major_change=true，且必须实际完成不同执行者或不同上下文的独立审读。不要仅改身份字段冒充独立。",
+    "dependencies 至少绑定当前 manifest 和其中列出的实际相关正文章节，按需绑定作者总纲、快照、台账。",
+    "coverage 对清单每个 item.id 恰好给一行 obligation_id、disposition、reason；非 deferred 另填目标文本中的 plan_anchor。",
+    "disposition 只用 onscreen、offstage、deferred、altered、cancelled。critical 不得 deferred；supporting 延后须有 recheck_trigger。",
+    "altered 或 cancelled 必须给 change_id，对应 changes 的 id、changed_condition、information_path、action_consequence、downstream；重要作者决定另给 decision_ref。",
+    "evidence_bindings 逐条计算实际所引 evidence 规范 JSON 的 SHA256，不能用全索引哈希代替。",
+    "先写实质审读报告，再以工具函数计算上下文摘要写入报告 canon-context-sha256 行，最后把报告文件 SHA256 填回。细则见 docs/CANON_COVERAGE.md。",
+    "保持 pending 直至事实、因果、版本和真实审读均满足。ready 只适用本次目标，不代表作者采用或正文归档。"
+  ]
 }

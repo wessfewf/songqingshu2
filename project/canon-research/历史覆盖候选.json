@@ -1,0 +1,2405 @@
+{
+  "schema_version": 1,
+  "status": "historical_source_registered_pending_S01_mapping",
+  "source_scope": "yitian2原著覆盖研究的纯原著层；不继承顾长衡因果或旧READY结果",
+  "candidates": [
+    {
+      "id": "HIST-Y2-GM-P01",
+      "legacy_id": "GM-P01",
+      "kind": "actor",
+      "claim": "周芷若在西行及光明顶场景中受到丁敏君、灭绝与师门礼法约束，也实际承担保护、识人和助阵行动。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-10/18-11；第22回P1—42、P44—85",
+        "source_ids": [
+          "C18"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_峨嵋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P02",
+      "legacy_id": "GM-P02",
+      "kind": "actor",
+      "claim": "殷天正在明教高层重伤时支撑广场防御，拒绝只让天鹰教抽身，依次与各派交手。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P120—188",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_鹰王"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P03",
+      "legacy_id": "GM-P03",
+      "kind": "actor",
+      "claim": "杨不悔怀疑小昭是卧底并控制她；小昭被铐锁、伪装形貌，张无忌救她后她才主动带路。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-12/19-13；第20回P1—31；第22回P204—215",
+        "source_ids": [
+          "C19",
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_小昭"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P04",
+      "legacy_id": "GM-P04",
+      "kind": "actor",
+      "claim": "杨逍、五散人和韦一笑在外敌逼近时仍有教主之争；五散人并非功能完全相同的一组人。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-01至19-05",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_内斗偷袭"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P05",
+      "legacy_id": "GM-P05",
+      "kind": "actor",
+      "claim": "韦一笑有寒毒及吸血问题；在抓走蛛儿后的原著链中，他因她的天鹰亲属身份和共抗外敌而宁可不吸她的血，五散人随后接力救治。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-12/18-13；第19回19-01",
+        "source_ids": [
+          "C18",
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html",
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_追韦入袋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P06",
+      "legacy_id": "GM-P06",
+      "kind": "actor",
+      "claim": "鲜于通为华山掌门和六派军师；华山二老另有交涉、护门派名誉与联手出战的行动，不能互相替代职责。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P95—170",
+        "source_ids": [
+          "C21"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_华山"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P07",
+      "legacy_id": "GM-P07",
+      "kind": "actor",
+      "claim": "武当参与光明顶的宋远桥、俞莲舟、张松溪、莫声谷和殷梨亭各有行动；晚辈宋青书不能代替长辈决定全派进退。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P07"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P120—188；第22回P86—157",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_武当"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P08",
+      "legacy_id": "GM-P08",
+      "kind": "actor",
+      "claim": "庄铮以狼牙棒断灭绝普通长剑，灭绝换倚天剑后杀庄；锐金旗因庄死而拒退殉战。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P08"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-09（A18 L180—221）",
+        "source_ids": [
+          "C18"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_锐金旗三掌"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-F01",
+      "legacy_id": "GM-F01",
+      "kind": "faction",
+      "claim": "崆峒现场有宗维侠、唐文亮、常敬之等不同长辈；个人受治感谢与全派服输并非同一个决定。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-F01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P120—188；第21回P1—40",
+        "source_ids": [
+          "C20",
+          "C21"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/021.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_崆峒"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-F02",
+      "legacy_id": "GM-F02",
+      "kind": "faction",
+      "claim": "少林人物因空见旧案、师承和门派清誉持不同立场；圆音、空性、空智的职责与决定权不能合并。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-F02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P190—237；第21回P41—93",
+        "source_ids": [
+          "C20",
+          "C21"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/021.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_少林"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-F03",
+      "legacy_id": "GM-F03",
+      "kind": "faction",
+      "claim": "各派撤离的实际过程和理由不同；空性个人认输仅能承诺自己回寺，武当进退须由宋远桥等长辈处置。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-F03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P58—93；第22回P86—157",
+        "source_ids": [
+          "C21",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_止战"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-F04",
+      "legacy_id": "GM-F04",
+      "kind": "faction",
+      "claim": "明教存在教主空缺、天鹰另立、五行旗和四门分属等组织条件；杨逍的职位不自动意味着统辖全部派系。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-F04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-03/19-04；第22回P159—256",
+        "source_ids": [
+          "C19",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_组织权力"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R01",
+      "legacy_id": "GM-R01",
+      "kind": "relationship",
+      "claim": "杨不悔在殷梨亭向杨逍寻仇时说出母亲死于灭绝之手；殷梨亭的私仇和情感反应没有因张无忌认亲而自动消失。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P119—157",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "testimony_and_event",
+      "applicable_event": [
+        "纪晓芙_后续旧债"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R02",
+      "legacy_id": "GM-R02",
+      "kind": "relationship",
+      "claim": "鲜于通旧案涉及胡青牛救命、胡青羊受弃和白垣被杀嫁祸；张无忌原先并不知道全部旧案，白垣案由鲜于通供出后获华山长辈确认。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P95—137",
+        "source_ids": [
+          "C21"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "testimony_and_event",
+      "applicable_event": [
+        "光明顶_鲜于通"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R03",
+      "legacy_id": "GM-R03",
+      "kind": "relationship",
+      "claim": "张无忌身份分别关联周芷若旧识、武当师门及殷家亲属；原著场景中各人的识别和公开时点有先后。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-01/18-03/18-12；第22回P119—157",
+        "source_ids": [
+          "C18",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_身份传播"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R04",
+      "legacy_id": "GM-R04",
+      "kind": "relationship",
+      "claim": "殷离与父亲殷野王有未解旧怨；叫爹、拒绝随父离开及张无忌隐瞒外甥身份共同影响现场行动。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-11/18-12",
+        "source_ids": [
+          "C18"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_殷离父女"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M01",
+      "legacy_id": "GM-M01",
+      "kind": "mechanism",
+      "claim": "圆真隔着乾坤一气袋反传幻阴指入张无忌体内；寒劲接触与张的既有九阳积累、袋内受限等共同进入破关因果。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-07、19-11（A19 L165—206、L260—344）",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_九阳破袋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。",
+        "原报告记破袋内外力措辞存在版本差异；只复用共同条件，不强选某版精确措辞。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M02",
+      "legacy_id": "GM-M02",
+      "kind": "mechanism",
+      "claim": "张无忌在袋内听见圆真自陈成昆旧事后，出现激烈情绪，怒气与内力激发属于原破关段的条件之一。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-09至19-11",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_九阳破袋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。",
+        "原报告记破袋内外力措辞存在版本差异；只复用共同条件，不强选某版精确措辞。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M03",
+      "legacy_id": "GM-M03",
+      "kind": "mechanism",
+      "claim": "圆真偷袭七名明教高手利用的是内力相持、约定同时撤掌的短暂窗口。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-05/19-06（A19 L99—162）",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_内斗偷袭"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M04",
+      "legacy_id": "GM-M04",
+      "kind": "mechanism",
+      "claim": "韦一笑装晕反击使圆真也受重伤，此后双方恢复速度决定谁先有能力行动。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-06（A19 L121—162）",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_内斗偷袭"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M05",
+      "legacy_id": "GM-M05",
+      "kind": "mechanism",
+      "claim": "乾坤大挪移第七层十九句属于创制者推想错误；原著没有把无法练成全归因于修炼者资质不足。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P61—101；project/01 C08/S2",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "narrator_explanation",
+      "applicable_event": [
+        "光明顶_乾坤"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M06",
+      "legacy_id": "GM-M06",
+      "kind": "mechanism",
+      "claim": "何太冲、班淑娴与华山二老形成正反两仪四人合击；破阵涉及方位理路、周芷若提示及张无忌的运劲应用。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P139—210；第22回P1—42",
+        "source_ids": [
+          "C21",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_两仪阵"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O01",
+      "legacy_id": "GM-O01",
+      "kind": "object",
+      "claim": "秘道受教规和现实入口限制；非教徒进入与教众奉教主命令进入不是同一种权限问题。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-03/19-09；第20回P1—13；第22回P159—203",
+        "source_ids": [
+          "C19",
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O02",
+      "legacy_id": "GM-O02",
+      "kind": "object",
+      "claim": "第20—22回小昭的锁链仍在；第22回钥匙因房屋烧毁未能取回，张无忌说将来用屠龙刀解链只是许诺。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P61—101；第22回P204—215、P232—256",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_小昭锁链"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O03",
+      "legacy_id": "GM-O03",
+      "kind": "object",
+      "claim": "羊皮心法、未拆白绫遗书及所附地图是不同材料；显字、阅读、保管与组织继承分别有条件。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P32—101",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道遗物"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O04",
+      "legacy_id": "GM-O04",
+      "kind": "object",
+      "claim": "该网络底本第20回白绫遗书称谢逊暂摄副教主并接掌心法，另以重获圣火令为教主条件；第22回人物转述有摄教主说法，两者需分层登记。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P32—60；第22回P159—188",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "document_statement_and_character_report",
+      "applicable_event": [
+        "光明顶_教主继承"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。",
+        "遗书与人物口述称谓有层次/版本问题；涉及继位精确称谓应按当前选定底本再核。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O05",
+      "legacy_id": "GM-O05",
+      "kind": "object",
+      "claim": "有秘道地图不等于所有出口畅通；双石堵塞与无妄门、侧门各需不同处理，张无忌学成乾坤后仍未搬开双石。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P1—13、P32—101",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-I01",
+      "legacy_id": "GM-I01",
+      "kind": "information",
+      "claim": "圆真自陈、阳顶天遗书和现场亲见潜袭提供不同范围的证据；遗书不能代替对每一项当代潜袭和身份同一的证明。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-I01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-09/19-10；第20回P32—60",
+        "source_ids": [
+          "C19",
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "methodological_reference",
+      "statement_type": "evidence_scope_analysis",
+      "applicable_event": [
+        "光明顶_成昆证据"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-I02",
+      "legacy_id": "GM-I02",
+      "kind": "information",
+      "claim": "圆真宣称准备爆破灭教，秘道也确有旧火药；两者不构成全山所有炸药已经布置完毕的证据。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-I02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-06；第20回P14—31",
+        "source_ids": [
+          "C19",
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "character_statement_and_observed_object",
+      "applicable_event": [
+        "光明顶_火药"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-T02",
+      "legacy_id": "GM-T02",
+      "kind": "timeline",
+      "claim": "张无忌受肺部剑伤后需止血、用药和长辈输气；重伤仍能御敌不等于已经痊愈。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-T02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P44—118、P119—157",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_伤势"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A01",
+      "legacy_id": "GM-A01",
+      "kind": "aftermath",
+      "claim": "第21回少林与张无忌均相信圆真已死；第22回收尸时圆真尸身消失，搜索未果。本窗口没有确认真实死亡或假死机制。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A01"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P41—57；第22回P119—157",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "reported_death_and_observed_absence",
+      "applicable_event": [
+        "光明顶_成昆去向"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。",
+        "当前窗口只支持被认死与尸体不见；不能据此登记确认死亡或假死机制。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A02",
+      "legacy_id": "GM-A02",
+      "kind": "aftermath",
+      "claim": "周芷若受师命刺伤张无忌、其后宋青书出手、武当撤战与亲属相认在原轨中前后相接，改掉前事须重新推算后续伤势和关系。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A02"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P44—157",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary_and_dependency_analysis",
+      "applicable_event": [
+        "光明顶_周芷若剑伤"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A03",
+      "legacy_id": "GM-A03",
+      "kind": "aftermath",
+      "claim": "各派陆续退离光明顶后，留在教中的伤者继续恢复，之后又出现第二波进攻；各派退走不能直接推断所有后续威胁终止。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P119—203",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_二次围攻"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P09",
+      "legacy_id": "GM-P09",
+      "kind": "actor",
+      "claim": "静玄实际组织本门弟子，丁敏君以言语与师门压力影响周芷若，灭绝保有最终决定权。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P09"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-07至18-11；第22回P44—85",
+        "source_ids": [
+          "C18",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_峨嵋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P10",
+      "legacy_id": "GM-P10",
+      "kind": "actor",
+      "claim": "五行旗与四门分别执行撤离、接应、补给、断后和重建；唐旗使、闻苍松、颜垣所处场合及职责不同。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P10"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-09；第22回P189—203、P217—256",
+        "source_ids": [
+          "C18",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_五旗四门"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-P11",
+      "legacy_id": "GM-P11",
+      "kind": "actor",
+      "claim": "圆音因旧案误认并辱及张翠山，圆心、圆业试图救同门；空性护少林清名，却明确无权代表全寺撤退。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-P11"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P190—237；第21回P58—93",
+        "source_ids": [
+          "C20",
+          "C21"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/021.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_少林"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R05",
+      "legacy_id": "GM-R05",
+      "kind": "relationship",
+      "claim": "武当与天鹰的旧债涉及俞岱岩、张翠山和殷素素；认出张无忌的亲属身份不自动注销历史仇怨。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P120—188；第22回P119—157",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_武当天鹰"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R06",
+      "legacy_id": "GM-R06",
+      "kind": "relationship",
+      "claim": "何太冲、班淑娴与张无忌、杨不悔有毒酒旧案；他们对身份保密和旧恶暴露的利害影响光明顶交涉。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P171—210；第22回P1—42",
+        "source_ids": [
+          "C21",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_昆仑"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M09",
+      "legacy_id": "GM-M09",
+      "kind": "mechanism",
+      "claim": "九阳多年积累、幻阴指接触、密袋压力及情绪激发共同构成原著破关条件；破关后张无忌仍不等于招式、轻功和自身力道已全部熟练。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M09"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-07至19-11；第20回P102—119",
+        "source_ids": [
+          "C19",
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_九阳破袋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。",
+        "原报告记破袋内外力措辞存在版本差异；只复用共同条件，不强选某版精确措辞。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M10",
+      "legacy_id": "GM-M10",
+      "kind": "mechanism",
+      "claim": "张无忌能以九阳推开普通重门，却不能仅凭九阳推开无妄门或搬动堵路双石；学成乾坤后通过的是另门，双石仍未搬开。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M10"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P1—13、P32—101",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O06",
+      "legacy_id": "GM-O06",
+      "kind": "object",
+      "claim": "乾坤一气袋由说不得携带和控制，袋质、袋结与袋内行动限制使张无忌一时不能自行脱出。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-13；第19回19-07/19-11",
+        "source_ids": [
+          "C18",
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html",
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_乾坤袋"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O07",
+      "legacy_id": "GM-O07",
+      "kind": "object",
+      "claim": "杨不悔床机关、第一重门、无妄门、后山侧门与圆真双石分别影响不同通路，不能以一个机关名称合并所有进出条件。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O07"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P1—101；第22回P189—203、P217—230",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O08",
+      "legacy_id": "GM-O08",
+      "kind": "object",
+      "claim": "秘道兵器室内有木桶火药、旧兵器和长矛；爆破未开堵路巨石，却震松砌墙，使二人拆出孔道另行。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O08"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P14—31",
+        "source_ids": [
+          "C20"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_秘道"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-O09",
+      "legacy_id": "GM-O09",
+      "kind": "object",
+      "claim": "小昭锁链钥匙原由杨不悔掌管；后续未从闺房抽屉取走、房屋被焚，钥匙没有因人物同意解锁而自动出现。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-O09"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P204—215、P232—256",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_小昭锁链"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-I05",
+      "legacy_id": "GM-I05",
+      "kind": "information",
+      "claim": "张无忌在袋内能听而不能看，人物姓名、所处路线和外部站位不能无条件由听觉全部取得。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-I05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-07至19-11",
+        "source_ids": [
+          "C19"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_袋内知情"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-I06",
+      "legacy_id": "GM-I06",
+      "kind": "information",
+      "claim": "成昆自陈、小昭自述、阳顶天遗书、亲见事件和人物猜测属于不同证据层；第18—22回窗口没有核清小昭全部来历或圆真真实生死。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-I06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第19回19-09/19-10/19-13；第20回P32—60；第22回P119—157、P204—215",
+        "source_ids": [
+          "C19",
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "methodological_reference",
+      "statement_type": "evidence_scope_analysis",
+      "applicable_event": [
+        "光明顶_证据层次"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-T03",
+      "legacy_id": "GM-T03",
+      "kind": "timeline",
+      "claim": "原著的秘道一日一夜、广场连战、伤养第八日来敌、再次入秘道七八日及后续疗毒炼气，是先后不同的时间层。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-T03"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P102—119；第22回P159—203",
+        "source_ids": [
+          "C20",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_时序恢复"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A05",
+      "legacy_id": "GM-A05",
+      "kind": "aftermath",
+      "claim": "六派退后，十余帮派在第八日乘教中高层和张无忌仍有伤时来攻，构成区别于六派围攻的第二波危机。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P159—188",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_二次围攻"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A06",
+      "legacy_id": "GM-A06",
+      "kind": "aftermath",
+      "claim": "教众撤入秘道受教禁限制，现场通过拥立和教主命令解决；张无忌与小昭此前非教徒的身份不等于全体教众都无禁令。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A06"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P159—203",
+        "source_ids": [
+          "C19",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/019.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_教主继承"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A07",
+      "legacy_id": "GM-A07",
+      "kind": "aftermath",
+      "claim": "天鹰归并由殷天正作出决定，约法三章、刑堂安排和盟誓经教中有权者及众人接受；会乾坤本身不自动等于这些权力已经取得。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A07"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P232—256",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_组织权力"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-A08",
+      "legacy_id": "GM-A08",
+      "kind": "aftermath",
+      "claim": "收复后四门重建、五旗招集、探敌访右使紫衫、修好六派及赴海迎谢逊有不同执行人和留守安排。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-A08"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P217—256",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_善后"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-I07",
+      "legacy_id": "GM-I07",
+      "kind": "information",
+      "claim": "第18回早段包括殷梨亭联络各派、殷家三仆、鄱阳帮、宋青书布阵与夜间论剑；原著宋青书当时已有才干和名望，后来情关失序不抹去早段表现。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-I07"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-01至18-08；第22回P86—118",
+        "source_ids": [
+          "C18"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_宋青书原著"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-R07",
+      "legacy_id": "GM-R07",
+      "kind": "relationship",
+      "claim": "吴劲草的拒降与断臂发生在庄铮被杀、锐金旗拒退的原著因果链中；改变庄铮命运后，不能无因继承同一断臂或继任结果。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-R07"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第18回18-09（A18 L180—221）",
+        "source_ids": [
+          "C18"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/018.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary_and_dependency_analysis",
+      "applicable_event": [
+        "光明顶_锐金旗三掌"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-T04",
+      "legacy_id": "GM-T04",
+      "kind": "timeline",
+      "claim": "原光明顶后续疗养及人物分流依赖实际伤势和场上选择；剑伤链若取消，原恢复天数及留场阵容不能自动照搬。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-T04"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第22回P44—157、P159—203",
+        "source_ids": [
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "methodological_reference",
+      "statement_type": "dependency_analysis",
+      "applicable_event": [
+        "光明顶_时序恢复"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-M11",
+      "legacy_id": "GM-M11",
+      "kind": "mechanism",
+      "claim": "唐文亮外伤涉及接骨和三派药物，张无忌剑伤需点穴止血及药物；内功助治与骨伤、外伤和寒毒恢复各有不同条件。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-M11"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第21回P1—40；第22回P86—118、P189—203",
+        "source_ids": [
+          "C21",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/021.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_医伤"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    },
+    {
+      "id": "HIST-Y2-GM-F05",
+      "legacy_id": "GM-F05",
+      "kind": "faction",
+      "claim": "空智受六派推举负责现场发令，空闻留寺；空性没有全寺事务决定权。明教的杨逍、殷天正、散人和旗使也各有辖属。",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560",
+        "section": "GM-F05"
+      },
+      "supporting_source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "canon_locator": {
+        "scheme": "2026-10-07-web-sequential",
+        "location": "第20回P120—188；第21回P58—93；第22回P217—256",
+        "source_ids": [
+          "C20",
+          "C21",
+          "C22"
+        ],
+        "source_urls": [
+          "https://www.bidutuijian.com/books/12yi/020.html",
+          "https://www.bidutuijian.com/books/12yi/021.html",
+          "https://www.bidutuijian.com/books/12yi/022.html"
+        ]
+      },
+      "basis": "historical_review",
+      "statement_type": "event_summary",
+      "applicable_event": [
+        "光明顶_决定权"
+      ],
+      "limits": [
+        "仅复用2026-10-07历史原文核对记录，本轮不声称重新读过所列网页。",
+        "网页底本未认证出版版次；报告中的P段号/行号不是S01段号，禁止跨编号体系套用。",
+        "去除了顾长衡当前事实、已采用方案、处置和旧READY结果；本条只登记原著基线或研究解释。"
+      ],
+      "current_repository_present": true,
+      "candidate_status": "pending_S01_locator_mapping"
+    }
+  ],
+  "excluded_project_items": [
+    {
+      "legacy_id": "GM-M07",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-M08",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-I03",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-I04",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-T01",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-A04",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-O10",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-P12",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    },
+    {
+      "legacy_id": "GM-I08",
+      "reason": "纯顾长衡项目已写事实或候选规划依赖，不迁入宋青书原著事实索引。"
+    }
+  ],
+  "usage": "按事件需要回读原始研究与S01，确认主张并换成真实S01定位后才登记新的direct_checked证据；本文件不用于S01自动放行。"
+}

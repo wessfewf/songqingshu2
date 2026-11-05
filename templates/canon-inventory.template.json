@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "event_id": "填写实际事件ID",
+  "scope": "填写本次原著事件与前后因果边界；本文件是未完成模板",
+  "source_windows": [],
+  "items": [],
+  "exclusions": [],
+  "template_notes": [
+    "从原文及可追溯旧核对先列具体事项，禁止从既定方案反推一张没有遗漏的清单。",
+    "每个 source_window 填 source_id、asset_id、start、end。段号必须属于对应资产。",
+    "每个 item 填 id、category、subject、baseline_claim、evidence_ids、importance；人物说辞或推断另填 qualification。",
+    "category 只用 actor、faction、relationship、martial、object、information、timeline、aftermath；importance 只用 critical、supporting。",
+    "无关类别可以在 exclusions 填 category、reason，但八类不能全空。事项数量依事件需要而定。",
+    "清单结构通过仍不等于目标规划通过。空模板不能参与放行。"
+  ]
+}

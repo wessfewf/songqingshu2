@@ -1,11 +1,3430 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "work": "倚天屠龙记",
-  "edition": null,
-  "source_status": "missing_original",
-  "source_location": null,
-  "source_hash": null,
+  "project": "wessfewf/songqingshu2",
   "updated": "2026-11-05",
-  "evidence": [],
-  "notes": "需要作者提供完整原著并确认版次。禁止将原书（旧同人）或第三方摘要填作原著A类证据；未核原文不允许关键章卡READY。"
+  "source_status": "available_with_prior_research",
+  "sources": [
+    {
+      "id": "S01",
+      "label": "作者此前提供的S01编号文本（出版版次待核）",
+      "source_kind": "original_text",
+      "availability": "available_verified",
+      "edition_status": "unconfirmed",
+      "edition_note": "目标为修订版（二版），不能据包头、序文或研究目标认证出版版次。已知异文影响具体事实时定点核对。",
+      "text_sha256": "31c8b426fa6ad7fe469a8dd907d3a12d24b6a8d65b404ca892f8ad6d01891ef9",
+      "text_bytes": 2988693,
+      "assets": [
+        {
+          "id": "F01",
+          "filename": "F01_第01-05回_原文.txt",
+          "library_file_id": "libfile_ec74db6192fc81919de416124ffcce42",
+          "sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "bytes": 362618,
+          "range": {
+            "start": "PRE-P0001",
+            "end": "C05-P0259"
+          }
+        },
+        {
+          "id": "F02",
+          "filename": "F02_第06-10回_原文.txt",
+          "library_file_id": "libfile_4ccd741103808191948dbea22946af1a",
+          "sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "bytes": 371940,
+          "range": {
+            "start": "C06-P0001",
+            "end": "C10-P0251"
+          }
+        },
+        {
+          "id": "F03",
+          "filename": "F03_第11-15回_原文.txt",
+          "library_file_id": "libfile_7c739486b3508191a533207f10f22ca9",
+          "sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9",
+          "bytes": 377190,
+          "range": {
+            "start": "C11-P0001",
+            "end": "C15-P0261"
+          }
+        },
+        {
+          "id": "F04",
+          "filename": "F04_第16-20回_原文.txt",
+          "library_file_id": "libfile_5f67e43ce8f081918fa8e63dc024d1c3",
+          "sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+          "bytes": 363011,
+          "range": {
+            "start": "C16-P0001",
+            "end": "C20-P0232"
+          }
+        },
+        {
+          "id": "F05",
+          "filename": "F05_第21-25回_原文.txt",
+          "library_file_id": "libfile_7791ad039768819195442849cc395eda",
+          "sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "bytes": 378545,
+          "range": {
+            "start": "C21-P0001",
+            "end": "C25-P0164"
+          }
+        },
+        {
+          "id": "F06",
+          "filename": "F06_第26-30回_原文.txt",
+          "library_file_id": "libfile_36cecf89ddc881918f7765cc94f22f35",
+          "sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8",
+          "bytes": 387116,
+          "range": {
+            "start": "C26-P0001",
+            "end": "C30-P0232"
+          }
+        },
+        {
+          "id": "F07",
+          "filename": "F07_第31-35回_原文.txt",
+          "library_file_id": "libfile_8258e4e07bc4819196eb1cbabe24901b",
+          "sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c",
+          "bytes": 377067,
+          "range": {
+            "start": "C31-P0001",
+            "end": "C35-P0182"
+          }
+        },
+        {
+          "id": "F08",
+          "filename": "F08_第36-40回_原文.txt",
+          "library_file_id": "libfile_bd772ea9f0548191b4951abb91f6188a",
+          "sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00",
+          "bytes": 377225,
+          "range": {
+            "start": "C36-P0001",
+            "end": "POST-P0010"
+          }
+        }
+      ],
+      "integrity_record": "project/canon-research/S01_材料完整性.json",
+      "fulltext_in_repository": false
+    }
+  ],
+  "research_assets": [
+    {
+      "id": "ASSET-Y2-01",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-jinyong-style/references/SOURCE.md",
+        "blob_sha": "bb3885f63d8f4ac37d55bc47307b95cff02947f3"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": ".agents/skills/yitian-jinyong-style/references/SOURCE.md",
+        "present": true,
+        "target_blob_sha": "bb3885f63d8f4ac37d55bc47307b95cff02947f3",
+        "current_blob_sha": "7034d1c05b1a50612153eaa7226c412608e80a4e",
+        "same_blob_at_inspection": true,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "证明文风方法来自S01八包研究及历史完整迁移；不是新的全书事实校勘。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-02",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "present": true,
+        "target_blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc",
+        "current_blob_sha": "1374ab120dfa26bed2042a6cb1a1548584190226",
+        "same_blob_at_inspection": true,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "已有50例来自S01旧研究；事实摘要、结构解释和改编建议需分层。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-03",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-character-portrayal/references/CANON-BASELINE.md",
+        "blob_sha": "4c2f613b5458139b35fbc44932fdd7ea61021e8c"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": ".agents/skills/yitian-character-portrayal/references/CANON-BASELINE.md",
+        "present": true,
+        "target_blob_sha": "4c2f613b5458139b35fbc44932fdd7ea61021e8c",
+        "current_blob_sha": "acf824b8510904915f47c07677b8dd80d5dd4749",
+        "same_blob_at_inspection": true,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "这是人物卡来源/时点声明，不能据其局部网络核对范围否定另一S01全书研究轨。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-04",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-canon-butterfly/SKILL.md",
+        "blob_sha": "4b6350070b827400481458ba760102f312c389fd"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": ".agents/skills/yitian-canon-butterfly/SKILL.md",
+        "present": true,
+        "target_blob_sha": "ea8bce58cf0167351a13e8b0b89c842606ee4335",
+        "current_blob_sha": "6f11a7f6a212f57f3f2da7f96d43ed5d863c1ab6",
+        "same_blob_at_inspection": false,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-05",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "project/01_原著核验.md",
+        "blob_sha": "b437cb5d0ed4cb5477de1193f7462aa2ebf32a0b"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": "project/01_原著核验.md",
+        "present": true,
+        "target_blob_sha": "fdb63a9bffa6708a3bd2bc14a9c594780321fa9d",
+        "current_blob_sha": "820da4aea64dc2a2bc685edddcf460e278c60d23",
+        "same_blob_at_inspection": false,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-06",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "project/07_首卷原著节点补充.md",
+        "blob_sha": "4fa5c514748c8d1362d127933135456da774feff"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "大部分是顾长衡采用方向；仅N04/N05等显式原著段适合抽取。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-07",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/2026-10-07_原著覆盖实际审查.md",
+        "blob_sha": "c91916b9dfc5958b25db9c2d224a12004821287c"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-08",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/2026-10-07_原著防漏机制诊断.md",
+        "blob_sha": "13affa600de6db786c6178385622966504cf2291"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-09",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP.json",
+        "blob_sha": "60d022754ff8c3bbb54c132dd603695f3267d560"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "65项中46项是原著层，10项混合层已抽取原著部分，9项项目层排除；不可整表迁为当前覆盖清单。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-10",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_独立源头清单_2026-10-07.md",
+        "blob_sha": "2e25cb293efc5668092f5e84141a31ddc62552ab"
+      },
+      "basis": "historical_review",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。",
+        "文件前三分之二为原著18—22回源头记录，末节含顾长衡1—14章事实，需隔离。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-11",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "research/canon/GM-014-STOP_种子对照_2026-10-07.md",
+        "blob_sha": "45f57bea06b6410090210b9272feb4ac9a004409"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-12",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "docs/CANON_COVERAGE.md",
+        "blob_sha": "470d62691cb3ff196f8cfa2b7d4541879296d919"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": "docs/CANON_COVERAGE.md",
+        "present": true,
+        "target_blob_sha": "3e4fc0cd2a59db7d2a4faf52a0976c0e835ac96f",
+        "current_blob_sha": "00386ac96a6412fff7566ab23295a3a746275382",
+        "same_blob_at_inspection": false,
+        "note": "present/same_blob_at_inspection描述修补前状态，current_blob_sha记录本轮适配后文件；源commit/blob继续可追溯。"
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    },
+    {
+      "id": "ASSET-Y2-13",
+      "source": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": "validation/2026-10-07_原著覆盖复核执行.json",
+        "blob_sha": "a61cc7d55584656533a449422e59a84c691e909f"
+      },
+      "basis": "methodological_reference",
+      "current_repository": {
+        "path": null,
+        "present": false,
+        "same_blob": false,
+        "target_blob_sha": null
+      },
+      "limits": [
+        "当前登记不把该文件或其旧审核结果自动采用为宋青书当前规则/事实。"
+      ],
+      "checked_against_target_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "HIST-S01-CASE-C01",
+      "event": "少林_何足道",
+      "claim": "何足道的来访使少林召回人手、戒备备战。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C02-P0003",
+        "end": "C02-P0008",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；借“大事先行、沿途服务此事”，不必给每个新人物安排挑战整个门派。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "少林_何足道"
+      ],
+      "legacy_locator_text": "F01，C02-P0003—P0008。",
+      "additional_locators": [
+        {
+          "asset_id": "F01",
+          "start": "C02-P0003",
+          "end": "C02-P0008",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+        }
+      ],
+      "legacy_case_id": "C01"
+    },
+    {
+      "id": "HIST-S01-CASE-C02",
+      "event": "少林_张君宝离寺",
+      "claim": "张君宝显露武功后受到偷学戒律追究，觉远携其与郭襄逃走，随后圆寂。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C02-P0078",
+        "end": "C02-P0109",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；新的危险需来自已存在的制度与关系，不为反转把所有师长变成不讲理的人。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "少林_张君宝离寺"
+      ],
+      "legacy_locator_text": "F01，C02-P0078—P0109。",
+      "additional_locators": [
+        {
+          "asset_id": "F01",
+          "start": "C02-P0078",
+          "end": "C02-P0109",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+        }
+      ],
+      "legacy_case_id": "C02"
+    },
+    {
+      "id": "HIST-S01-CASE-C03",
+      "event": "俞岱岩",
+      "claim": "护送俞岱岩回武当时，六个歹人冒名接走，最终造成重伤。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C03-P0211",
+        "end": "C03-P0217",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；检验信任与信息差，而不是所有押送都例行出事。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "俞岱岩"
+      ],
+      "legacy_locator_text": "F01，C03-P0211—P0217及该回相关经过。",
+      "additional_locators": [
+        {
+          "asset_id": "F01",
+          "start": "C03-P0211",
+          "end": "C03-P0217",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+        }
+      ],
+      "legacy_case_id": "C03"
+    },
+    {
+      "id": "HIST-S01-CASE-C04",
+      "event": "龙门",
+      "claim": "护送失误之后发生灭门，张翠山又被误认为凶手，牵涉少林、武当。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C04-P0051",
+        "end": "C04-P0075",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不能只为抬敌人凶狠随手灭门；死者与后续人物选择必须发生联系。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "龙门"
+      ],
+      "legacy_locator_text": "F01，C04-P0051—P0075。",
+      "additional_locators": [
+        {
+          "asset_id": "F01",
+          "start": "C04-P0051",
+          "end": "C04-P0075",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+        }
+      ],
+      "legacy_case_id": "C04"
+    },
+    {
+      "id": "HIST-S01-CASE-C05",
+      "event": "王盘山",
+      "claim": "谢逊控制局面，船只被毁，张翠山比试占优也不能轻易救下所有人。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0018",
+        "end": "C06-P0034",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；限制条件须先成立；不能把主角可用的船、轻功或帮手凭空忘掉。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "王盘山"
+      ],
+      "legacy_locator_text": "F02，C06-P0018—P0034。",
+      "additional_locators": [
+        {
+          "asset_id": "F02",
+          "start": "C06-P0018",
+          "end": "C06-P0034",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+        }
+      ],
+      "legacy_case_id": "C05"
+    },
+    {
+      "id": "HIST-S01-CASE-C06",
+      "event": "海难_冰火岛",
+      "claim": "北漂撞冰山，船沉，谢逊情绪失常，使张殷二人同时面对环境与同行者危险。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0120",
+        "end": "C06-P0132",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；环境危机要有恢复与选择空间，不能永久以不可抗力阻止主角行动。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "海难_冰火岛"
+      ],
+      "legacy_locator_text": "F02，C06-P0120—P0132。",
+      "additional_locators": [
+        {
+          "asset_id": "F02",
+          "start": "C06-P0120",
+          "end": "C06-P0132",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+        }
+      ],
+      "legacy_case_id": "C06"
+    },
+    {
+      "id": "HIST-S01-CASE-C07",
+      "event": "海上归来",
+      "claim": "无忌为义父辩护，泄露谢逊未死；各派随即追问。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C08-P0152",
+        "end": "C08-P0176",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；必须尊重说漏话者的年龄、经历和性格，不能让成熟角色反复失言作发动机。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "海上归来"
+      ],
+      "legacy_locator_text": "F02，C08-P0152—P0176。",
+      "additional_locators": [
+        {
+          "asset_id": "F02",
+          "start": "C08-P0152",
+          "end": "C08-P0176",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+        }
+      ],
+      "legacy_case_id": "C07"
+    },
+    {
+      "id": "HIST-S01-CASE-C08",
+      "event": "归途遇袭",
+      "claim": "假扮元兵者掳走无忌、击伤俞莲舟，张翠山一家带着妻病子散的局面上武当。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0244",
+        "end": "C09-P0247",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不要将“来不及回家”机械变成每段家人被掳。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "归途遇袭"
+      ],
+      "legacy_locator_text": "F02，C09-P0244—P0247及此前遇袭场景。",
+      "additional_locators": [
+        {
+          "asset_id": "F02",
+          "start": "C09-P0244",
+          "end": "C09-P0247",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+        }
+      ],
+      "legacy_case_id": "C08"
+    },
+    {
+      "id": "HIST-S01-CASE-C09",
+      "event": "百岁寿宴",
+      "claim": "俞岱岩旧伤牵出殷素素往事，张翠山自刎；无忌被发现获救，殷素素又自尽。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C10-P0157",
+        "end": "C10-P0190",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不把悲剧当万能升级器，尤其不能违背已改写的家庭事实复刻结局。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "百岁寿宴"
+      ],
+      "legacy_locator_text": "F02，C10-P0157—P0190。",
+      "additional_locators": [
+        {
+          "asset_id": "F02",
+          "start": "C10-P0157",
+          "end": "C10-P0190",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+        }
+      ],
+      "legacy_case_id": "C09"
+    },
+    {
+      "id": "HIST-S01-CASE-C10",
+      "event": "寒毒求医",
+      "claim": "胡青牛仍不能根治无忌寒毒，并说其一年内将大举发作。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C12-P0122",
+        "end": "C12-P0126",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "character_statement",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；长期期限不要求每章报时，也不能反复随意续命取消原有分量。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "寒毒求医"
+      ],
+      "legacy_locator_text": "F03，C12-P0122—P0126。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C12-P0122",
+          "end": "C12-P0126",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C10"
+    },
+    {
+      "id": "HIST-S01-CASE-C11",
+      "event": "蝴蝶谷",
+      "claim": "金花婆婆制造不同伤势，指使受伤者求医；疗效又因暗中下毒反复。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C12-P0170",
+        "end": "C12-P0180",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；每个病例不必独立一章，选能改变判断的差异，其余概述。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "蝴蝶谷"
+      ],
+      "legacy_locator_text": "F03，C12-P0170—P0180。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C12-P0170",
+          "end": "C12-P0180",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C11"
+    },
+    {
+      "id": "HIST-S01-CASE-C12",
+      "event": "蝴蝶谷",
+      "claim": "胡青牛夫妇中毒急需救治时，金花婆婆抵达。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C13-P0054",
+        "end": "C13-P0063",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；重叠压力由既有时序产生，不靠无限巧合。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "蝴蝶谷"
+      ],
+      "legacy_locator_text": "F03，C13-P0054—P0063。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C13-P0054",
+          "end": "C13-P0063",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C12"
+    },
+    {
+      "id": "HIST-S01-CASE-C13",
+      "event": "纪晓芙",
+      "claim": "纪晓芙拒绝师命被杀，杨不悔随即成为搜杀目标，无忌必须带她躲藏。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C13-P0166",
+        "end": "C13-P0175",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；借责任与目标的转移，不把任何长辈都写成随时杀徒的危机工具。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "纪晓芙"
+      ],
+      "legacy_locator_text": "F03，C13-P0166—P0175。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C13-P0166",
+          "end": "C13-P0175",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C13"
+    },
+    {
+      "id": "HIST-S01-CASE-C14",
+      "event": "蝴蝶谷离谷",
+      "claim": "假死逃亡未保住胡青牛夫妇；饥荒中，简捷、薛公远等受救者反而威胁两名孩子。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C14-P0006",
+        "end": "C14-P0053",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；这是对安全预期的打击，不说明所有受恩者必须忘恩负义。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "蝴蝶谷离谷"
+      ],
+      "legacy_locator_text": "F03，C14-P0006—P0009、P0019—P0053。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C14-P0006",
+          "end": "C14-P0009",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        },
+        {
+          "asset_id": "F03",
+          "start": "C14-P0019",
+          "end": "C14-P0053",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C14"
+    },
+    {
+      "id": "HIST-S01-CASE-C15",
+      "event": "朱武连环庄",
+      "claim": "厚待、苦肉计等旨在诱出谢逊；识破后无忌雪地奔逃，足迹暴露、追兵迫近。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F03",
+        "start": "C15-P0216",
+        "end": "C15-P0228",
+        "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；骗局要有真实布置与可识破的缝隙，不能用旁白宣布敌人算尽一切。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "朱武连环庄"
+      ],
+      "legacy_locator_text": "F03，C15-P0216—P0228及后续绝境。",
+      "additional_locators": [
+        {
+          "asset_id": "F03",
+          "start": "C15-P0216",
+          "end": "C15-P0228",
+          "asset_sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9"
+        }
+      ],
+      "legacy_case_id": "C15"
+    },
+    {
+      "id": "HIST-S01-CASE-C16",
+      "event": "光明顶_西行",
+      "claim": "使者与信鸽暴露围剿消息和向天鹰教求援的实际动作。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C17-P0097",
+        "end": "C17-P0109",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；一份消息应改变判断或选择，不是重复说“快到了”。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_西行"
+      ],
+      "legacy_locator_text": "F04，C17-P0097—P0109。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C17-P0097",
+          "end": "C17-P0109",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C16"
+    },
+    {
+      "id": "HIST-S01-CASE-C17",
+      "event": "光明顶_外围",
+      "claim": "峨嵋在外围已经损失弟子，灭绝不能及时救下。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C17-P0116",
+        "end": "C18-P0072",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；静虚、静玄不可混淆；应学“外围损失改变大战预期”，不强制照搬死亡。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_外围"
+      ],
+      "legacy_locator_text": "F04，C17-P0116—P0122、P0146—P0150；C18-P0069—P0072。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C17-P0116",
+          "end": "C17-P0122",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C17-P0146",
+          "end": "C17-P0150",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C18-P0069",
+          "end": "C18-P0072",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C17"
+    },
+    {
+      "id": "HIST-S01-CASE-C18",
+      "event": "光明顶_锐金旗三掌",
+      "claim": "远处黄焰引人赴战，继而出现杀俘，无忌出面承受三掌救锐金旗。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C18-P0081",
+        "end": "C19-P0017",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不是在安静段落末尾必加急报；必须与同一冲突相连。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_锐金旗三掌"
+      ],
+      "legacy_locator_text": "F04，C18-P0081—P0085、P0122起；F04，C19-P0017有救人回述。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C18-P0081",
+          "end": "C18-P0085",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C18-P0122",
+          "end": "C18-P0122",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C19-P0017",
+          "end": "C19-P0017",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C18"
+    },
+    {
+      "id": "HIST-S01-CASE-C19",
+      "event": "光明顶_追韦入袋",
+      "claim": "无忌追索蛛儿，被说不得装袋带上光明顶，听见明教高层活动。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C18-P0239",
+        "end": "C19-P0041",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；擒拿不是可替换的小插曲，后续位置、关系与成长须因此改变。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_追韦入袋"
+      ],
+      "legacy_locator_text": "F04，C18-P0239—P0244；C19-P0005—P0019、P0037—P0041。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C18-P0239",
+          "end": "C18-P0244",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C19-P0005",
+          "end": "C19-P0019",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C19-P0037",
+          "end": "C19-P0041",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C19"
+    },
+    {
+      "id": "HIST-S01-CASE-C20",
+      "event": "光明顶_内斗偷袭",
+      "claim": "明教领袖争执并交手，成昆趁收功时攻击。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C19-P0040",
+        "end": "C19-P0074",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不要为紧张让所有成熟人物同时放弃常识，内斗须有积怨与误判依据。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_内斗偷袭"
+      ],
+      "legacy_locator_text": "F04，C19-P0040—P0074。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C19-P0040",
+          "end": "C19-P0074",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C20"
+    },
+    {
+      "id": "HIST-S01-CASE-C21",
+      "event": "光明顶_内斗偷袭",
+      "claim": "成昆与七名明教高手俱伤，谁先能行动便可杀对方。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C19-P0088",
+        "end": "C19-P0120",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；适合有身体、药效等明确竞争的情境，不能靠空泛沉默假装紧张。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_内斗偷袭"
+      ],
+      "legacy_locator_text": "F04，C19-P0088—P0091、P0115—P0120。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C19-P0088",
+          "end": "C19-P0091",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C19-P0115",
+          "end": "C19-P0120",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C21"
+    },
+    {
+      "id": "HIST-S01-CASE-C22",
+      "event": "光明顶_九阳破袋",
+      "claim": "无忌九阳内劲鼓荡，袋未破前也有自身承受不住的危险，终于破袋贯通。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C19-P0145",
+        "end": "C19-P0194",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不据此要求每次升级濒死，更不能改写本书已锁定的金手指原理。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_九阳破袋"
+      ],
+      "legacy_locator_text": "F04，C19-P0145—P0148、P0180—P0194。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C19-P0145",
+          "end": "C19-P0148",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        },
+        {
+          "asset_id": "F04",
+          "start": "C19-P0180",
+          "end": "C19-P0194",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C22"
+    },
+    {
+      "id": "HIST-S01-CASE-C23",
+      "event": "光明顶_秘道",
+      "claim": "无忌、小昭离开秘道后，发现六派攻势已造成大量死伤，明教首领重伤影响指挥。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C20-P0110",
+        "end": "C20-P0114",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；成长取得必须有效，不可把每次练功都罚成同伴必死。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_秘道"
+      ],
+      "legacy_locator_text": "F04，C20-P0110—P0114。",
+      "additional_locators": [
+        {
+          "asset_id": "F04",
+          "start": "C20-P0110",
+          "end": "C20-P0114",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+        }
+      ],
+      "legacy_case_id": "C23"
+    },
+    {
+      "id": "HIST-S01-CASE-C24",
+      "event": "光明顶_周芷若剑伤",
+      "claim": "无忌还剑给周芷若，她受师命刺中其胸口。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0078",
+        "end": "C22-P0088",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；重大背离要有真实动机，不能让温柔角色无缘无故下手。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_周芷若剑伤"
+      ],
+      "legacy_locator_text": "F05，C22-P0078—P0088。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C22-P0078",
+          "end": "C22-P0088",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C24"
+    },
+    {
+      "id": "HIST-S01-CASE-C25",
+      "event": "光明顶_二次围攻",
+      "claim": "明教与无忌皆伤，小帮会从三面攻上，逼众人另找活路。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0165",
+        "end": "C22-P0171",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；本轮获胜仍应成立，后续不能无穷小兵补位让主角永远不能休息。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "光明顶_二次围攻"
+      ],
+      "legacy_locator_text": "F05，C22-P0165—P0171。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C22-P0165",
+          "end": "C22-P0171",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C25"
+    },
+    {
+      "id": "HIST-S01-CASE-C26",
+      "event": "殷梨亭伤势",
+      "claim": "沙谷中发现殷梨亭，伤法与俞岱岩旧伤相似。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C23-P0023",
+        "end": "C23-P0030",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；熟悉人物遇险要产生后续，不靠轮流受伤维持关心。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "殷梨亭伤势"
+      ],
+      "legacy_locator_text": "F05，C23-P0023—P0030。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C23-P0023",
+          "end": "C23-P0030",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C26"
+    },
+    {
+      "id": "HIST-S01-CASE-C27",
+      "event": "绿柳山庄",
+      "claim": "盛宴与木剑疑点之后，众人离庄，却有人倒下。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C23-P0078",
+        "end": "C23-P0103",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；毒计必须有机制与防范边界，不能使每顿饭都变成同一种套路。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "绿柳山庄"
+      ],
+      "legacy_locator_text": "F05，C23-P0078—P0091、P0103起。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C23-P0078",
+          "end": "C23-P0091",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        },
+        {
+          "asset_id": "F05",
+          "start": "C23-P0103",
+          "end": "C23-P0103",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C27"
+    },
+    {
+      "id": "HIST-S01-CASE-C28",
+      "event": "少林武当受袭",
+      "claim": "罗汉像后字迹指向武当，敌人已先行一两日。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C23-P0196",
+        "end": "C23-P0205",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；危险标志应与实际行动吻合，不让题字代替整个计划。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "少林武当受袭"
+      ],
+      "legacy_locator_text": "F05，C23-P0196—P0205。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C23-P0196",
+          "end": "C23-P0205",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C28"
+    },
+    {
+      "id": "HIST-S01-CASE-C29",
+      "event": "武当太极",
+      "claim": "假空相突袭后，来敌要求见张三丰，太极传授在危局下展开。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C24-P0045",
+        "end": "C24-P0055",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；既定健康的张三丰不能只为刺激而临时降智或受伤。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "武当太极"
+      ],
+      "legacy_locator_text": "F05，C24-P0045—P0055。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C24-P0045",
+          "end": "C24-P0055",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C29"
+    },
+    {
+      "id": "HIST-S01-CASE-C30",
+      "event": "黑玉断续膏",
+      "claim": "无忌连伤处药膏都刮取确认，仍中了假药之计，师叔病况加剧。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C25-P0034",
+        "end": "C25-P0052",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；此处部分是无忌当场判断，不将其推断任意推广为所有幕后事实。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "黑玉断续膏"
+      ],
+      "legacy_locator_text": "F05，C25-P0034—P0052。",
+      "additional_locators": [
+        {
+          "asset_id": "F05",
+          "start": "C25-P0034",
+          "end": "C25-P0052",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+        }
+      ],
+      "legacy_case_id": "C30"
+    },
+    {
+      "id": "HIST-S01-CASE-C31",
+      "event": "万安寺",
+      "claim": "囚徒被迫比武，败则断指再囚；何太冲已失手指。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C26-P0011",
+        "end": "C26-P0018",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不可无意义累加折磨细节；把重点放在救援阻力与反击。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "万安寺"
+      ],
+      "legacy_locator_text": "F06，C26-P0011—P0018。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C26-P0011",
+          "end": "C26-P0018",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C31"
+    },
+    {
+      "id": "HIST-S01-CASE-C32",
+      "event": "万安寺",
+      "claim": "众人尚待恢复内力，火已逐层上烧，只能冒险跳塔。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C27-P0144",
+        "end": "C27-P0178",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不是每次拿到资源都再塞一个陷阱；利用本来就存在的慢恢复条件。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "万安寺"
+      ],
+      "legacy_locator_text": "F06，C27-P0144—P0178。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C27-P0144",
+          "end": "C27-P0178",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C32"
+    },
+    {
+      "id": "HIST-S01-CASE-C33",
+      "event": "灭绝遗命",
+      "claim": "灭绝将毒誓、掌门责任与夺刀剑任务交给周芷若，拒受援而死。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C27-P0065",
+        "end": "C27-P0203",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不能把这一原著师徒关系直接套到已改写的本书师承。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灭绝遗命"
+      ],
+      "legacy_locator_text": "F06，C27-P0065—P0099、P0199—P0203。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C27-P0065",
+          "end": "C27-P0099",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C27-P0199",
+          "end": "C27-P0203",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C33"
+    },
+    {
+      "id": "HIST-S01-CASE-C34",
+      "event": "灵蛇岛",
+      "claim": "小昭铐链斩断后，峨嵋唿哨引出金花挟持及屠龙刀消息。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C28-P0016",
+        "end": "C28-P0111",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；短暂轻松本身是实在回报，不需要全部取消。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灵蛇岛"
+      ],
+      "legacy_locator_text": "F06，C28-P0016—P0032、P0074—P0080、P0108—P0111。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C28-P0016",
+          "end": "C28-P0032",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C28-P0074",
+          "end": "C28-P0080",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C28-P0108",
+          "end": "C28-P0111",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C34"
+    },
+    {
+      "id": "HIST-S01-CASE-C35",
+      "event": "灵蛇岛",
+      "claim": "张无忌面对陌生武功遭挫，黛绮丝又面对总教的权威。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C29-P0058",
+        "end": "C30-P0061",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；陌生不等于无敌；后来理解并克服应当有回报。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灵蛇岛"
+      ],
+      "legacy_locator_text": "F06，C29-P0058—P0062；C30-P0057—P0061。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C29-P0058",
+          "end": "C29-P0062",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C30-P0057",
+          "end": "C30-P0061",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C35"
+    },
+    {
+      "id": "HIST-S01-CASE-C36",
+      "event": "灵蛇岛",
+      "claim": "炮火、沉船与追击后，殷离病重需药，黛绮丝面临惩罚。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C29-P0082",
+        "end": "C30-P0070",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；返回危险处需有足够理由和计划，不是作者要角色再中一次计。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灵蛇岛"
+      ],
+      "legacy_locator_text": "F06，C29-P0082—P0087；C30-P0065—P0070。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C29-P0082",
+          "end": "C29-P0087",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C30-P0065",
+          "end": "C30-P0070",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C36"
+    },
+    {
+      "id": "HIST-S01-CASE-C37",
+      "event": "灵蛇岛_圣火令",
+      "claim": "小昭翻译圣火令，无忌参悟；波斯人穿甲、持械、布船，准备凿船。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C30-P0139",
+        "end": "C30-P0148",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不是把修炼写得越慢越紧张，应选真正影响时机的内容。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灵蛇岛_圣火令"
+      ],
+      "legacy_locator_text": "F06，C30-P0139—P0148。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C30-P0139",
+          "end": "C30-P0148",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C37"
+    },
+    {
+      "id": "HIST-S01-CASE-C38",
+      "event": "小昭西行",
+      "claim": "敌方改变手段凿船，众人面临沉海与追舰，小昭最终西去。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F06",
+        "start": "C30-P0154",
+        "end": "C30-P0232",
+        "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；保留强者能力，不通过突然失去武功制造无能感。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "小昭西行"
+      ],
+      "legacy_locator_text": "F06，C30-P0154—P0158、P0193—P0208、P0226—P0232。",
+      "additional_locators": [
+        {
+          "asset_id": "F06",
+          "start": "C30-P0154",
+          "end": "C30-P0158",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C30-P0193",
+          "end": "C30-P0208",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        },
+        {
+          "asset_id": "F06",
+          "start": "C30-P0226",
+          "end": "C30-P0232",
+          "asset_sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8"
+        }
+      ],
+      "legacy_case_id": "C38"
+    },
+    {
+      "id": "HIST-S01-CASE-C39",
+      "event": "灵蛇岛_刀剑疑案",
+      "claim": "众人醒来发现中毒、船失、赵敏不见及女子受伤，殷离后来被认定死亡。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C31-P0002",
+        "end": "C31-P0038",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；殷离须写“被认定死亡”，不能忘记后续再现；人物怀疑不等于事实归责。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "灵蛇岛_刀剑疑案"
+      ],
+      "legacy_locator_text": "F07，C31-P0002—P0038。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C31-P0002",
+          "end": "C31-P0038",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C39"
+    },
+    {
+      "id": "HIST-S01-CASE-C40",
+      "event": "宋青书原著恶行",
+      "claim": "宋青书受陈友谅控制，旧罪与下毒计划被知晓，武当众人必须顾及尚存者。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C32-P0150",
+        "end": "C32-P0190",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；此处是原著人物，不是另一同人仓库的主角宋青书；使用时先核本书改写。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "宋青书原著恶行"
+      ],
+      "legacy_locator_text": "F07，C32-P0150—P0153、P0188—P0190。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C32-P0150",
+          "end": "C32-P0153",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        },
+        {
+          "asset_id": "F07",
+          "start": "C32-P0188",
+          "end": "C32-P0190",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C40"
+    },
+    {
+      "id": "HIST-S01-CASE-C41",
+      "event": "丐帮_陈友谅",
+      "claim": "丐帮傀儡与陈友谅、成昆关系浮出，原本救人目标却未全完成。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C33-P0112",
+        "end": "C34-P0123",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；只宜在仍有新所得时保留追索，不能不停换幕后人拖延目标。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "丐帮_陈友谅"
+      ],
+      "legacy_locator_text": "F07，C33-P0112—P0136；C34-P0121—P0123。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C33-P0112",
+          "end": "C33-P0136",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        },
+        {
+          "asset_id": "F07",
+          "start": "C34-P0121",
+          "end": "C34-P0123",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C41"
+    },
+    {
+      "id": "HIST-S01-CASE-C42",
+      "event": "婚变",
+      "claim": "赵敏援引旧约，展示与谢逊有关的头发，无忌选择离开婚礼。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C34-P0141",
+        "end": "C34-P0169",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；掌握消息与实际扣有人须区分；展示物件的效力来自此前关系投入。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "婚变"
+      ],
+      "legacy_locator_text": "F07，C34-P0141—P0145、P0167—P0169。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C34-P0141",
+          "end": "C34-P0145",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        },
+        {
+          "asset_id": "F07",
+          "start": "C34-P0167",
+          "end": "C34-P0169",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C42"
+    },
+    {
+      "id": "HIST-S01-CASE-C43",
+      "event": "屠狮会",
+      "claim": "张赵击退敌人后几乎不能行动，随后得知谢逊被囚与会期。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C35-P0063",
+        "end": "C35-P0095",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；别误写只有几日可赶；此时文本明确尚有两月有余。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "屠狮会"
+      ],
+      "legacy_locator_text": "F07，C35-P0063—P0095。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C35-P0063",
+          "end": "C35-P0095",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C43"
+    },
+    {
+      "id": "HIST-S01-CASE-C44",
+      "event": "屠狮会",
+      "claim": "杜氏夫妇、青海三剑等想自行杀人夺刀，无忌不敢再将会期当安全保证。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F07",
+        "start": "C35-P0129",
+        "end": "C35-P0163",
+        "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；无需所有人同一幕后指挥，真实苦主也不能一律写成假人。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "屠狮会"
+      ],
+      "legacy_locator_text": "F07，C35-P0129—P0141、P0157—P0163。",
+      "additional_locators": [
+        {
+          "asset_id": "F07",
+          "start": "C35-P0129",
+          "end": "C35-P0141",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        },
+        {
+          "asset_id": "F07",
+          "start": "C35-P0157",
+          "end": "C35-P0163",
+          "asset_sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c"
+        }
+      ],
+      "legacy_case_id": "C44"
+    },
+    {
+      "id": "HIST-S01-CASE-C45",
+      "event": "三渡_殷天正",
+      "claim": "殷天正耗竭真元而死，来客仍继续上山，营救难题没有暂停。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C36-P0181",
+        "end": "C36-P0185",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；不以“必须死人”复刻力度，尊重本书既有伤势与命运改写。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "三渡_殷天正"
+      ],
+      "legacy_locator_text": "F08，C36-P0181—P0185。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C36-P0181",
+          "end": "C36-P0185",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C45"
+    },
+    {
+      "id": "HIST-S01-CASE-C46",
+      "event": "屠狮会",
+      "claim": "方丈被宣布患病，无忌感到异常，圆真与陈友谅也不见。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C37-P0008",
+        "end": "C37-P0012",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；规则失效应有后来可追溯的原因，不靠临场任意改口。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "屠狮会"
+      ],
+      "legacy_locator_text": "F08，C37-P0008—P0012。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C37-P0008",
+          "end": "C37-P0012",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C46"
+    },
+    {
+      "id": "HIST-S01-CASE-C47",
+      "event": "屠狮会",
+      "claim": "无忌苦撑阵势，谢逊意愿与周芷若行动又使救人计划受阻，至黄衫女子出手。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C38-P0173",
+        "end": "C38-P0195",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；合作失效要有角色动机，不可把关键配角写成临时不动的木偶。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "屠狮会"
+      ],
+      "legacy_locator_text": "F08，C38-P0173—P0195。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C38-P0173",
+          "end": "C38-P0195",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C47"
+    },
+    {
+      "id": "HIST-S01-CASE-C48",
+      "event": "成昆谢逊",
+      "claim": "谢逊从咳嗽认出成昆，空闻被挟真相暴露，寺内纵火，范遥等另救方丈。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C39-P0004",
+        "end": "C39-P0093",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；多线汇合不是全员突然同地，应有此前行程与布局支持。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "成昆谢逊"
+      ],
+      "legacy_locator_text": "F08，C39-P0004—P0010、P0090—P0093。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C39-P0004",
+          "end": "C39-P0010",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        },
+        {
+          "asset_id": "F08",
+          "start": "C39-P0090",
+          "end": "C39-P0093",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C48"
+    },
+    {
+      "id": "HIST-S01-CASE-C49",
+      "event": "少林抗元",
+      "claim": "张松溪报元军开来，随后前锋攻山，离山者也受威胁，各派须共同抗敌。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C39-P0099",
+        "end": "C39-P0121",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；当时仍有私人疑团未清；借大势接力，不照搬兵数和战争时序。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "少林抗元"
+      ],
+      "legacy_locator_text": "F08，C39-P0099—P0121及C40前段。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C39-P0099",
+          "end": "C39-P0121",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C49"
+    },
+    {
+      "id": "HIST-S01-CASE-C50",
+      "event": "尾声_朱元璋",
+      "claim": "朱元璋下药并利用邻室谈话的信息差，使无忌误会徐常而退位；谈话实际涉及韩林儿。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F08",
+        "start": "C40-P0198",
+        "end": "C40-P0208",
+        "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+      },
+      "statement_type": "narration",
+      "verification": "historical_reused",
+      "provenance": {
+        "repo": "wessfewf/yitian2",
+        "commit": "ff81b176cec4a5493b9d1a22011d9ad8a6670a3c",
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "blob_sha": "0d8d0f06af2564297c32c21871d3ea31bf905acc"
+      },
+      "limits": "S01版次待核，不能标成已认证二版。；本候选登记复用既有核查；本轮尚未用原文逐条复核。；案例事实是定位入口，不能替代事件完整人物、物件和因果清单。；这里只说明S01小说情节，不作真实历史认证；也不授权本书人物提前黑化。 历史定位的包络用于检索，并不新增连续全文已读声明；“此前/起/后续”等未细化范围按事件需要补核。",
+      "applicable_events": [
+        "尾声_朱元璋"
+      ],
+      "legacy_locator_text": "F08，C40-P0198—P0208。",
+      "additional_locators": [
+        {
+          "asset_id": "F08",
+          "start": "C40-P0198",
+          "end": "C40-P0208",
+          "asset_sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00"
+        }
+      ],
+      "legacy_case_id": "C50"
+    },
+    {
+      "id": "S01-GM-CHAIN-01",
+      "event": "光明顶_小昭锁链",
+      "claim": "张无忌在秘道尝试用力崩断小昭铁链，两次施力均未成功。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C20-P0022",
+        "end": "C20-P0024",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+          "start": "C20-P0022",
+          "end": "C20-P0026"
+        }
+      },
+      "limits": "S01版次未认证。只确认本次用力未断；小昭关于宝刀利剑也伤不了的说法不扩成一切兵器均无效。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_小昭锁链",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-CHAIN-02",
+      "event": "光明顶_小昭锁链",
+      "claim": "小昭告诉张无忌锁钥在杨不悔手中；张无忌打算出秘道后索取。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C20-P0024",
+        "end": "C20-P0024",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+          "start": "C20-P0022",
+          "end": "C20-P0026"
+        }
+      },
+      "limits": "S01版次未认证。这是人物提供的消息与未来计划，不等于本段已经取得钥匙或开锁。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_小昭锁链",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-CHAIN-03",
+      "event": "光明顶_小昭锁链",
+      "claim": "避入秘道后的交谈中，小昭仍戴链送茶；杨逍同意解锁后，杨不悔说钥匙留在闺房抽屉未带下来。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0198",
+        "end": "C22-P0198",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0193",
+          "end": "C22-P0207"
+        }
+      },
+      "limits": "S01版次未认证。开锁许可与持有钥匙分开；钥匙位置在此由杨不悔说明，实际未开锁。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_小昭锁链",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-CHAIN-04",
+      "event": "光明顶_小昭锁链",
+      "claim": "光明顶离山前，叙述确认锁钥在火场瓦砾中寻不着，小昭仍戴着玄铁铐镣。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0245",
+        "end": "C22-P0245",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0242",
+          "end": "C22-P0247"
+        }
+      },
+      "limits": "S01版次未认证。不把后续解链提前至第22回；本条不要求改编必须让钥匙被毁或遗失。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_小昭锁链",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-CHAIN-05",
+      "event": "光明顶_小昭锁链",
+      "claim": "张无忌许诺迎回谢逊后借屠龙刀为小昭斩脱铐镣。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0245",
+        "end": "C22-P0245",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0242",
+          "end": "C22-P0247"
+        }
+      },
+      "limits": "S01版次未认证。这是未来承诺；不是第22回已经使用屠龙刀或倚天剑解链的事实。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_小昭锁链",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-WILL-01",
+      "event": "光明顶_教主继承",
+      "claim": "S01第20回白绫遗书指定重获圣火令者为第三十四代教主，并令谢逊暂摄副教主、处分教务。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C20-P0049",
+        "end": "C20-P0050",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+          "start": "C20-P0033",
+          "end": "C20-P0056"
+        }
+      },
+      "limits": "S01版次未认证。statement_type在此表示故事内文书的声明；只确认S01遗书文字，不认证印本，也不以第22回转述改写它。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_教主继承",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-WILL-02",
+      "event": "光明顶_秘道遗物",
+      "claim": "白绫遗书另将乾坤大挪移心法交谢逊暂掌，并要求将来转奉新教主。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F04",
+        "start": "C20-P0051",
+        "end": "C20-P0051",
+        "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+          "start": "C20-P0033",
+          "end": "C20-P0056"
+        }
+      },
+      "limits": "S01版次未认证。文书中的保管安排与实际取得、分享或任教主分别核；发现心法不自动赋予所有组织权限。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_秘道遗物",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-WILL-03",
+      "event": "光明顶_教主继承",
+      "claim": "第22回张无忌及彭莹玉当场转述和劝进时使用暂摄教主的说法，与第20回遗书的副教主称谓不同。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0180",
+        "end": "C22-P0181",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0173",
+          "end": "C22-P0192"
+        }
+      },
+      "limits": "S01版次未认证。本条需与GM-WILL-01共同使用；不把人物转述伪装成遗书逐字原句，不据此擅判哪一印本正确。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_教主继承",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-WILL-04",
+      "event": "光明顶_教主继承",
+      "claim": "在教众因教禁不能入秘道、外敌逼近的情势下，彭莹玉提议拥立，众人支持，张无忌接受暂摄并下令退入秘道。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0173",
+        "end": "C22-P0187",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0173",
+          "end": "C22-P0192"
+        }
+      },
+      "limits": "S01版次未认证。此次统率权有危局、拥立、接受、发令的现实过程；得到秘籍不能替代这些条件。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_教主继承",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-DEATH-01",
+      "event": "光明顶_成昆去向",
+      "claim": "空性声称圆真为六派作战而死；殷天正又说圆真与殷野王比掌后一死一伤。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C21-P0049",
+        "end": "C21-P0055",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C21-P0042",
+          "end": "C21-P0058"
+        }
+      },
+      "limits": "S01版次未认证。原著此处是当事人口述死讯和张无忌推想，不可把消息自动升级成最终生死认证。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_成昆去向",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-DEATH-02",
+      "event": "光明顶_成昆去向",
+      "claim": "张无忌检视圆真鼻息、触到面部冰凉后相信仇人已死，并因无法再对质而为难。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C21-P0052",
+        "end": "C21-P0057",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C21-P0042",
+          "end": "C21-P0058"
+        }
+      },
+      "limits": "S01版次未认证。记录现场观察和张无忌的判断，不用局部叙述越过窗口认定圆真最终死亡或已经查明假死机制。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_成昆去向",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-DEATH-03",
+      "event": "光明顶_成昆去向",
+      "claim": "少林收拾遗体时唯独找不到圆真，派人搜寻也没有发现。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0148",
+        "end": "C22-P0151",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0143",
+          "end": "C22-P0155"
+        }
+      },
+      "limits": "S01版次未认证。失尸和搜寻未果是已见事实；不从失踪直接推知离开方式、假死手段或谁救走了他。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_成昆去向",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-DEATH-04",
+      "event": "光明顶_成昆去向",
+      "claim": "少林僧众猜测圆真遗体被其他门派误收，随后停止搜索。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0151",
+        "end": "C22-P0151",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0143",
+          "end": "C22-P0155"
+        }
+      },
+      "limits": "S01版次未认证。这是群体推测，非原著在此处确认的失尸真因。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_成昆去向",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-GM-DEATH-05",
+      "event": "光明顶_成昆去向",
+      "claim": "进入秘道后，杨逍等仍沿用成昆死于殷野王掌下的判断。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F05",
+        "start": "C22-P0192",
+        "end": "C22-P0192",
+        "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "report_sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356",
+        "read_record": {
+          "reader_id": "/root/canon_source_audit",
+          "checked_at": "2026-11-05T09:27:49+08:00",
+          "asset_sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+          "start": "C22-P0173",
+          "end": "C22-P0192"
+        }
+      },
+      "limits": "S01版次未认证。人物并未自动取得后续真相；改编若改变伤势、离场和证据，应另推知情传播。",
+      "applicable_events": [
+        "光明顶",
+        "光明顶_成昆去向",
+        "guangmingding"
+      ]
+    },
+    {
+      "id": "S01-WPS-01",
+      "event": "wangpanshan",
+      "claim": "白龟寿、常金鹏属于天鹰教此次大会的主持人，江南来客赴会观看屠龙刀。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0148",
+        "end": "C05-P0175",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0148",
+          "end": "C05-P0175"
+        }
+      },
+      "limits": "S01出版版次未认证。只登记此次人物与场合，不把天鹰教所有高手都算作到场。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-02",
+      "event": "wangpanshan",
+      "claim": "赴会者船只被毁、探查者死伤的消息先出现，然后谢逊公开现身。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0187",
+        "end": "C05-P0196",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0187",
+          "end": "C05-P0196"
+        }
+      },
+      "limits": "S01出版版次未认证。改变顺序会改变逃生条件和众人最初获得的信息。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-03",
+      "event": "wangpanshan",
+      "claim": "重伤舵主临死前报出金毛狮王外号，谢逊随后现身并自报姓名；人物获得外号与姓名有先后。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0191",
+        "end": "C05-P0196",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0191",
+          "end": "C05-P0196"
+        }
+      },
+      "limits": "S01出版版次未认证。只确认该场的消息传播，不能推成所有人物始终不知身份。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-04",
+      "event": "wangpanshan",
+      "claim": "常金鹏在与谢逊的当场冲突中被杀。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0201",
+        "end": "C05-P0203",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0201",
+          "end": "C05-P0203"
+        }
+      },
+      "limits": "S01出版版次未认证。新版本若保留他承担后续任务，须明确改变原结果。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-05",
+      "event": "wangpanshan",
+      "claim": "张翠山当场判断自己不敌谢逊，并比较师兄和师父可能的胜负。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0203",
+        "end": "C05-P0203",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "interpretation",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0203",
+          "end": "C05-P0203"
+        }
+      },
+      "limits": "S01出版版次未认证。这是张翠山当时的内心评估，不是审计者认证的全书绝对战力排名。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-06",
+      "event": "wangpanshan",
+      "claim": "白龟寿遭谢逊酒箭打中后昏倒。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0218",
+        "end": "C05-P0218",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0218",
+          "end": "C05-P0218"
+        }
+      },
+      "limits": "S01出版版次未认证。此处只有昏倒结果；幸存和后来神智另由第九回材料核对。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-07",
+      "event": "wangpanshan",
+      "claim": "张翠山不肯接受滥杀，并在谢逊辱及张三丰后出面回应。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0245",
+        "end": "C05-P0259",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0245",
+          "end": "C05-P0259"
+        }
+      },
+      "limits": "S01出版版次未认证。是此场选择与关系表现，不能据此要求任何险境都作同一战术选择。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-08",
+      "event": "wangpanshan",
+      "claim": "谢逊说要独自参悟屠龙刀秘密、防备争刀者追来，因此不愿让在场人泄露消息。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0003",
+        "end": "C06-P0012",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0003",
+          "end": "C06-P0012"
+        }
+      },
+      "limits": "S01出版版次未认证。保留谢逊自述的主体和当时时点；不把他的强弱自评当全知旁白。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-09",
+      "event": "wangpanshan",
+      "claim": "张翠山用二十四字笔意完成限定赌约，谢逊认输，张翠山以饶众人性命为要求。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0017",
+        "end": "C06-P0030",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0017",
+          "end": "C06-P0030"
+        }
+      },
+      "limits": "S01出版版次未认证。不能扩大为张翠山在完整生死战中击败谢逊；同时记录石壁留字的物件与追踪作用。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-10",
+      "event": "wangpanshan",
+      "claim": "谢逊私告张、殷塞耳再掩耳；吼声中其余人倒地，谢逊随后声称他们醒来将失智而不能吐露往事。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0032",
+        "end": "C06-P0037",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0032",
+          "end": "C06-P0037"
+        }
+      },
+      "limits": "S01出版版次未认证。塞耳和倒地有现场描写；醒来后的普遍结果是谢逊当时声称。后续高蒋与白龟寿状态须另核，不能据此认定全体永久失智或已死。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-11",
+      "event": "wangpanshan",
+      "claim": "张翠山与殷素素共同得到谢逊事前避声提醒，随后与他离开现场并登船。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0032",
+        "end": "C06-P0040",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0032",
+          "end": "C06-P0040"
+        }
+      },
+      "limits": "S01出版版次未认证。只说明本次共同处境，不据此提前断言婚姻或无条件互信。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-12",
+      "event": "wangpanshan",
+      "claim": "离岛所用是谢逊预先藏在西港、原先未被发现的三桅大船。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0038",
+        "end": "C06-P0040",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0038",
+          "end": "C06-P0040"
+        }
+      },
+      "limits": "S01出版版次未认证。此为原著航海资源基线，作者已采用本书接应和救船工路线，不能擅自要求恢复。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-13",
+      "event": "wangpanshan",
+      "claim": "船上有十六七名以手势应对的船工；谢逊自述先选不识字者，又使其失聪和不能说话以控制消息。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0041",
+        "end": "C06-P0043",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0041",
+          "end": "C06-P0043"
+        }
+      },
+      "limits": "S01出版版次未认证。数量与手势有现场描写；造成失聪失语的手段是谢逊自述。后来打算加害不能记作已实施。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-14",
+      "event": "wangpanshan",
+      "claim": "张翠山指出岛上船只已被毁、留岛者无船回去，并担忧无人来救的后果。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0044",
+        "end": "C06-P0044",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0044",
+          "end": "C06-P0044"
+        }
+      },
+      "limits": "S01出版版次未认证。毁船与离岛为现场条件；未来无人救援将死及引起门派追查是张翠山当时担忧，不是已发生结果。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-15",
+      "event": "wangpanshan",
+      "claim": "张、殷先以为回大陆，随后从太阳方位发现船在东行，才面对被带往远海的局面。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0038",
+        "end": "C06-P0049",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0038",
+          "end": "C06-P0049"
+        }
+      },
+      "limits": "S01出版版次未认证。初始预期、实际航向与后来命令分开；没有因此获得最终岛屿坐标。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-16",
+      "event": "wangpanshan",
+      "claim": "谢逊说要到远处海岛，并要求张、殷同行以避免回陆泄露行踪。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0048",
+        "end": "C06-P0049",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0048",
+          "end": "C06-P0049"
+        }
+      },
+      "limits": "S01出版版次未认证。动机为人物自述；新活口和身份已经暴露会改变封口可行性。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-17",
+      "event": "wangpanshan",
+      "claim": "海上风浪、桅杆损坏、船工遭浪及张翠山此前的交手消耗共同影响后续脱险。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C06-P0082",
+        "end": "C06-P0093",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "narration",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C06-P0082",
+          "end": "C06-P0093"
+        }
+      },
+      "limits": "S01出版版次未认证。只核本窗口表现；此前交手和殷素素选择若用于具体场面，必须补读相应前文。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-18",
+      "event": "wangpanshan",
+      "claim": "俞莲舟后来告诉张翠山白龟寿幸存且神智清醒，张翠山由早先昏倒推想其免受吼声。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0047",
+        "end": "C09-P0050",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0047",
+          "end": "C09-P0050"
+        }
+      },
+      "limits": "S01出版版次未认证。俞莲舟的转述与张翠山的推断分开，不冒充此时重新上演全程客观叙述。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-19",
+      "event": "wangpanshan",
+      "claim": "俞莲舟讲述白龟寿拒答消息，武当诸侠从石壁二十四字得知张翠山曾到王盘山。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0047",
+        "end": "C09-P0052",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0047",
+          "end": "C09-P0052"
+        }
+      },
+      "limits": "S01出版版次未认证。这是后来的追查转述；如果新版本没留下二十四字，就不能无因沿用石壁线索。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-20",
+      "event": "wangpanshan",
+      "claim": "张翠山推想天鹰教为抢夺屠龙刀而隐瞒独有消息；俞莲舟接着说明由此形成的误会与纷争。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0051",
+        "end": "C09-P0054",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0051",
+          "end": "C09-P0054"
+        }
+      },
+      "limits": "S01出版版次未认证。独占刀讯动机在本段由张翠山提出推断，俞莲舟随后说明后果；不得全写成俞独立证明的旁白事实。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-21",
+      "event": "wangpanshan",
+      "claim": "俞莲舟讲述三路归责：武当因张翠山失踪，昆仑因高、蒋受害，巨鲸帮、海沙派、神拳门因首脑丧命，分别在消息不全时向天鹰教追查问罪。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0051",
+        "end": "C09-P0054",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0051",
+          "end": "C09-P0054"
+        }
+      },
+      "limits": "S01出版版次未认证。失踪、失智和死亡是三类不同结果，各自证据也不同；新版本有目击者或救援消息后，须分别判断每派还能相信什么。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-22",
+      "event": "wangpanshan",
+      "claim": "俞莲舟讲述天鹰教搜索船只走漏谢逊消息，牵动更多门派的旧怨和追查。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0054",
+        "end": "C09-P0058",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0054",
+          "end": "C09-P0058"
+        }
+      },
+      "limits": "S01出版版次未认证。保留转述主体、信息路径与先后；新增圆业、船工或武当见闻须重新分配知情范围。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-23",
+      "event": "wangpanshan",
+      "claim": "殷素素先提出让张翠山回临安；张翠山因俞岱岩之伤与屠龙刀相关，推想伤俞之人可能赴会，遂与殷同往。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F01",
+        "start": "C05-P0076",
+        "end": "C05-P0081",
+        "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e"
+      },
+      "statement_type": "interpretation",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+          "start": "C05-P0076",
+          "end": "C05-P0081"
+        }
+      },
+      "limits": "S01出版版次未认证。追查方向是张翠山的推想，不是已经确认凶手到场。须接本书俞岱岩已获救、张殷已有坦白等变化，不强行恢复原著不知情。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    },
+    {
+      "id": "S01-WPS-24",
+      "event": "wangpanshan",
+      "claim": "俞莲舟转述高、蒋失智后高则成反复念殷素素的名字，昆仑据此认定她害了二人；这不是二人清醒完整的指认。",
+      "source_id": "S01",
+      "locator": {
+        "asset_id": "F02",
+        "start": "C09-P0050",
+        "end": "C09-P0052",
+        "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101"
+      },
+      "statement_type": "character_statement",
+      "verification": "direct_checked",
+      "provenance": {
+        "report_path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "report_sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253",
+        "read_record": {
+          "reader_id": "/root",
+          "checked_at": "2026-11-05",
+          "asset_sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+          "start": "C09-P0050",
+          "end": "C09-P0052"
+        }
+      },
+      "limits": "S01出版版次未认证。这是俞莲舟事后的转述；高则成反复念名的心理解释也不是法证式证明。若改编另有清醒见证或不同伤害结果，须重新建立归责理由。",
+      "applicable_events": [
+        "wangpanshan",
+        "王盘山"
+      ]
+    }
+  ],
+  "event_map": [
+    {
+      "event_id": "yudaiyan",
+      "name": "俞岱岩、伤势、护送与武当救援",
+      "status": "scoped_reuse_required",
+      "entry": "project/02_人物与武学原著核验规则.md",
+      "note": "先接实际正文和历史研究，救援改变后重算证词、殷素素责任、少林和武当关系；没有签发整段通过。"
+    },
+    {
+      "event_id": "wangpanshan",
+      "name": "王盘山、海上失联与后续追查",
+      "status": "source_inventory_available",
+      "inventory": "project/canon-research/王盘山_源头清单.json",
+      "report": "project/canon-research/2026-11-05_王盘山核验.md",
+      "note": "已有原文清单；当前作者采用改编另行核验，不等于后续规划READY。"
+    },
+    {
+      "event_id": "jiuyang",
+      "name": "九阳获取、路线、修习与战力",
+      "status": "scoped_reuse_required",
+      "entry": "project/02_人物与武学原著核验规则.md",
+      "note": "按实力足够且父亲放心独立下山的第一机会行动；书中实际功法和系统收益不得从原著未来结果倒填。"
+    },
+    {
+      "event_id": "jixiaofu",
+      "name": "纪晓芙的意愿、行踪、关系与救援",
+      "status": "scoped_reuse_required",
+      "entry": ".agents/skills/yitian-character-portrayal/references/songqingshu2-cast.md",
+      "note": "接续本书已写婚约沟通和行程；原著遭遇不自动复发，救援必须有真实消息、路线与新条件。"
+    },
+    {
+      "event_id": "zhangcuishan_return",
+      "name": "张翠山归来、寿宴与身份揭露",
+      "status": "scoped_reuse_required",
+      "entry": "project/01_原著核验.md",
+      "note": "追踪消息、谢逊知情、俞岱岩伤势与殷素素责任均受改编影响，不照搬自尽前提。"
+    },
+    {
+      "event_id": "guangmingding",
+      "name": "光明顶、密道、教主承继与相关物件",
+      "status": "selected_facts_checked",
+      "report": "project/canon-research/2026-11-05_光明顶定点复核.md",
+      "note": "本次核到锁链、遗书称谓和圆真死讯三组14项；不是整个光明顶阶段的完整源头清单。"
+    }
+  ],
+  "notes": [
+    "索引登记不等于本轮阅读；历史复用与原文实核分别标记。",
+    "不以新索引曾为空否认既有研究；不把版次待核等同材料不可用。",
+    "旧网页段号与S01分开，待映射候选不能用于S01范围放行。",
+    "READY只属于明确目标与依赖，不属于整个原著或整个索引。"
+  ]
 }

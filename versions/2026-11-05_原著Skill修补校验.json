@@ -1,0 +1,933 @@
+{
+  "status": "prepublication_checks_passed",
+  "checked_at": "2026-11-05T01:57:12.985175+00:00",
+  "project": "wessfewf/songqingshu2",
+  "baseline_commit": "10277ab356b53d2ec057f94dd25fda5405e944a9",
+  "checks": [
+    {
+      "name": "canon_30_regressions",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_canon_coverage.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "stdout": "",
+      "stderr": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 0.557s\n\nOK"
+    },
+    {
+      "name": "text_audit_14_regression_scenarios",
+      "command": [
+        "python",
+        "tests/check_text_audit_regressions.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "result": {
+        "passed": 14,
+        "actual_repo_chapters": 23,
+        "tests": [
+          {
+            "test": "actual_repo_manifest_prepare",
+            "passed": true
+          },
+          {
+            "test": "prepared_remains_unread",
+            "passed": true
+          },
+          {
+            "test": "incomplete_cannot_report_complete",
+            "passed": true
+          },
+          {
+            "test": "read_returns_full_numbered_chapter",
+            "passed": true
+          },
+          {
+            "test": "stale_chapter_hash_rejected",
+            "passed": true
+          },
+          {
+            "test": "stale_dependency_rejected",
+            "passed": true
+          },
+          {
+            "test": "partial_read_not_reviewed",
+            "passed": true
+          },
+          {
+            "test": "boolean_line_number_rejected",
+            "passed": true
+          },
+          {
+            "test": "complete_record_still_not_semantic_certification",
+            "passed": true
+          },
+          {
+            "test": "actual_quote_and_hash_accepted",
+            "passed": true
+          },
+          {
+            "test": "fabricated_quote_rejected",
+            "passed": true
+          },
+          {
+            "test": "external_evidence_path_rejected",
+            "passed": true
+          },
+          {
+            "test": "legacy_project_state_rejected",
+            "passed": true
+          },
+          {
+            "test": "audit_helper_read_only",
+            "passed": true
+          }
+        ],
+        "limits": "Synthetic regression checks do not certify actual full-manuscript reading or literary/original-canon accuracy."
+      }
+    },
+    {
+      "name": "real_evidence_index",
+      "command": [
+        "python",
+        "tools/check_canon_coverage.py",
+        "--lint"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "result": {
+        "ok": true,
+        "releasable": false,
+        "errors": [],
+        "registered_claims": 88,
+        "valid_claims": 88,
+        "evidence_status_counts": {
+          "direct_checked": 38,
+          "historical_reused": 50,
+          "pending": 0
+        },
+        "sources": [
+          {
+            "id": "S01",
+            "availability": "available_verified",
+            "edition_status": "unconfirmed",
+            "registered_assets": 8
+          }
+        ],
+        "notice": "索引结构检查；不决定任何情节或章卡可执行。",
+        "limits": "仅检查本次对象、逐项原著义务、证据出处、限定与文件指纹；不能证明原文确已阅读、语义判断正确、源头清单无遗漏或独立审读实际发生。结构通过不等于正文终审、作者采用或归档授权。"
+      }
+    },
+    {
+      "name": "real_wangpanshan_inventory",
+      "command": [
+        "python",
+        "tools/check_canon_coverage.py",
+        "--inventory",
+        "project/canon-research/王盘山_源头清单.json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "result": {
+        "ok": true,
+        "releasable": false,
+        "event_id": "wangpanshan",
+        "obligations": 24,
+        "cited_evidence": 24,
+        "errors": [],
+        "warnings": [
+          "S01-WPS-05: interpretation; retain speaker/inference limitation in semantic review",
+          "S01-WPS-08: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-10: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-13: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-16: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-18: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-19: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-20: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-21: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-22: character_statement; retain speaker/inference limitation in semantic review",
+          "S01-WPS-23: interpretation; retain speaker/inference limitation in semantic review",
+          "S01-WPS-24: character_statement; retain speaker/inference limitation in semantic review"
+        ],
+        "notice": "源头清单结构检查；未核验目标规划、当前正文依赖或独立报告。",
+        "limits": "仅检查本次对象、逐项原著义务、证据出处、限定与文件指纹；不能证明原文确已阅读、语义判断正确、源头清单无遗漏或独立审读实际发生。结构通过不等于正文终审、作者采用或归档授权。"
+      }
+    },
+    {
+      "name": "whole_project_structure",
+      "command": [
+        "python",
+        "tools/check_project.py",
+        "--json"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "result": {
+        "ok": true,
+        "errors": [],
+        "metrics": {
+          "chapters": 23,
+          "chapter_counts": [
+            2359,
+            2380,
+            2300,
+            2318,
+            2140,
+            2304,
+            2249,
+            2301,
+            2095,
+            2121,
+            3149,
+            2608,
+            2125,
+            2126,
+            2103,
+            2060,
+            2085,
+            2101,
+            2102,
+            2054,
+            2028,
+            2082,
+            2132
+          ],
+          "total_visible_chars": 51322,
+          "relative_links_checked": 535,
+          "historical_versions_reconstructed": "current version has advanced; retain and inspect the historical evidence separately",
+          "remote_publish_status": "published_verified"
+        },
+        "limits": "Mechanical checks only; remote publication and story semantics require separate evidence."
+      }
+    },
+    {
+      "name": "draft_without_target_rejected",
+      "command": [
+        "python",
+        "tools/route.py",
+        "--mode",
+        "draft"
+      ],
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "passed": true,
+      "result": {
+        "mode": "draft",
+        "owner": "Codex",
+        "primary": "yitian-chapter-writing",
+        "protocol": null,
+        "read_paths": [
+          "AGENTS.md",
+          "创作工作流.md",
+          ".agents/skills/README.md",
+          ".agents/skills/ROUTING.json",
+          ".agents/skills/yitian-chapter-writing/SKILL.md",
+          ".agents/skills/yitian-canon-butterfly/SKILL.md",
+          ".agents/skills/yitian-jinyong-style/SKILL.md",
+          "当前创作快照.md",
+          "正文/manifest.json",
+          "planning/下一批事实接口.md",
+          "project/01_原著核验.md",
+          "project/canon-source-index.json",
+          "docs/CANON_COVERAGE.md",
+          "templates/canon-check.md"
+        ],
+        "post_read_paths": [
+          ".agents/skills/yitian-chapter-titles/SKILL.md"
+        ],
+        "write_policy": "draft_only",
+        "notice": "读取计划，不证明已读取；不启动应用，不授予写入或归档权限。",
+        "canon_gate": {
+          "ok": false,
+          "releasable": false,
+          "errors": [],
+          "blockers": [
+            "--plan required; no current target is guessed"
+          ],
+          "limits": "仅检查本次对象、逐项原著义务、证据出处、限定与文件指纹；不能证明原文确已阅读、语义判断正确、源头清单无遗漏或独立审读实际发生。结构通过不等于正文终审、作者采用或归档授权。"
+        }
+      }
+    },
+    {
+      "name": "all_route_documents",
+      "passed": true,
+      "count": 16,
+      "modes": [
+        {
+          "mode": "discussion",
+          "paths": 14
+        },
+        {
+          "mode": "stage_plan",
+          "paths": 15
+        },
+        {
+          "mode": "chapter_plan",
+          "paths": 17
+        },
+        {
+          "mode": "draft",
+          "paths": 15
+        },
+        {
+          "mode": "batch_draft",
+          "paths": 15
+        },
+        {
+          "mode": "revise_local",
+          "paths": 5
+        },
+        {
+          "mode": "revise_full",
+          "paths": 5
+        },
+        {
+          "mode": "review",
+          "paths": 12
+        },
+        {
+          "mode": "batch_review",
+          "paths": 12
+        },
+        {
+          "mode": "pressure_review",
+          "paths": 9
+        },
+        {
+          "mode": "titling",
+          "paths": 7
+        },
+        {
+          "mode": "canon_check",
+          "paths": 10
+        },
+        {
+          "mode": "archive",
+          "paths": 7
+        },
+        {
+          "mode": "maintenance",
+          "paths": 6
+        },
+        {
+          "mode": "canon_coverage_review",
+          "paths": 10
+        },
+        {
+          "mode": "experience_review",
+          "paths": 7
+        }
+      ],
+      "limits": "路径解析不代表读取已执行。"
+    },
+    {
+      "name": "skill_creator_format_validation",
+      "passed": true,
+      "validator_sha256": "59f2571277f200adbd482329bfa35179f30f073b76d68699dfae22596ee80ca0",
+      "skills": [
+        {
+          "name": "webnovel-chapter-titling",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-canon-butterfly",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-chapter-titles",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-chapter-writing",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-character-portrayal",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-character-relationship",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-combat-writing",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-crisis-expectation",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-dialogue-writing",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-jinyong-style",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-plot-planning",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-revision-executor",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-serial-pacing",
+          "passed": true,
+          "output": "Skill is valid!"
+        },
+        {
+          "name": "yitian-text-audit",
+          "passed": true,
+          "output": "Skill is valid!"
+        }
+      ],
+      "count": 14
+    },
+    {
+      "name": "prose_byte_preservation",
+      "passed": true,
+      "baseline": "10277ab356b53d2ec057f94dd25fda5405e944a9",
+      "chapter_count": 23,
+      "total_visible_chars": 51322,
+      "chapters": [
+        {
+          "path": "正文/第01章_三叔等不了我长大.md",
+          "git_blob": "25ce6f4d7981173427dee094aa5c31abb0c2553a",
+          "sha256": "8cb7f415f9c52e3ccb7902e3f47be33648c38f175bded3924ab81b3812ceb63e",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第02章_八年内力，来得正好.md",
+          "git_blob": "b832edf1317ad5a3d6b950933961ba6fa68f6ae0",
+          "sha256": "fed0637d6c19f13345741799878433c5d4b25e73dc16c846f90b7f1067587609",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第03章_哪来的武当六侠？.md",
+          "git_blob": "45e4d0ef3d0d9b63ade28388ab10e563f5d64beb",
+          "sha256": "1f022f6b93473f145ab60de0e1b59bc324370f561d59658307838b45eef4266a",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第04章_抢命.md",
+          "git_blob": "da037c59fd6b5f65de30162ef802632ca741954b",
+          "sha256": "bbc9ad26996059a823afe042067b893dfefc86f2fe398deb83ad5a727536d594",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第05章_英雄也要爹抱.md",
+          "git_blob": "38ce4a8542de98fa7059b3dfa4b79679e3d8da37",
+          "sha256": "1e61acef516ec14e7cd3717cebde311764a3de599c90089319f52cc334fe700b",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第06章_三叔的后半生，改了.md",
+          "git_blob": "3e96393f41d14982ebe408b3c98f10790947ef40",
+          "sha256": "5cdc946dd34cb337d1e0eef0f59f3b949fc9c8c38416779d2355f408cdf507b7",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第07章_我记得那场灭门.md",
+          "git_blob": "94fd5a1b2a51853a1ddd31067feb7ea64f74dc0a",
+          "sha256": "a41b9cb63bc0c5a794238e80f45a710b5a7ef8bf788b00b7e79fa804a23447df",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第08章_火光里的“张五侠”.md",
+          "git_blob": "10810f91e64e866850d5ee27487565001bbc3f50",
+          "sha256": "d79387866697a0c722b7097306606669667772451a5273909c6c3b6133b7eb0f",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第09章_八岁的守门人.md",
+          "git_blob": "2064ef4c78ba9b75a8acf8f0820a1e2470dda394",
+          "sha256": "21af62730c87ae83783a346cce52d535f46c36c71a4cf7dc7792c368cc73eb66",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第10章_烧不尽的龙门.md",
+          "git_blob": "26fd6d9e9e67947e71528ba0297e723a5e77381a",
+          "sha256": "88da22b87c5a43cd08a07b189acd195ebe8d581a0d05371237714e9a96d7c0fb",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第11章_这一步，算我张翠山的.md",
+          "git_blob": "5bda5d789b20187b139d3e6e99c31fc8a014505f",
+          "sha256": "0c6345dd59a062dd4d3b561fd63f5832f48c4d4cb6e3aa4dd6008f33a43f0e69",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第12章_救你，确有私心.md",
+          "git_blob": "ab6d9dff88e1ceeac5be8bc986276bff10796fe9",
+          "sha256": "084409e71e29a646b03a3b5ba9172ceac6aa44e9e9d4c3ce4da597e72363960c",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第13章_催命药.md",
+          "git_blob": "c38da801b124a03a73122f813eb1cec39ed80ea8",
+          "sha256": "699d223274496e17c36f7db05acf1fdef6f0c045fd7a541d1f624870769fbe5d",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第14章_来灭口的，也成了活口.md",
+          "git_blob": "9978d9680c9891242e9b6731465ddb1bc135c7cc",
+          "sha256": "df44bd63d567d713d5b726ef1a39ee66e9558a0674110111a4325dc918b3eff9",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第15章_五叔，我等你回山.md",
+          "git_blob": "a5652ba227e28be49fc3f7dc7d23c1cbfc73bf03",
+          "sha256": "c2bc6101bbbc8efd03fb79cddac42999010a5246cbd858f287e44574cb5a937e",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第16章_谢逊要刀，也要船.md",
+          "git_blob": "31a79360fd24d970d526fdaa2ffda0847974e582",
+          "sha256": "3f903fa037e741f4fc5c4aa73a89c720e82358cb84ab9bea144f08144ab8c1fa",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第17章_为了一介船工.md",
+          "git_blob": "45ec31c0784a9151dcf3df956d5efe2b6dc8f1cb",
+          "sha256": "3b18d10404ac06668a4a7fef6f33e8e68fd9d54eabab1791f3437568f5419762",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第18章_风浪不认屠龙刀.md",
+          "git_blob": "27589cfd7de3b4e73b587755c9f8c425a238f6c2",
+          "sha256": "c7fc76d2fe93911dc7c9d9096e1550347454c88b216718d52c036220dc37d834",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第19章_还能挨三叔一顿训.md",
+          "git_blob": "ba7e5b3bbd7fef7d6534dd5dea57f43db9a61d2f",
+          "sha256": "e82704fc91992baa53f469b9c9181dea39207a5d6c2fd1bfceff36e22e82d8de",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第20章_殷六侠，我还想学几年剑.md",
+          "git_blob": "e2c8b09897bc79775221b5faf2d5d5ab909da881",
+          "sha256": "d044cd66947834f0f7e88480877273575c3cacddb89af2a686954f12af56ddbf",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第21章_纯阳初醒.md",
+          "git_blob": "13747d3becec385003a8d4e9791263bacd112143",
+          "sha256": "f3f5708cfe1912a25b91c27af24bd6310421e2dd949736ae13d38a3edde7dd6d",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第22章_七叔，一只手可不够了.md",
+          "git_blob": "988c39be03bcd5c21951f72274e39cef61f1b0c7",
+          "sha256": "abee6ff8ec0a180bbb0fe5c99e9aac5e1aceace4317e372188ba07b80fdd5397",
+          "unchanged": true
+        },
+        {
+          "path": "正文/第23章_九阳神功，该去取了.md",
+          "git_blob": "04da0109c426108d9b8bd4bf5bbed730a9e0fb08",
+          "sha256": "2924af4aa082aab895574398b78fbc45d29397491b4ed03875ca7cb6b3b718f2",
+          "unchanged": true
+        }
+      ],
+      "manifest_only_change": "combined.sha256",
+      "derived_only_change": "remove one surplus final LF according to existing generation rule"
+    },
+    {
+      "name": "retrieved_S01_integrity",
+      "passed": true,
+      "packages": 8,
+      "reconstructed_bytes": 2988693,
+      "text_sha256": "31c8b426fa6ad7fe469a8dd907d3a12d24b6a8d65b404ca892f8ad6d01891ef9",
+      "edition_status": "unconfirmed",
+      "semantic_fullbook_read": false
+    }
+  ],
+  "semantic_reports": [
+    {
+      "path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+      "sha256": "c68b98670dee069268dc01b80ad45cad882130fc07b3da2702379ac25d6bf356"
+    },
+    {
+      "path": "project/canon-research/2026-11-05_王盘山核验.md",
+      "sha256": "059cfc96cae08e5e5a9641b8304da03e9ca206d3ba1b96bef65e200cf86eb253"
+    },
+    {
+      "path": "project/canon-research/2026-11-05_王盘山独立复核.md",
+      "sha256": "f2d42fa877cd16eeac6c9827160e45e9f37612cbc0a735428c0c88cd27209564"
+    }
+  ],
+  "limits": [
+    "这些结构与回归结果不认证完整原著阅读或全文审稿。",
+    "独立语义复核的实际过程与范围见绑定报告，不由脚本代替。",
+    "提交前结果不代表已经推送；远端提交需另行读回验证。"
+  ],
+  "forward_usage_test": {
+    "path": "versions/2026-11-05_原著Skill前向试用记录.md",
+    "sha256": "a393ac74ef7baaf111b8742eb8c295946c07714ac6d7fa8b054abf2e211b16c6",
+    "original_report_sha256": "dad2eeae3ea92b0dcef0279c6f5d6712aba242921c7d06dc619461ab937f995e",
+    "context": "fresh conversation context, no inherited parent turns",
+    "execution": "read_only_actual_skill_use",
+    "assessed_by": "/root after reading complete report",
+    "result": "Observed appropriate source reuse, concrete causal distinctions, preservation of adopted rewrite and scoped uncertainty.",
+    "limits": "One actual scoped exercise; not exhaustive semantic proof or author-approved future plot."
+  },
+  "changed_files": {
+    "count": 81,
+    "added": 16,
+    "modified": 65,
+    "deleted": 0,
+    "files": [
+      {
+        "path": ".agents/skills/README.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/ROUTING.json",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/webnovel-chapter-titling/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/webnovel-chapter-titling/references/fanqie-profile.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/webnovel-chapter-titling/references/formulas-and-examples.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-canon-butterfly/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-chapter-writing/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-chapter-writing/references/gu-changheng-voice.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-chapter-writing/references/song-qingshu-voice.md",
+        "status": "added"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/DESIGN.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/CANON-BASELINE.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/INDEX.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/chisha-opponents.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/gu-changheng.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/he-yingyan.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/mie-jue.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/shao-jingshan.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/songqingshu2-cast.md",
+        "status": "added"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/sun-ming.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/wei-yixiao.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/xu-dingchuan.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/yin-li.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/zhang-sanfeng.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/zhang-wuji.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/zhou-zhiruo.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-portrayal/references/zong-weixia.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-character-relationship/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-combat-writing/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-combat-writing/references/战斗与反噬案例.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-crisis-expectation/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-crisis-expectation/references/audit-and-handoff.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-crisis-expectation/references/canon-cases.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-dialogue-writing/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-dialogue-writing/references/wuxia-dialogue.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-dialogue-writing/references/信息与多人对白.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-dialogue-writing/references/关系与高压对白.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-jinyong-style/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-jinyong-style/references/SOURCE.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-jinyong-style/references/fanqie-cases.json",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-jinyong-style/references/fanqie-cases.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-plot-planning/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-revision-executor/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-serial-pacing/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-serial-pacing/references/ATTRIBUTION.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-serial-pacing/references/CASES.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/references/SOURCES.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/references/acceptance-cases.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/references/evidence-and-report.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/references/songqingshu2-checklist.md",
+        "status": "added"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/references/yitian2-checklist.md",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/yitian-text-audit/scripts/audit_manifest.py",
+        "status": "modified"
+      },
+      {
+        "path": ".agents/skills/写作约定.md",
+        "status": "modified"
+      },
+      {
+        "path": "AGENTS.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/CANON_COVERAGE.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/MIGRATION.md",
+        "status": "added"
+      },
+      {
+        "path": "project/01_原著核验.md",
+        "status": "modified"
+      },
+      {
+        "path": "project/02_人物与武学原著核验规则.md",
+        "status": "modified"
+      },
+      {
+        "path": "project/canon-research/2026-11-05_光明顶定点复核.md",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-research/2026-11-05_王盘山核验.md",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-research/2026-11-05_王盘山独立复核.md",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-research/S01_材料完整性.json",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-research/历史覆盖候选.json",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-research/王盘山_源头清单.json",
+        "status": "added"
+      },
+      {
+        "path": "project/canon-source-index.json",
+        "status": "modified"
+      },
+      {
+        "path": "templates/canon-check.md",
+        "status": "modified"
+      },
+      {
+        "path": "templates/canon-inventory.template.json",
+        "status": "added"
+      },
+      {
+        "path": "templates/canon-review.template.json",
+        "status": "modified"
+      },
+      {
+        "path": "tests/check_text_audit_regressions.py",
+        "status": "added"
+      },
+      {
+        "path": "tests/test_canon_coverage.py",
+        "status": "added"
+      },
+      {
+        "path": "tools/check_canon_coverage.py",
+        "status": "modified"
+      },
+      {
+        "path": "versions/2026-11-05_原著Skill修补校验.json",
+        "status": "added"
+      },
+      {
+        "path": "versions/2026-11-05_原著Skill前向试用记录.md",
+        "status": "added"
+      },
+      {
+        "path": "versions/2026-11-05_原著Skill漏洞修补与研究接续.md",
+        "status": "added"
+      },
+      {
+        "path": "versions/2026-11-05_原著核验Skill专属升级记录.md",
+        "status": "modified"
+      },
+      {
+        "path": "创作工作流.md",
+        "status": "modified"
+      },
+      {
+        "path": "正文/manifest.json",
+        "status": "modified"
+      },
+      {
+        "path": "汇编/当前正文.md",
+        "status": "modified"
+      }
+    ]
+  }
+}

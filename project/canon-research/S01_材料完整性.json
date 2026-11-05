@@ -1,0 +1,153 @@
+{
+  "source_text_sha256": "31c8b426fa6ad7fe469a8dd907d3a12d24b6a8d65b404ca892f8ad6d01891ef9",
+  "bytes": 2988693,
+  "packages": [
+    {
+      "id": "F01",
+      "filename": "F01_第01-05回_原文.txt",
+      "sha256": "913fb76f6474f32edb395dc111e02d1cd0ba74fa12599ec7a0244f566c277b3e",
+      "bytes": 362618,
+      "markers": 1007,
+      "start": "PRE-P0001",
+      "end": "C05-P0259",
+      "codes": [
+        "PRE",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ]
+    },
+    {
+      "id": "F02",
+      "filename": "F02_第06-10回_原文.txt",
+      "sha256": "a97e88e65de2e7f509f227730df9823c12eb0cfd1afcf5ca5e973a1387c1e101",
+      "bytes": 371940,
+      "markers": 1061,
+      "start": "C06-P0001",
+      "end": "C10-P0251",
+      "codes": [
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ]
+    },
+    {
+      "id": "F03",
+      "filename": "F03_第11-15回_原文.txt",
+      "sha256": "b32ef8920349f8ed7c51182248d106ba9945b5235027682dff4dbf3007152db9",
+      "bytes": 377190,
+      "markers": 1072,
+      "start": "C11-P0001",
+      "end": "C15-P0261",
+      "codes": [
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15"
+      ]
+    },
+    {
+      "id": "F04",
+      "filename": "F04_第16-20回_原文.txt",
+      "sha256": "f04f1f5bd2990e46ac5d2a90a1fa32303322cd602f8f01978222e69412e8fec7",
+      "bytes": 363011,
+      "markers": 1061,
+      "start": "C16-P0001",
+      "end": "C20-P0232",
+      "codes": [
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "id": "F05",
+      "filename": "F05_第21-25回_原文.txt",
+      "sha256": "c42c776939a4d719721fb7d405666fae7db4d26e27ec0aa893e58d811a09c69a",
+      "bytes": 378545,
+      "markers": 1058,
+      "start": "C21-P0001",
+      "end": "C25-P0164",
+      "codes": [
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "C25"
+      ]
+    },
+    {
+      "id": "F06",
+      "filename": "F06_第26-30回_原文.txt",
+      "sha256": "e60f86389560f0623fcfd320b3d1ee3ecd352a504b044da860548b0f39b33ae8",
+      "bytes": 387116,
+      "markers": 1058,
+      "start": "C26-P0001",
+      "end": "C30-P0232",
+      "codes": [
+        "C26",
+        "C27",
+        "C28",
+        "C29",
+        "C30"
+      ]
+    },
+    {
+      "id": "F07",
+      "filename": "F07_第31-35回_原文.txt",
+      "sha256": "5677dad311c06ade546fde3a60a142b6f4148f37dc17a17d8ffd9ff31b2ad90c",
+      "bytes": 377067,
+      "markers": 1041,
+      "start": "C31-P0001",
+      "end": "C35-P0182",
+      "codes": [
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C35"
+      ]
+    },
+    {
+      "id": "F08",
+      "filename": "F08_第36-40回_原文.txt",
+      "sha256": "2b8faa7cf957d803f998399671b445af84bf1fb326a8d157498a08d9451f6b00",
+      "bytes": 377225,
+      "markers": 1065,
+      "start": "C36-P0001",
+      "end": "POST-P0010",
+      "codes": [
+        "C36",
+        "C37",
+        "C38",
+        "C39",
+        "C40",
+        "POST"
+      ]
+    }
+  ],
+  "all_package_hashes_match": true,
+  "reconstruction_matches_declared_source_hash": true,
+  "semantic_reading": "not_fullbook_read",
+  "edition_status": "unconfirmed",
+  "checked_on": "2026-11-05",
+  "checker": "/root",
+  "method": "实际下载八包；逐包文件哈希与原清单比较；按清单payload_start_byte/payload_bytes取原载荷并重组；与S01历史SHA256比较。",
+  "manifest": {
+    "filename": "全文八包_编号与哈希清单.json",
+    "library_file_id": "libfile_5b675a2b2e248191a432996a0f94f04a",
+    "sha256": "f42cab5a17f38757884a114113dbcca9d2cb8393731f0e586d3179e0b56685d1"
+  },
+  "scope_limits": [
+    "验证相对于既有S01的字节完整性，不认证出版版次。",
+    "未声明本轮读完40回；语义阅读见各事件报告。",
+    "原文不提交仓库。"
+  ]
+}
