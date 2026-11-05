@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "pending",
+  "scope": "填写实际核验事件；无原著文本不能标ready",
+  "target": {
+    "path": "planning/填写具体章卡.md",
+    "sha256": null
+  },
+  "source_index_sha256": null,
+  "dependencies": {
+    "正文/manifest.json": null,
+    "当前创作快照.md": null
+  },
+  "evidence_ids": [],
+  "coverage": [
+    {
+      "kind": "actor",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "faction",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "relationship",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "martial",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "object",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "information",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "timeline",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    },
+    {
+      "kind": "aftermath",
+      "disposition": "unresolved",
+      "reason": "待从原著与现行正文核验",
+      "plan_anchor": null,
+      "downstream": null
+    }
+  ],
+  "changes": [],
+  "blockers": [
+    "等待作者原著全文与确定版次"
+  ],
+  "reviewer": {
+    "mode": "not_yet_reviewed",
+    "context": null,
+    "source_first": false,
+    "verdict": "pending",
+    "report_path": null
+  },
+  "note": "占位模板不能作为已通过的原著核验回执；真正回执需绑定章卡、来源及本书状态的哈希。"
+}
