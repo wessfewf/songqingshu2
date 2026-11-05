@@ -1,43 +1,16 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "source_date": "2026-11-04",
-  "publication_date": "2026-11-04",
-  "source_sha256": "64daaccf36492c9477db1ea832dc479c7307d341f888ba82b1865ac93431f26d",
-  "base_commit": "61b888f70e14c094271a476249fa71aa8cc723bb",
-  "content_commit": "8960d1db6b0790005036a1be148c6660619f5182",
-  "remote_commit": "8960d1db6b0790005036a1be148c6660619f5182",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "total_chapters": 23,
-  "total_visible_chars": 51322,
-  "first_11_visible_chars": 25716,
-  "chapters_modified": [
-    10
-  ],
-  "other_chapter_bodies": "unchanged; chapter 13 staged candidate not published",
-  "combined_sha256": "64daaccf36492c9477db1ea832dc479c7307d341f888ba82b1865ac93431f26d",
-  "latest_version_record": "versions/2026-11-04_第10章心理精简归档记录.md",
-  "prior_verified_publication": {
-    "content_commit": "5c315f62b41e2d9f4b98cf65360dd6e5cb32d190",
-    "source_sha256": "fcd15e0d0df98043eb458417c5fe1e2e5bcf3c448bb64a56fe2d786217c660da"
-  },
-  "review_status": "author selected chapter 10 candidate only; chapter 13 rewrite not authorized, not published",
-  "validation_scope": {
-    "git_main_head": "verified",
-    "private_repository": true,
-    "five_modified_files": "all five Git blob SHAs and visible-character counts verified after remote commit",
-    "plot_markers": "Song Qingshu's Wangpanshan memory, active boat escape, Zhang's personal extraction, Yuan Yin's permanent eye injury, unchanged Longmen reward and chapter 23 exit verified",
-    "full_project_script": "not rerun; previously disclosed cross-project link validation errors are not reclassified as passed",
-    "previous_project_check_errors": 46,
-    "chapter13_blob": "verified",
-    "chapter13_visible_chars": 2125,
-    "manifest_visible_total": 51535,
-    "chapter10_blob": "26fd6d9e9e67947e71528ba0297e723a5e77381a",
-    "chapter13_blob_unchanged": "c38da801b124a03a73122f813eb1cec39ed80ea8",
-    "chapter10_visible_chars": 2121,
-    "manifest_total": 51322
-  },
-  "note": "Content commit verified by remote main readback; this status-only commit follows it."
+  "status": "pending_remote_readback",
+  "created_at": "2026-11-05",
+  "base_head": "724460c921053e5fc9e5ba6db1a89fb7c8237e47",
+  "content_commit": null,
+  "expected_total_chapters": 13,
+  "expected_total_visible_chars": 31480,
+  "replaced_old_chapter13": true,
+  "deleted_future_chapters": "old 13—23",
+  "current_chapter13": "正文/第13章_龙门还有人作证.md",
+  "expected_assembly_sha256": "e228b7322664f8180f09cc8340052ec8cf26515d2515e54d36963ccbc167b203",
+  "verified_remote_commit": null,
+  "note": "归档内容准备在同一提交内写入；待远端实际读回后方可标记published_verified。"
 }

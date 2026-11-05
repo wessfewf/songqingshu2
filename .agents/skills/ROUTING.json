@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "songqingshu2",
-  "version": "4.0.0-songqingshu2-canon",
+  "version": "4.0.1-songqingshu2-ch13-reset",
   "workflow": "创作工作流.md",
   "common_documents": [
     "AGENTS.md",
@@ -88,8 +88,8 @@
       ],
       "post": [],
       "documents": [
+        "planning/下一批事实接口.md",
         "当前创作快照.md",
-        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
         "project/01_原著核验.md",
         "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
@@ -108,8 +108,8 @@
       ],
       "post": [],
       "documents": [
+        "planning/下一批事实接口.md",
         "当前创作快照.md",
-        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
         "project/01_原著核验.md",
         "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
@@ -132,7 +132,6 @@
       "documents": [
         "当前创作快照.md",
         "planning/下一批事实接口.md",
-        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
         "project/01_原著核验.md",
         "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
@@ -341,6 +340,7 @@
     "批量审查逐章完整覆盖并维护带版本的跨批证据；默认聊天报告，作者明确授权才可保存reviews/text-audit下的审查材料，绝不自动修改正式资料或原著回执。",
     "2026-11-05修补：S01全文八包已找回；已迁原著研究复用，版次认证与文本身份分开。重大事件先源头事项清单，再逐ID处置；普通批次仅核新增与过期部分。",
     "yitian2方法与历史研究可用，其顾长衡专属剧情和反噬系统不属于宋青书。当前人物入口及所有mode依赖须为本库真实路径。",
-    "章名统一yitian-chapter-titles；更名或措辞任务不自动扩大为原著改线。全局主干使用叙述性段落，机器记录不要求Chat改交分章卡。"
+    "章名统一yitian-chapter-titles；更名或措辞任务不自动扩大为原著改线。全局主干使用叙述性段落，机器记录不要求Chat改交分章卡。",
+    "2026-11-05：正式正文仅01—13章，已删除的未来规划不构成有效情节或读单依赖。"
   ]
 }

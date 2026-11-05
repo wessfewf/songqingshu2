@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-04作者确认第10章心理精简版；第13章候选尚未入库",
+  "current_version": "2026-11-05_正式01—13_新13章作者全文",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-04",
-    "record": "versions/2026-11-04_第10章心理精简归档记录.md",
-    "scope": "作者仅明确采用上一条完整第10章候选稿：删去第10章宋青书过早回忆王盘山/谢逊/十年失踪，只保留他确认追出去的是张翠山、认定文士为殷素素和两人眼前暂可无虞的心理；本轮第13章重写候选未获授权，保持现行正文逐字不变。"
+    "date": "2026-11-05",
+    "record": "versions/2026-11-05_第13章归档及清理记录.md",
+    "scope": "作者明确要求保留现行第01—12章、删除原第13章及以后所有正式章节和相关未来剧情设定，改以本轮全文《第13章 龙门还有人作证》归档，现行进度止于13章。其余未写后续不继承旧规划与已删奖励。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 23,
-  "total_visible_chars": 51322,
+  "last_archived_chapter": 13,
+  "total_visible_chars": 31480,
   "chapters": [
     {
       "number": 1,
@@ -159,147 +159,25 @@
     },
     {
       "number": 13,
-      "title": "催命药",
-      "path": "正文/第13章_催命药.md",
-      "version": "2026-11-04作者授权第13章说话人澄清局修",
+      "title": "龙门还有人作证",
+      "path": "正文/第13章_龙门还有人作证.md",
+      "version": "2026-11-05作者提供全文",
       "status": "authorized_current",
-      "visible_chars": 2125,
-      "sha256": "699d223274496e17c36f7db05acf1fdef6f0c045fd7a541d1f624870769fbe5d",
-      "normalized_body_sha256": "3ca598c7b14039e36e2d9507b97ff0089206f2e55ee66c9263680fae9a662194",
-      "source_file_bytes": 6530,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 14,
-      "title": "来灭口的，也成了活口",
-      "path": "正文/第14章_来灭口的，也成了活口.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2126,
-      "sha256": "df44bd63d567d713d5b726ef1a39ee66e9558a0674110111a4325dc918b3eff9",
-      "normalized_body_sha256": "567bbb520150c3fcb08eb32dec364d9abc836e85e35740372cf708af02a17753",
-      "source_file_bytes": 6577,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 15,
-      "title": "五叔，我等你回山",
-      "path": "正文/第15章_五叔，我等你回山.md",
-      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
-      "status": "authorized_current",
-      "visible_chars": 2103,
-      "sha256": "c2bc6101bbbc8efd03fb79cddac42999010a5246cbd858f287e44574cb5a937e",
-      "normalized_body_sha256": "ecaba386c8cee4da7475d687d889dea5664c5d45fc300b8d6f6e0b6c7e609b2e",
-      "source_file_bytes": 6489,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 16,
-      "title": "谢逊要刀，也要船",
-      "path": "正文/第16章_谢逊要刀，也要船.md",
-      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
-      "status": "authorized_current",
-      "visible_chars": 2060,
-      "sha256": "3f903fa037e741f4fc5c4aa73a89c720e82358cb84ab9bea144f08144ab8c1fa",
-      "normalized_body_sha256": "0124084dc848c92f9b9f94d6f75ea335d18c5dfd8828887e16a43d76b172dbb9",
-      "source_file_bytes": 6352,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 17,
-      "title": "为了一介船工",
-      "path": "正文/第17章_为了一介船工.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2085,
-      "sha256": "3b18d10404ac06668a4a7fef6f33e8e68fd9d54eabab1791f3437568f5419762",
-      "normalized_body_sha256": "c2814b92c55b460e26f0a6deb2322a1c1235a6e4324ad9ee791d93a24030b82c",
-      "source_file_bytes": 6441,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 18,
-      "title": "风浪不认屠龙刀",
-      "path": "正文/第18章_风浪不认屠龙刀.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2101,
-      "sha256": "c7fc76d2fe93911dc7c9d9096e1550347454c88b216718d52c036220dc37d834",
-      "normalized_body_sha256": "abee23514961cb9b6768ed79e6b7c47bad4f62ec34305f2ad907e3b1cf1d3eec",
-      "source_file_bytes": 6482,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 19,
-      "title": "还能挨三叔一顿训",
-      "path": "正文/第19章_还能挨三叔一顿训.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2102,
-      "sha256": "e82704fc91992baa53f469b9c9181dea39207a5d6c2fd1bfceff36e22e82d8de",
-      "normalized_body_sha256": "749d2299de521e67c335ee89e804180e8723b96a4bd1c0c66062fd62f072e3c8",
-      "source_file_bytes": 6492,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 20,
-      "title": "殷六侠，我还想学几年剑",
-      "path": "正文/第20章_殷六侠，我还想学几年剑.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2054,
-      "sha256": "d044cd66947834f0f7e88480877273575c3cacddb89af2a686954f12af56ddbf",
-      "normalized_body_sha256": "124b2a41bafb4295379cceb1debc53df954a962d9937e5750dc1e0dbc80cd2a2",
-      "source_file_bytes": 6331,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 21,
-      "title": "纯阳初醒",
-      "path": "正文/第21章_纯阳初醒.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2028,
-      "sha256": "f3f5708cfe1912a25b91c27af24bd6310421e2dd949736ae13d38a3edde7dd6d",
-      "normalized_body_sha256": "8d42d4d3b4da2ea88cf53b931bf49984d20096e73e54415e7c5a4768148fc976",
-      "source_file_bytes": 6245,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 22,
-      "title": "七叔，一只手可不够了",
-      "path": "正文/第22章_七叔，一只手可不够了.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2082,
-      "sha256": "abee6ff8ec0a180bbb0fe5c99e9aac5e1aceace4317e372188ba07b80fdd5397",
-      "normalized_body_sha256": "25b20e10c1b7dbfd46df6250094b88ba4f00ce6127937e84e58daec686c9e2f2",
-      "source_file_bytes": 6416,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
-    },
-    {
-      "number": 23,
-      "title": "九阳神功，该去取了",
-      "path": "正文/第23章_九阳神功，该去取了.md",
-      "version": "2026-11-04作者上传新版正文",
-      "status": "authorized_current",
-      "visible_chars": 2132,
-      "sha256": "2924af4aa082aab895574398b78fbc45d29397491b4ed03875ca7cb6b3b718f2",
-      "normalized_body_sha256": "0230ca655176f1d441cfd40fc0ce273e66f86f7ef597e372ebd5c4068a7dee39",
-      "source_file_bytes": 6583,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 3156,
+      "sha256": "7f9b68992bfd5b67c00ab5f7b9d936b51fd7eb086af709ff552f65d28ecfbd3e",
+      "normalized_body_sha256": "49374afd69b798f88b76926079368c6113d7b5b59bd20ae52180509faf7eeba1",
+      "source_file_bytes": 9644
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "81113b135121905643ac2d81dda4fb49f79c738becdb8727589b2b929b66c478"
+    "sha256": "e228b7322664f8180f09cc8340052ec8cf26515d2515e54d36963ccbc167b203"
   },
-  "content_version": "01—10前版_11—16江船疗伤局修_17—23现行",
+  "content_version": "前12章原字节保留；第13章采用2026-11-05作者完整稿",
   "content_authorization": {
-    "date": "2026-11-04",
-    "record": "versions/2026-11-04_张殷江船疗伤局修记录.md",
-    "scope": "作者明确采用：殷素素此前向张翠山坦白伤俞；第11章圆音伤眼后张翠山带殷素素脱离，分开就医；第12章江船医治、少林医舍另线、俞莲舟通过船家陆成得证词；第13、15、16章仅改地点医者和会期衔接。除此之外全部现行正文事件与新12—23版存续。"
-  },
-  "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+    "date": "2026-11-05",
+    "record": "versions/2026-11-05_第13章归档及清理记录.md",
+    "scope": "全文采用新第13章；旧第13—23章及超前设定退出当前分支；01—12原字节保持"
+  }
 }
