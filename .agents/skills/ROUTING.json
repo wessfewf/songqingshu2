@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "songqingshu2",
-  "version": "2.5.0-songqingshu2-titling-1.0",
+  "version": "3.0.0-songqingshu2-canon",
   "workflow": "创作工作流.md",
   "common_documents": [
     "AGENTS.md",
@@ -88,10 +88,12 @@
       ],
       "post": [],
       "documents": [
-        "planning/INDEX.md",
-        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "当前创作快照.md",
+        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
-        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+        "templates/canon-check.md"
       ],
       "write_policy": "proposal_only"
     },
@@ -105,13 +107,12 @@
       ],
       "post": [],
       "documents": [
-        "docs/REFERENCE_RESEARCH.md",
-        "templates/pro-direction.md",
-        "planning/INDEX.md",
-        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "当前创作快照.md",
+        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
-        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
-        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+        "templates/canon-check.md"
       ],
       "write_policy": "authorized_planning_only"
     },
@@ -127,12 +128,13 @@
         "yitian-chapter-titles"
       ],
       "documents": [
-        "planning/INDEX.md",
-        "templates/construction-card-short.md",
-        ".agents/skills/yitian-crisis-expectation/references/project-profile.md",
+        "当前创作快照.md",
+        "planning/下一批事实接口.md",
+        "planning/前四部分重写总纲_2026-11-04_作者确认版.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
         "docs/CANON_COVERAGE.md",
-        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
-        ".agents/skills/yitian-plot-planning/references/choice-review.md"
+        "templates/canon-check.md"
       ],
       "write_policy": "authorized_planning_only"
     },
@@ -140,16 +142,20 @@
       "owner": "Codex",
       "primary": "yitian-chapter-writing",
       "defaults": [
+        "yitian-canon-butterfly",
         "yitian-jinyong-style"
       ],
       "post": [
         "yitian-chapter-titles"
       ],
       "documents": [
-        "tracking/当前状态.md",
-        "planning/INDEX.md",
-        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
-        "docs/CANON_COVERAGE.md"
+        "当前创作快照.md",
+        "正文/manifest.json",
+        "planning/下一批事实接口.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md"
       ],
       "write_policy": "draft_only"
     },
@@ -157,16 +163,20 @@
       "owner": "Codex",
       "primary": "yitian-chapter-writing",
       "defaults": [
+        "yitian-canon-butterfly",
         "yitian-jinyong-style"
       ],
       "post": [
         "yitian-chapter-titles"
       ],
       "documents": [
-        "tracking/当前状态.md",
-        "templates/chapter-batch-framework.md",
-        ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md",
-        "docs/CANON_COVERAGE.md"
+        "当前创作快照.md",
+        "正文/manifest.json",
+        "planning/下一批事实接口.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md"
       ],
       "write_policy": "draft_only"
     },
@@ -189,21 +199,34 @@
     "review": {
       "owner": "Work",
       "primary": "yitian-text-audit",
-      "defaults": [],
+      "defaults": [
+        "yitian-canon-butterfly"
+      ],
       "post": [],
       "documents": [
-        "16_审校规则.md"
+        "正文/manifest.json",
+        "当前创作快照.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md"
       ],
       "write_policy": "read_only"
     },
     "batch_review": {
       "owner": "Work",
       "primary": "yitian-text-audit",
-      "defaults": [],
+      "defaults": [
+        "yitian-canon-butterfly"
+      ],
       "post": [],
       "documents": [
-        "16_审校规则.md",
-        ".agents/skills/yitian-text-audit/references/batch-protocol.md"
+        "正文/manifest.json",
+        "当前创作快照.md",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md"
       ],
       "write_policy": "read_only"
     },
@@ -239,7 +262,10 @@
       "defaults": [],
       "post": [],
       "documents": [
-        "project/01_原著核验.md"
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md"
       ],
       "write_policy": "evidence_only"
     },
@@ -307,6 +333,7 @@
     "交付前择优嵌入原一次综合复核；实际规划默认读固定参考，不新增mode或审批。纯解释/只读审查不因此获写权；事件时点变更须回查知情、物件及后续接口。",
     "review与batch_review由yitian-text-audit统筹，均为read_only；未指定范围才默认manifest全部正式正文，明确局部请求不扩大。",
     "批量审查逐章完整覆盖并维护带版本的跨批证据；默认聊天报告，作者明确授权才可保存reviews/text-audit下的审查材料，绝不自动修改正式资料或原著回执。",
-    "2026-11-04本库命名统一走yitian-chapter-titles；相关新写/章纲post同步。其他端原样迁入的yitian2模式、专属人物和源仓路径尚未整体适配，本轮不作全部路由有效的保证，不得作为宋青书剧情或系统事实。"
+    "2026-11-04本库命名统一走yitian-chapter-titles；相关新写/章纲post同步。其他端原样迁入的yitian2模式、专属人物和源仓路径尚未整体适配，本轮不作全部路由有效的保证，不得作为宋青书剧情或系统事实。",
+    "2026-11-05原著核验：原著金庸《倚天屠龙记》，原书GitHub旧同人。source_status=missing_original时只允许待原文核证候选；重大原著章卡不得READY。route只生成读取清单，draft另由tools/check_canon_coverage.py检查回执，并不能取代真实阅读原著。"
   ]
 }

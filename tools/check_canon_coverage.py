@@ -1,242 +1,192 @@
-"""Read-only canon coverage release gate; no LLM, network, writes, or literary certification."""
+"""Read-only canon-evidence gate for songqingshu2; checks structure and file fingerprints, not literary truth."""
 from __future__ import annotations
+
 import argparse
 import hashlib
 import json
 from pathlib import Path
 import re
-from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-DISPOSITIONS = {"onscreen", "offstage", "deferred", "replaced", "cancelled", "not_applicable", "unresolved"}
-KINDS = {"actor", "faction", "relationship", "mechanism", "object", "information", "timeline", "aftermath"}
-REQUIRED_DEPENDENCIES = ("正文/manifest.json", "tracking/当前状态.md", "project/03_金手指规则.md")
-LIMITS = "只验证清单逐项处置、文件指纹与审查记录结构；不证明原著清单完整、解释正确、真实独立审读或作者授权。"
+SOURCE_INDEX = "project/canon-source-index.json"
+CATEGORIES = ("actor", "faction", "relationship", "martial", "object", "information", "timeline", "aftermath")
+DISPOSITIONS = {"onscreen", "offstage", "deferred", "altered", "cancelled", "not_applicable"}
+REQUIRED_DEPS = ("正文/manifest.json", "当前创作快照.md")
+LIMITS = "本程序仅检查来源与回执字段、八类原著覆盖记录和文件指纹，不能证明原文确已阅读、事实判断正确或独立审读实际发生。"
 
 
-def local(root: Path, value: Any) -> Path:
-    if not isinstance(value, str) or not value.strip() or Path(value).is_absolute():
-        raise ValueError(f"invalid repository path: {value!r}")
+def safe(root: Path, path: str) -> Path:
+    if not isinstance(path, str) or not path.strip() or Path(path).is_absolute():
+        raise ValueError("invalid relative path")
     root = root.resolve()
-    path = (root / value).resolve()
-    if not path.is_relative_to(root):
-        raise ValueError(f"path escapes repository: {value}")
-    return path
+    target = (root / path).resolve()
+    if not target.is_relative_to(root):
+        raise ValueError("path escapes repository")
+    return target
 
 
-def unique(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError(f"duplicate JSON key: {key}")
-        result[key] = value
-    return result
-
-
-def load(path: Path) -> dict[str, Any]:
-    data = json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique)
+def read_json(path: Path) -> dict:
+    def pairs(seq):
+        data = {}
+        for key, val in seq:
+            if key in data:
+                raise ValueError("duplicate JSON key: " + key)
+            data[key] = val
+        return data
+    data = json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=pairs)
     if not isinstance(data, dict):
-        raise ValueError(f"JSON object required: {path.name}")
+        raise ValueError("JSON root must be an object")
     return data
 
 
-def digest(path: Path, algorithm: str = "sha256") -> str:
-    raw = path.read_bytes()
-    if algorithm == "git_blob":
-        return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
-    if algorithm != "sha256":
-        raise ValueError(f"unsupported digest: {algorithm}")
-    return hashlib.sha256(raw).hexdigest()
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def filled(value: Any) -> bool:
-    return isinstance(value, str) and value.strip().lower() not in {"", "todo", "tbd", "待填", "待核", "无", "none"}
+def valid_text(value) -> bool:
+    return isinstance(value, str) and len(value.strip()) >= 2 and value.strip().lower() not in {"todo", "tbd", "待填", "待核", "none"}
 
 
-def rows(value: Any, name: str) -> list[dict[str, Any]]:
-    if not isinstance(value, list) or any(not isinstance(row, dict) for row in value):
-        raise ValueError(f"{name} must be an object list")
-    return value
+def source_index(root: Path):
+    errors = []
+    data = read_json(safe(root, SOURCE_INDEX))
+    if data.get("schema_version") != 1 or data.get("work") != "倚天屠龙记":
+        errors.append("source index must identify original 倚天屠龙记")
+    status = data.get("source_status")
+    if status not in {"missing_original", "available", "reviewed"}:
+        errors.append("source_status invalid")
+    entries = data.get("evidence")
+    if not isinstance(entries, list):
+        errors.append("evidence must be a list")
+        entries = []
+    ids = set()
+    for entry in entries:
+        if not isinstance(entry, dict):
+            errors.append("evidence row must be object")
+            continue
+        ident = entry.get("id")
+        if not valid_text(ident) or ident in ids:
+            errors.append("evidence ID missing or duplicate")
+        else:
+            ids.add(ident)
+        if entry.get("grade") not in {"A", "B", "C", "D"}:
+            errors.append("evidence grade must be A/B/C/D")
+        if not valid_text(entry.get("locator")) or not valid_text(entry.get("claim")):
+            errors.append("evidence requires source locator and claim")
+        if entry.get("grade") == "A" and entry.get("source_kind") != "original_text":
+            errors.append("grade A requires original_text source")
+    ready = status == "reviewed" and valid_text(data.get("edition")) and valid_text(data.get("source_location")) and any(
+        isinstance(x, dict) and x.get("grade") == "A" and x.get("source_kind") == "original_text" for x in entries
+    )
+    return data, ids, errors, ready
 
 
-def inventory_errors(data: dict[str, Any]) -> list[str]:
-    errors: list[str] = []
-    if data.get("schema_version") != 1 or not filled(data.get("id")):
-        errors.append("inventory schema_version/id invalid")
-    if data.get("status") not in {"seed", "reviewed"}:
-        errors.append("inventory status must be seed or reviewed")
-    sources = rows(data.get("sources"), "sources")
-    items = rows(data.get("items"), "items")
-    source_ids = [row.get("id") for row in sources]
-    item_ids = [row.get("id") for row in items]
-    if not sources or not items or any(not filled(v) for v in source_ids + item_ids):
-        errors.append("nonempty sources/items with stable IDs required")
-        return errors
-    if len(set(source_ids)) != len(source_ids) or len(set(item_ids)) != len(item_ids):
-        errors.append("duplicate inventory/source ID")
-    for source in sources:
-        if not filled(source.get("locator")) or not filled(source.get("source")):
-            errors.append(f"source lacks locator/source: {source['id']}")
-    for item in items:
-        ident = item["id"]
-        if item.get("kind") not in KINDS or item.get("priority") not in {"P0", "P1", "P2"}:
-            errors.append(f"invalid kind/priority: {ident}")
-        refs = item.get("source_ids")
-        if not isinstance(refs, list) or not refs or any(ref not in source_ids for ref in refs):
-            errors.append(f"invalid evidence references: {ident}")
-        if not filled(item.get("baseline")) or not filled(item.get("question")):
-            errors.append(f"baseline/question missing: {ident}")
-    return errors
-
-
-def check_review(root: Path, review_path: str, release: bool = True) -> dict[str, Any]:
-    """Pending receipts may be structurally valid, but can never release a plan."""
-    root = Path(root).resolve()
-    errors: list[str] = []
-    blockers: list[str] = []
+def check_review(root: Path, review_path: str, plan_path: str) -> dict:
+    errors, blockers = [], []
     try:
-        data = load(local(root, review_path))
+        root = root.resolve()
+        data = read_json(safe(root, review_path))
+        index, source_ids, src_errors, ready = source_index(root)
+        errors.extend(src_errors)
+        if not ready:
+            blockers.append("original text and edition not yet verified; source index remains pending")
+        plan = safe(root, plan_path)
         if data.get("schema_version") != 1 or data.get("status") not in {"pending", "blocked", "ready"}:
-            errors.append("review schema_version/status invalid")
-        target = data.get("target", {})
-        invref = data.get("inventory", {})
-        plan_path = local(root, target.get("path"))
-        inventory_path = local(root, invref.get("path"))
-        plan = plan_path.read_text(encoding="utf-8-sig")
-        for label, path, expected in (("plan", plan_path, target.get("sha256")),
-                                      ("inventory", inventory_path, invref.get("sha256"))):
-            if digest(path) != expected:
-                blockers.append(f"stale {label} fingerprint")
-        inventory = load(inventory_path)
-        config = load(root / "config/project.json")
-        if local(root, config.get("canon_inventory_path")) != inventory_path:
-            blockers.append("receipt does not use the active source inventory")
-        errors.extend(inventory_errors(inventory))
-        if inventory.get("status") != "reviewed":
-            blockers.append("source inventory has not completed coverage review")
-        expected_ids = {row["id"] for row in rows(inventory.get("items"), "items")}
-        entries = rows(data.get("coverage"), "coverage")
-        ids = [row.get("id") for row in entries]
-        if any(not filled(ident) for ident in ids):
-            raise ValueError("coverage requires stable item IDs")
-        if len(ids) != len(set(ids)):
-            errors.append("duplicate coverage ID")
-        for ident in sorted(expected_ids - set(ids)):
-            blockers.append(f"missing coverage: {ident}")
-        for ident in sorted(set(ids) - expected_ids):
-            errors.append(f"unknown coverage ID: {ident}")
-        for entry in entries:
-            ident, choice = entry["id"], entry.get("disposition")
-            if choice not in DISPOSITIONS:
-                errors.append(f"invalid disposition: {ident}")
-            if choice == "unresolved":
-                blockers.append(f"unresolved: {ident}")
-            if not filled(entry.get("reason")):
-                blockers.append(f"reason missing: {ident}")
-            # A name count is NOT coverage. Require a locatable plan passage and causal note.
-            if choice in {"onscreen", "offstage", "replaced"}:
-                anchor = entry.get("plan_anchor")
-                if not filled(anchor) or anchor not in plan:
-                    blockers.append(f"plan anchor missing: {ident}")
-            if choice in {"offstage", "deferred", "replaced", "cancelled", "not_applicable"}:
-                if not filled(entry.get("downstream")):
-                    blockers.append(f"downstream disposition missing: {ident}")
-            if choice == "deferred" and not filled(entry.get("recheck_trigger")):
-                blockers.append(f"deferred without recheck trigger: {ident}")
-        dependencies = data.get("dependencies")
-        if not isinstance(dependencies, dict):
-            raise ValueError("dependencies must be a path -> git_blob mapping")
-        for path in REQUIRED_DEPENDENCIES:
-            if path not in dependencies:
-                blockers.append(f"required dependency missing: {path}")
-        for path, expected in dependencies.items():
-            if digest(local(root, path), "git_blob") != expected:
-                blockers.append(f"stale dependency: {path}")
-        reviewer = data.get("reviewer", {})
-        if not isinstance(reviewer, dict):
-            raise ValueError("reviewer must be an object")
-        if not filled(data.get("planner_context")):
-            blockers.append("planner context missing")
-        if reviewer.get("mode") != "fresh_context" or not filled(reviewer.get("context")):
-            blockers.append("fresh-context review not recorded")
-        elif reviewer["context"] == data.get("planner_context"):
-            blockers.append("planner and reviewer contexts are identical")
-        if reviewer.get("source_first") is not True:
-            blockers.append("source-first enumeration not recorded")
-        if reviewer.get("verdict") != "pass":
-            blockers.append("semantic review not passed")
-        if not filled(reviewer.get("report_path")):
-            blockers.append("review report missing")
-        elif digest(local(root, reviewer["report_path"])) != reviewer.get("report_sha256"):
-            blockers.append("stale review report fingerprint")
-        for finding in rows(data.get("findings"), "findings"):
-            if finding.get("priority") not in {"P0", "P1", "P2"} or finding.get("status") not in {"open", "resolved", "accepted_risk"}:
-                errors.append("invalid finding priority/status")
-            if finding.get("priority") in {"P0", "P1"} and finding.get("status") != "resolved":
-                blockers.append(f"open blocking finding: {finding.get('id', '?')}")
+            errors.append("review schema/version/status invalid")
+        target = data.get("target")
+        if not isinstance(target, dict) or target.get("path") != plan_path or target.get("sha256") != sha(plan):
+            blockers.append("review target path or SHA256 is stale")
+        if data.get("source_index_sha256") != sha(safe(root, SOURCE_INDEX)):
+            blockers.append("source index SHA256 is stale")
+        dep = data.get("dependencies")
+        if not isinstance(dep, dict):
+            dep = {}
+            errors.append("dependencies must be a mapping")
+        for path in REQUIRED_DEPS:
+            if dep.get(path) != sha(safe(root, path)):
+                blockers.append("missing or stale dependency: " + path)
+        evidence = data.get("evidence_ids")
+        if not isinstance(evidence, list) or not evidence:
+            blockers.append("no verified original evidence IDs attached")
+            evidence = []
+        evidence_by_id = {x.get("id"): x for x in index.get("evidence", []) if isinstance(x, dict)}
+        for ident in evidence:
+            if ident not in source_ids or evidence_by_id.get(ident, {}).get("grade") != "A":
+                blockers.append("not a verified original-text A evidence: " + str(ident))
+        coverage = data.get("coverage")
+        if not isinstance(coverage, list):
+            coverage = []
+            errors.append("coverage must be a list")
+        seen = set()
+        plan_text = plan.read_text(encoding="utf-8-sig")
+        for item in coverage:
+            if not isinstance(item, dict):
+                errors.append("coverage row must be object")
+                continue
+            kind = item.get("kind")
+            if kind not in CATEGORIES or kind in seen:
+                errors.append("coverage category invalid or duplicate: " + str(kind))
+                continue
+            seen.add(kind)
+            if item.get("disposition") not in DISPOSITIONS:
+                blockers.append("unresolved coverage: " + kind)
+            if not valid_text(item.get("reason")):
+                blockers.append("missing coverage reason: " + kind)
+            if item.get("disposition") in {"onscreen", "offstage", "altered"} and (
+                not valid_text(item.get("plan_anchor")) or item["plan_anchor"] not in plan_text
+            ):
+                blockers.append("no locatable plan anchor: " + kind)
+            if item.get("disposition") == "deferred" and not valid_text(item.get("recheck_trigger")):
+                blockers.append("deferred without trigger: " + kind)
+        for kind in CATEGORIES:
+            if kind not in seen:
+                blockers.append("coverage missing: " + kind)
+        if data.get("blockers"):
+            blockers.append("review still has declared blockers")
+        reviewer = data.get("reviewer")
+        if not isinstance(reviewer, dict) or not reviewer.get("source_first") or reviewer.get("verdict") != "pass":
+            blockers.append("source-first semantic review not recorded as pass")
+        elif data.get("major_change") and reviewer.get("mode") != "independent":
+            blockers.append("major change requires actual independent review")
         if data.get("status") != "ready":
-            blockers.append("plan is not marked ready")
-        must_release = release or data.get("status") == "ready"
-        return {"ok": not errors and (not blockers or not must_release),
-                "releasable": not errors and not blockers, "errors": errors,
-                "blockers": blockers, "review": review_path, "limits": LIMITS}
+            blockers.append("review not marked ready")
+        return {"ok": not errors and not blockers, "releasable": not errors and not blockers,
+                "errors": errors, "blockers": blockers, "review": review_path, "limits": LIMITS}
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
-        return {"ok": False, "releasable": False, "errors": [f"invalid review: {exc}"],
-                "blockers": blockers, "review": review_path, "limits": LIMITS}
+        return {"ok": False, "releasable": False, "errors": [str(exc)], "blockers": blockers,
+                "review": review_path, "limits": LIMITS}
 
 
-def check_plan(root: Path, plan_path: str | None = None) -> dict[str, Any]:
+def check_plan(root: Path, plan_path: str | None = None) -> dict:
+    root = root.resolve()
+    if not plan_path:
+        return {"ok": False, "releasable": False, "errors": [],
+                "blockers": ["--plan required; stage outline is not an executable chapter card"], "limits": LIMITS}
     try:
-        root = Path(root).resolve()
-        if plan_path is None:
-            plan_path = load(root / "config/project.json").get("current_frame_path")
-        if not plan_path:
-            raise ValueError("no current executable frame; do not draft from a stage outline")
-        text = local(root, plan_path).read_text(encoding="utf-8-sig")
-        markers = re.findall(r"(?m)^canon-review:\s*([^\n]+)$", text)
-        if len(markers) != 1:
-            raise ValueError("plan must contain exactly one canon-review: repository/path.json line")
-        report = check_review(root, markers[0].strip())
-        receipt = load(local(root, markers[0].strip()))
-        if local(root, receipt["target"]["path"]) != local(root, plan_path):
-            report["errors"].append("receipt belongs to a different plan")
-            report["ok"] = report["releasable"] = False
-        return report
-    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        content = safe(root, plan_path).read_text(encoding="utf-8-sig")
+        refs = re.findall(r"(?m)^canon-review:\s*(\S+\.json)\s*$", content)
+        if len(refs) != 1:
+            raise ValueError("chapter card needs exactly one canon-review: path.json line")
+        return check_review(root, refs[0], plan_path)
+    except (OSError, ValueError, TypeError, KeyError) as exc:
         return {"ok": False, "releasable": False, "errors": [str(exc)], "blockers": [], "limits": LIMITS}
 
 
-def lint(root: Path) -> dict[str, Any]:
-    root = Path(root).resolve()
-    errors: list[str] = []
-    pending = 0
+def lint(root: Path) -> dict:
     try:
-        config = load(root / "config/project.json")
-        inventory = load(local(root, config["canon_inventory_path"]))
-        errors.extend(inventory_errors(inventory))
-        reviews = sorted((root / "planning/audits").glob("*.json"))
-        for path in reviews:
-            report = check_review(root, path.relative_to(root).as_posix(), release=False)
-            if not report["ok"]:
-                errors.extend(report["errors"] + report["blockers"])
-            if not report["releasable"]:
-                pending += 1
-        if config.get("current_frame_path"):
-            current = check_plan(root)
-            if not current["ok"]:
-                errors.extend(current["errors"] + current["blockers"])
-        return {"ok": not errors, "errors": errors, "review_count": len(reviews),
-                "pending_reviews": pending, "inventory_status": inventory["status"], "limits": LIMITS}
+        data, ids, errors, ready = source_index(root)
+        return {"ok": not errors, "errors": errors, "source_status": data.get("source_status"),
+                "source_ready": ready, "verified_claims": len(ids), "limits": LIMITS}
     except (OSError, ValueError, TypeError, KeyError) as exc:
-        return {"ok": False, "errors": [str(exc)], "limits": LIMITS}
+        return {"ok": False, "errors": [str(exc)], "source_ready": False, "limits": LIMITS}
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    group = parser.add_mutually_exclusive_group(required=True)
-    group.add_argument("--plan")
-    group.add_argument("--current", action="store_true")
-    group.add_argument("--lint", action="store_true")
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--plan")
+    mode.add_argument("--current", action="store_true")
+    mode.add_argument("--lint", action="store_true")
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
     report = lint(args.root) if args.lint else check_plan(args.root, args.plan)
