@@ -1,14 +1,14 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "source_date": "2026-11-05",
   "source_docx": "第13章_龙门还有人作证.docx",
   "source_docx_sha256": "3e8cd8c4f41d8982259181f2b2c6a8c4cc524141eddb8ac21b34105cb509c807",
   "source_docx_bytes": 42833,
   "base_head": "67b1231ff29a2b2013a06ef0ad40aa5a7e809cd9",
-  "content_commit": null,
-  "remote_commit": null,
+  "content_commit": "2c13cc9fe659a10b2bf296c299173a153aa1268d",
+  "remote_commit": "2c13cc9fe659a10b2bf296c299173a153aa1268d",
   "chapter13_path": "正文/第13章_龙门还有人作证.md",
   "chapter13_blob_sha": "7da8306bf38afaa8d2bb2cbb5d754b60f7d19aba",
   "chapter13_sha256": "0d2c250d6f36c51b65b37c524d89f2f6ac4bff29afa0719d5f5f10c2443b5fd2",
@@ -24,5 +24,25 @@
     "total_visible_chars": 31480
   },
   "review_status": "user-approved source Word archival; no independent literary review performed",
-  "note": "此记录随内容提交，真正的远端读回之后单独更新status和content_commit；旧版仅保留在Git历史，当前同名章节原位置覆盖。"
+  "note": "该记录的content_commit为远端已核验的正文归档提交；本发布回执写入后main HEAD再次前进。旧第13章只留于Git历史，不在当前正文树并列保存。",
+  "verified_remote_commit": "2c13cc9fe659a10b2bf296c299173a153aa1268d",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verification": {
+    "remote_main_readback": true,
+    "source_docx_sha256": "3e8cd8c4f41d8982259181f2b2c6a8c4cc524141eddb8ac21b34105cb509c807",
+    "source_word_paragraphs": 57,
+    "chapter13_sha256": "0d2c250d6f36c51b65b37c524d89f2f6ac4bff29afa0719d5f5f10c2443b5fd2",
+    "chapter13_git_blob": "7da8306bf38afaa8d2bb2cbb5d754b60f7d19aba",
+    "chapter13_chars": 2319,
+    "new_assembly_git_blob": "b6844cbdc40713c332f08f8867f54ad0d47431ac",
+    "new_assembly_sha256": "55a42c3d3814064aa48eb3e4115b9f2d8719750a7592904f24ed041dec74aac0",
+    "current_chapter_count": 13,
+    "manifest_visible_chars": 30643,
+    "original_01_12_git_blobs_unchanged": true,
+    "no_parallel_chapter13_or_post13_chapters": true,
+    "live_markdown_links_broken": 0,
+    "commit_verified": "2c13cc9fe659a10b2bf296c299173a153aa1268d",
+    "scope_note": "Remote GitHub manifest/tree/contents verified. Local tools/check_project.py was not run, independent literary review not claimed."
+  }
 }
