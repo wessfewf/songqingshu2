@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-05_第13章Word精简正式版",
+  "current_version": "2026-11-06_新14—17作者授权正式版",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-05",
-    "record": "versions/2026-11-05_第13章Word精简版归档记录.md",
-    "scope": "作者上传《第13章_龙门还有人作证.docx》并明确要求以此稿归档、删除此前正式第13章版本。仅同路径覆盖第13章；01—12章原字节保持不变，第14章及以后仍无现行正式正文或有效未来设定。"
+    "date": "2026-11-06",
+    "record": "versions/2026-11-06_第14—17章作者原文归档记录.md",
+    "scope": "作者在本归档对话直接提供第14—17章，随后确认以后给出的章节就是要归档的。将该四章原文写入main，01—13章字节不变；不自动恢复其他已撤销未来正文。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 13,
-  "total_visible_chars": 30643,
+  "last_archived_chapter": 17,
+  "total_visible_chars": 39384,
   "chapters": [
     {
       "number": 1,
@@ -167,17 +167,61 @@
       "sha256": "0d2c250d6f36c51b65b37c524d89f2f6ac4bff29afa0719d5f5f10c2443b5fd2",
       "normalized_body_sha256": "b22f1a9464bb8874d03fa17c09f718923fb1a76705fa566f7429128d2720b44b",
       "source_file_bytes": 7103
+    },
+    {
+      "number": 14,
+      "title": "五叔不在，三叔还在",
+      "path": "正文/第14章_五叔不在，三叔还在.md",
+      "visible_chars": 2244,
+      "source_file_bytes": 6889,
+      "sha256": "f83a38576bd9d4f52d5dc3028e48ad6ad3ea91cf00c9231b6e8d2bdc9fc08b6e",
+      "normalized_body_sha256": "e5617773b152a5ae2b761651211d4f95c79b2af8cff5162a1855bf653c7cc6ff",
+      "version": "2026-11-06作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 15,
+      "title": "三叔，这回不用人扶了",
+      "path": "正文/第15章_三叔，这回不用人扶了.md",
+      "visible_chars": 2098,
+      "source_file_bytes": 6452,
+      "sha256": "ab3a543b6680915d4944f679a328ba27f3f24dfc96aa82318cc404040fc24a1c",
+      "normalized_body_sha256": "e1f2f572ce9d41eb8c14916685c5e8941a76aca2b86cea803912e31e2fa038a6",
+      "version": "2026-11-06作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 16,
+      "title": "太师父，我找到一条练武的路",
+      "path": "正文/第16章_太师父，我找到一条练武的路.md",
+      "visible_chars": 2142,
+      "source_file_bytes": 6584,
+      "sha256": "53307b6b3800ccb30b786bb6787746746182331e1558618f7cfd6335e82e53ea",
+      "normalized_body_sha256": "6283bf38a21415c92b2f24489c990f304b63d3e4a226c6ec42bee1ad2053847d",
+      "version": "2026-11-06作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 17,
+      "title": "九阳，我要自己去取",
+      "path": "正文/第17章_九阳，我要自己去取.md",
+      "visible_chars": 2257,
+      "source_file_bytes": 6950,
+      "sha256": "9f8f5f281f0031fa72b62e1d81671b972a4bbc5f88920a3148811d79e672805c",
+      "normalized_body_sha256": "739ceb12669cf1625c140b787b46cb8690cdd1f8b32328c1a104eaecadcdf341",
+      "version": "2026-11-06作者原文归档",
+      "status": "authorized_current"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "55a42c3d3814064aa48eb3e4115b9f2d8719750a7592904f24ed041dec74aac0"
+    "sha256": "becdb9ebb82aad6e71c57eca52bcb12276d5d3112abaa72a032641fcee0c8d7e"
   },
-  "content_version": "01—12沿用先前正式版；第13章为2026-11-05 Word精简正式版",
+  "content_version": "01—13保持既有正式文本；14—17为2026-11-06作者直接交付",
   "content_authorization": {
-    "date": "2026-11-05",
-    "record": "versions/2026-11-05_第13章Word精简版归档记录.md",
-    "scope": "采用第13章Word全文替换现行第13章，标题不变；前12章不改；不恢复第14章及以后被撤销的剧情"
+    "date": "2026-11-06",
+    "record": "versions/2026-11-06_第14—17章作者原文归档记录.md",
+    "scope": "入库14—17，保护01—13，第18章及以后无新正式稿"
   }
 }
