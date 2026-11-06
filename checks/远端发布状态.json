@@ -1,11 +1,11 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "source_date": "2026-11-06",
   "base_head": "6f79e009a82088064d1cc5d4cba6f0195fbde3ff",
-  "content_commit": null,
-  "remote_commit": null,
+  "content_commit": "5b3b52a977c5384fb2645640a69eb7ef28fbfc28",
+  "remote_commit": "5b3b52a977c5384fb2645640a69eb7ef28fbfc28",
   "chapters_added": [
     14,
     15,
@@ -24,5 +24,22 @@
   },
   "authorization": "user supplied 14—17 and standing archive directive",
   "latest_version_record": "versions/2026-11-06_第14—17章作者原文归档记录.md",
-  "note": "待远端读回后单独更新为published_verified；本记录随正文提交不先声称完成。"
+  "note": "正文归档提交为content_commit；本发布验证与过时导航修复形成后续HEAD，故main最终HEAD可能比内容提交晚一步。",
+  "verified_remote_commit": "5b3b52a977c5384fb2645640a69eb7ef28fbfc28",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "validation": {
+    "chapter_count_verified": 17,
+    "visible_char_total": 39384,
+    "main_commit_verified": "5b3b52a977c5384fb2645640a69eb7ef28fbfc28",
+    "first13_git_blobs_unchanged": true,
+    "new_14_17_remote_github_readback": true,
+    "combined_sha256": "becdb9ebb82aad6e71c57eca52bcb12276d5d3112abaa72a032641fcee0c8d7e",
+    "combined_git_blob": "282ff6dfb3cd31d59837d7b61c3c2309e60d2644",
+    "manifest_current_status": "authorized_current",
+    "remote_private": true,
+    "remote_branch": "main",
+    "method": "GitHub connector branch, tree, chapter file and manifest readback; tools/check_project.py not executed in remote-only check",
+    "independent_literary_review": "not performed"
+  }
 }
