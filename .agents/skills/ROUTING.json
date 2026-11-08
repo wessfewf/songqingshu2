@@ -119,7 +119,7 @@
       "write_policy": "authorized_planning_only"
     },
     "chapter_plan": {
-      "owner": "Work",
+      "owner": "Chat",
       "primary": "yitian-plot-planning",
       "defaults": [
         "yitian-canon-butterfly",
@@ -138,7 +138,8 @@
         "templates/canon-check.md",
         "templates/canon-inventory.template.json"
       ],
-      "write_policy": "authorized_planning_only"
+      "write_policy": "authorized_planning_only",
+      "description": "Chat依据作者采用的连续主干制作可直接指导正文的详细逐章章纲（每章正文目标2000—2300字）；Work独立审读并提出具体缺口，Chat整合唯一版本。"
     },
     "draft": {
       "owner": "Codex",
