@@ -1,86 +1,31 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "source_date": "2026-11-10",
-  "base_head": "1ff9dee49dda73ad0f4d96b3f3b52daf9a2b232b",
-  "content_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
-  "remote_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
-  "source": "author-supplied chapters 18-23 in this archive conversation under standing authorization",
-  "new_chapters": [
-    {
-      "number": 18,
-      "path": "正文/第18章_那个白衣人，一直跟着她.md",
-      "blob_sha": "80580cd8548b985001bfb72ae8e9ff8e56faed7f",
-      "sha256": "bb804add36d7102ec266b676b6ab4c125cf2aec5e3da3c8e5eb341e20e2fa1e8",
-      "visible_chars": 2249
-    },
-    {
-      "number": 19,
-      "path": "正文/第19章_杨逍，你带不走她.md",
-      "blob_sha": "3f512cb476f300db30d7152ca8c3226449f507b8",
-      "sha256": "4cf5b14b55bd37beb13272e6d3d0c47e4fcb4ce916067b85a5ae39a49a4c2a22",
-      "visible_chars": 2188
-    },
-    {
-      "number": 20,
-      "path": "正文/第20章_婚约不是拿来还命的.md",
-      "blob_sha": "d6ebb6e942c82c2f1212ed6b33ba6a2f94cb6bb1",
-      "sha256": "2da7f4e5d20916c7d73da6832f0b8ae9feb27730b6b265b4d53d07f747746226",
-      "visible_chars": 2135
-    },
-    {
-      "number": 21,
-      "path": "正文/第21章_客人只说来历练.md",
-      "blob_sha": "2bd04198dbf516edc2a2bae837e13bb2846e850f",
-      "sha256": "75a69043635ee5f7e69fb4c8cf994ce3a066f037509eb4b8cb75569763f7592d",
-      "visible_chars": 2151
-    },
-    {
-      "number": 22,
-      "path": "正文/第22章_一枝梅，压住长剑.md",
-      "blob_sha": "3f2de7dad89bf842373b49fa4bd0eb77de5a1825",
-      "sha256": "a1a55032e90cbbbb14a52d53266b3d53604aef6f72964749dad6996788e7dc5c",
-      "visible_chars": 2146
-    },
-    {
-      "number": 23,
-      "path": "正文/第23章_朱庄主，这条路我自己走.md",
-      "blob_sha": "1cca61bda449abba33b01aa4b19538fb2851c935",
-      "sha256": "f47d4d9844a16e8e1d30474a941e98e2a7694e4422bea59b98e6ce39b9a3ade4",
-      "visible_chars": 2159
-    }
-  ],
-  "original_01_17_chapters_protected": true,
-  "prior_current_chapters": 17,
-  "prior_visible_chars": 39384,
-  "expected_total_chapters": 23,
-  "expected_total_visible_chars": 52412,
-  "expected_assembly_sha256": "1cc5d625f5dedd34b78e5222c2c41d1aaed23c2b35489bdc4e5f782ea19e1fa0",
-  "archive_record": "versions/2026-11-10_新18—23章作者归档记录.md",
-  "chapter19_revision": "Added 杨逍 dialogue 你倒替她作起主来了。 per latest author text",
-  "no_future_chapters_restarted": true,
-  "review_status": "author-authorized archiving; independent Work literary review and new full canon-original-source audit not claimed",
-  "note": "本次正文归档已在content_commit远端核验；发布状态回执后main会生成后续commit。01—17原字节未变；既有历史撤销章节不自动恢复。",
-  "verified_remote_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "total_chapters": 23,
-  "total_visible_chars": 52412,
-  "combined_sha256": "1cc5d625f5dedd34b78e5222c2c41d1aaed23c2b35489bdc4e5f782ea19e1fa0",
-  "combined_blob_sha": "24d3f27263ceb6e834c672dd21af08f9b0e1cbc5",
-  "verification": {
-    "main_commit_readback": true,
-    "first_17_chapter_git_blobs_unchanged": true,
-    "new_18_23_chapter_blobs_readback": 6,
-    "formal_chapter_files": 23,
-    "manifest_chapter_count": 23,
-    "visible_char_total": 52412,
-    "chapter_text_sha256_verified": 23,
-    "derived_assembly_sha256_verified": true,
-    "chapter_19_contains_added_dialogue": true,
-    "relative_links_checked_for_modified_files": true,
-    "private_main_verified": true,
-    "scope": "remote GitHub contents/tree/manifest hashes and chapter ranges, no local check_project.py execution and no independent literary audit"
-  }
+  "status": "pending_remote_readback",
+  "date": "2026-11-10",
+  "base_head": "17f0c9f2d99c2c6586640a50816a1950b989ec9b",
+  "content_commit": null,
+  "source": "user-supplied chapter21-23 replacement under standing archive authorization",
+  "current_chapter_count": 23,
+  "previous_total_chars": 52412,
+  "expected_total_chars": 52480,
+  "chapter21_same_as_previous": true,
+  "chapter22": {
+    "path": "正文/第22章_一枝梅，压住长剑.md",
+    "old_visible_chars": 2146,
+    "new_visible_chars": 2277,
+    "new_blob_sha": "9cd60ce4e4234ac4918dbc83c5f2ba179baa36d4",
+    "sha256": "e6b19849557b486ca15afe47c84d1251ec80d8d94c4c038427396095c264ea7f"
+  },
+  "chapter23": {
+    "path": "正文/第23章_朱庄主，这条路我自己走.md",
+    "old_visible_chars": 2159,
+    "new_visible_chars": 2096,
+    "new_blob_sha": "8cc794eaf8479db2e0cf8a46f0aec54cf58f2725",
+    "sha256": "4dd15eb4cb972acc0f6c5fb706a782fc1a6fb1cded778095ef971dd764eb4f86"
+  },
+  "expected_assembly_sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70",
+  "record": "versions/2026-11-10_第22—23章替换归档记录.md",
+  "review_status": "user-authorized archival and mechanical checks; no independent Work literary audit claimed",
+  "note": "远端正文/manifest/汇编实际读回后将改为published_verified；该草稿状态不代表已发布。"
 }
