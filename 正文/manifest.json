@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-06_新14—17作者授权正式版",
+  "current_version": "2026-11-10_作者授权第18—23章正式版",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-06",
-    "record": "versions/2026-11-06_第14—17章作者原文归档记录.md",
-    "scope": "作者在本归档对话直接提供第14—17章，随后确认以后给出的章节就是要归档的。将该四章原文写入main，01—13章字节不变；不自动恢复其他已撤销未来正文。"
+    "date": "2026-11-10",
+    "record": "versions/2026-11-10_新18—23章作者归档记录.md",
+    "scope": "作者既已明确本归档对话交稿即授权，本轮提交完整18—23章文本。正式主分支此前只有01—17章，本次新增18—23（19章以本轮补充的杨逍对白为准）。01—17所有Git对象和字句不改；旧被撤销同章号文稿与后续规划不自动恢复。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 17,
-  "total_visible_chars": 39384,
+  "last_archived_chapter": 23,
+  "total_visible_chars": 52412,
   "chapters": [
     {
       "number": 1,
@@ -211,17 +211,83 @@
       "normalized_body_sha256": "739ceb12669cf1625c140b787b46cb8690cdd1f8b32328c1a104eaecadcdf341",
       "version": "2026-11-06作者原文归档",
       "status": "authorized_current"
+    },
+    {
+      "number": 18,
+      "title": "那个白衣人，一直跟着她",
+      "path": "正文/第18章_那个白衣人，一直跟着她.md",
+      "visible_chars": 2249,
+      "source_file_bytes": 6928,
+      "sha256": "bb804add36d7102ec266b676b6ab4c125cf2aec5e3da3c8e5eb341e20e2fa1e8",
+      "normalized_body_sha256": "1661669546f3f030b8350307ec71eefe6bd1f2632aea799d60e5c3ad5579a8fe",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 19,
+      "title": "杨逍，你带不走她",
+      "path": "正文/第19章_杨逍，你带不走她.md",
+      "visible_chars": 2188,
+      "source_file_bytes": 6720,
+      "sha256": "4cf5b14b55bd37beb13272e6d3d0c47e4fcb4ce916067b85a5ae39a49a4c2a22",
+      "normalized_body_sha256": "600c23b69640b779e93c3e8c64c7fb0358671431f6bd807a61ff476623585cd3",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 20,
+      "title": "婚约不是拿来还命的",
+      "path": "正文/第20章_婚约不是拿来还命的.md",
+      "visible_chars": 2135,
+      "source_file_bytes": 6581,
+      "sha256": "2da7f4e5d20916c7d73da6832f0b8ae9feb27730b6b265b4d53d07f747746226",
+      "normalized_body_sha256": "972df9221855328939f93a034654b4370c64e323b227ce084242bd8f6c6e28a8",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 21,
+      "title": "客人只说来历练",
+      "path": "正文/第21章_客人只说来历练.md",
+      "visible_chars": 2151,
+      "source_file_bytes": 6624,
+      "sha256": "75a69043635ee5f7e69fb4c8cf994ce3a066f037509eb4b8cb75569763f7592d",
+      "normalized_body_sha256": "0692acd115253eaec01536204a3ebc13626a2f5cdab892fbfab15e29bd10501b",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 22,
+      "title": "一枝梅，压住长剑",
+      "path": "正文/第22章_一枝梅，压住长剑.md",
+      "visible_chars": 2146,
+      "source_file_bytes": 6590,
+      "sha256": "a1a55032e90cbbbb14a52d53266b3d53604aef6f72964749dad6996788e7dc5c",
+      "normalized_body_sha256": "65caeff73d374647c8c3caac3ca85e559c9a682c8ce7e8b259e917a7c4541a70",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 23,
+      "title": "朱庄主，这条路我自己走",
+      "path": "正文/第23章_朱庄主，这条路我自己走.md",
+      "visible_chars": 2159,
+      "source_file_bytes": 6658,
+      "sha256": "f47d4d9844a16e8e1d30474a941e98e2a7694e4422bea59b98e6ce39b9a3ade4",
+      "normalized_body_sha256": "36654ed50c1764799608e0d0ba990cd0a6ef086016ee88b3472b0b8ab2631fa8",
+      "version": "2026-11-10作者原文归档",
+      "status": "authorized_current"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "becdb9ebb82aad6e71c57eca52bcb12276d5d3112abaa72a032641fcee0c8d7e"
+    "sha256": "1cc5d625f5dedd34b78e5222c2c41d1aaed23c2b35489bdc4e5f782ea19e1fa0"
   },
-  "content_version": "01—13保持既有正式文本；14—17为2026-11-06作者直接交付",
+  "content_version": "01—17保持原正式版；18—23依2026-11-10作者提供稿",
   "content_authorization": {
-    "date": "2026-11-06",
-    "record": "versions/2026-11-06_第14—17章作者原文归档记录.md",
-    "scope": "入库14—17，保护01—13，第18章及以后无新正式稿"
+    "date": "2026-11-10",
+    "record": "versions/2026-11-10_新18—23章作者归档记录.md",
+    "scope": "以作者本轮完整18—23章节为唯一正文来源；以前未提交的18—20草案不是正式版本；其余01—17不改"
   }
 }
