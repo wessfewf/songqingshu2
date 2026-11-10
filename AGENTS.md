@@ -16,6 +16,12 @@
 
 先读本文件、[工作流](创作工作流.md)、[Skill路由](.agents/skills/README.md)及[ROUTING](.agents/skills/ROUTING.json)，再按任务读取相关Skill、最新正文、[当前快照](当前创作快照.md)和必要追踪资料。未变已读内容可复用。规划原著人物与重大事件时按[原著核验Skill](.agents/skills/yitian-canon-butterfly/SKILL.md)复用[研究入口](project/01_原著核验.md)、[证据索引](project/canon-source-index.json)，定点核对人物动机、知情、战力、时空与蝴蝶效应。原著不是恢复被改写剧情的指令。
 
+## Skill方法维护与反馈记录
+
+作者明确要求把通用经验写入Skill时，先区分“单次剧情选择”与“可复用方法”，在实际对应主Skill或按需参考文件中落实；不能因为一次失败就规定所有故事都必须采用相同情节或冲突强度。**每次实际修改Skill，同次提交须在 [Skill修改日志](docs/skill-change-log/README.md) 新增一条可追溯记录**，记录原问题、用户预期、规则落点、核查结果与后续归类方向；尚未写入Skill的建议不记为已落实。
+
+日志是维护历史，**不具正文或未来剧情效力，也不是普通规划、创作、审稿的读取依赖**。仅处理Skill修订、定期归类、版本复盘时读取。定期整理应按作者明确请求进行，统一规则归属、消除重复并核对Skill路由；不得借整理擅自更改正式小说正文。
+
 ## 正文与归档约束
 
 正文唯一存于`正文/第XX章_题名.md`，章节唯一清单`正文/manifest.json`；`汇编/当前正文.md`必须由正式章节派生，不可单独改剧情。`drafts/`是草稿，`reviews/`是审稿，`handoff/`是授权交接，`tracking/`是现行事实。
