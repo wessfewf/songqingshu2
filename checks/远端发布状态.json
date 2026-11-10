@@ -1,10 +1,10 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "date": "2026-11-10",
   "base_head": "17f0c9f2d99c2c6586640a50816a1950b989ec9b",
-  "content_commit": null,
+  "content_commit": "5ba637b27bdf0d97f09c07de2eb1a3795120e0ac",
   "source": "user-supplied chapter21-23 replacement under standing archive authorization",
   "current_chapter_count": 23,
   "previous_total_chars": 52412,
@@ -27,5 +27,25 @@
   "expected_assembly_sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70",
   "record": "versions/2026-11-10_第22—23章替换归档记录.md",
   "review_status": "user-authorized archival and mechanical checks; no independent Work literary audit claimed",
-  "note": "远端正文/manifest/汇编实际读回后将改为published_verified；该草稿状态不代表已发布。"
+  "note": "第22—23章已在正式原路径覆盖并远端读回；该发布状态回执提交将使main HEAD比content_commit晚一个提交。原先旧版仅由Git历史可追溯，不在当前正式树并列存在。",
+  "verified_remote_commit": "5ba637b27bdf0d97f09c07de2eb1a3795120e0ac",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "total_chapters": 23,
+  "total_visible_chars": 52480,
+  "combined_sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70",
+  "verified_combined_git_blob": "a53fdfbdc644d019b84949365d58683d6eb2f21c",
+  "verification": {
+    "current_branch_readback": true,
+    "first_21_git_blobs_unchanged": true,
+    "only_chapter_22_and_23_text_replaced": true,
+    "chapter22_remote_sha256": "e6b19849557b486ca15afe47c84d1251ec80d8d94c4c038427396095c264ea7f",
+    "chapter23_remote_sha256": "4dd15eb4cb972acc0f6c5fb706a782fc1a6fb1cded778095ef971dd764eb4f86",
+    "all_chapter_sha256_and_visible_char_count_passed": 23,
+    "derived_assembly_sha256_passed": true,
+    "official_chapter_paths": 23,
+    "private_main_verified": true,
+    "old_chapter23_ending_not_present": true,
+    "no_local_check_script_or_independent_literary_review_claimed": true
+  }
 }
