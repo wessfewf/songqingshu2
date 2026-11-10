@@ -1,11 +1,11 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "source_date": "2026-11-10",
   "base_head": "1ff9dee49dda73ad0f4d96b3f3b52daf9a2b232b",
-  "content_commit": null,
-  "remote_commit": null,
+  "content_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
+  "remote_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
   "source": "author-supplied chapters 18-23 in this archive conversation under standing authorization",
   "new_chapters": [
     {
@@ -61,5 +61,26 @@
   "chapter19_revision": "Added 杨逍 dialogue 你倒替她作起主来了。 per latest author text",
   "no_future_chapters_restarted": true,
   "review_status": "author-authorized archiving; independent Work literary review and new full canon-original-source audit not claimed",
-  "note": "该回执先于远端读回标pending。内容提交验证后另发published_verified回执；历史旧版本仅存Git历史。"
+  "note": "本次正文归档已在content_commit远端核验；发布状态回执后main会生成后续commit。01—17原字节未变；既有历史撤销章节不自动恢复。",
+  "verified_remote_commit": "8f02ca11f4a4b4d48986ca338cb26aad26ff702b",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "total_chapters": 23,
+  "total_visible_chars": 52412,
+  "combined_sha256": "1cc5d625f5dedd34b78e5222c2c41d1aaed23c2b35489bdc4e5f782ea19e1fa0",
+  "combined_blob_sha": "24d3f27263ceb6e834c672dd21af08f9b0e1cbc5",
+  "verification": {
+    "main_commit_readback": true,
+    "first_17_chapter_git_blobs_unchanged": true,
+    "new_18_23_chapter_blobs_readback": 6,
+    "formal_chapter_files": 23,
+    "manifest_chapter_count": 23,
+    "visible_char_total": 52412,
+    "chapter_text_sha256_verified": 23,
+    "derived_assembly_sha256_verified": true,
+    "chapter_19_contains_added_dialogue": true,
+    "relative_links_checked_for_modified_files": true,
+    "private_main_verified": true,
+    "scope": "remote GitHub contents/tree/manifest hashes and chapter ranges, no local check_project.py execution and no independent literary audit"
+  }
 }
