@@ -1,51 +1,59 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "date": "2026-11-10",
-  "base_head": "17f0c9f2d99c2c6586640a50816a1950b989ec9b",
-  "content_commit": "5ba637b27bdf0d97f09c07de2eb1a3795120e0ac",
-  "source": "user-supplied chapter21-23 replacement under standing archive authorization",
-  "current_chapter_count": 23,
-  "previous_total_chars": 52412,
-  "expected_total_chars": 52480,
-  "chapter21_same_as_previous": true,
-  "chapter22": {
-    "path": "正文/第22章_一枝梅，压住长剑.md",
-    "old_visible_chars": 2146,
-    "new_visible_chars": 2277,
-    "new_blob_sha": "9cd60ce4e4234ac4918dbc83c5f2ba179baa36d4",
-    "sha256": "e6b19849557b486ca15afe47c84d1251ec80d8d94c4c038427396095c264ea7f"
-  },
-  "chapter23": {
-    "path": "正文/第23章_朱庄主，这条路我自己走.md",
-    "old_visible_chars": 2159,
-    "new_visible_chars": 2096,
-    "new_blob_sha": "8cc794eaf8479db2e0cf8a46f0aec54cf58f2725",
-    "sha256": "4dd15eb4cb972acc0f6c5fb706a782fc1a6fb1cded778095ef971dd764eb4f86"
-  },
-  "expected_assembly_sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70",
-  "record": "versions/2026-11-10_第22—23章替换归档记录.md",
-  "review_status": "user-authorized archival and mechanical checks; no independent Work literary audit claimed",
-  "note": "第22—23章已在正式原路径覆盖并远端读回；该发布状态回执提交将使main HEAD比content_commit晚一个提交。原先旧版仅由Git历史可追溯，不在当前正式树并列存在。",
-  "verified_remote_commit": "5ba637b27bdf0d97f09c07de2eb1a3795120e0ac",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "total_chapters": 23,
-  "total_visible_chars": 52480,
-  "combined_sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70",
-  "verified_combined_git_blob": "a53fdfbdc644d019b84949365d58683d6eb2f21c",
-  "verification": {
-    "current_branch_readback": true,
-    "first_21_git_blobs_unchanged": true,
-    "only_chapter_22_and_23_text_replaced": true,
-    "chapter22_remote_sha256": "e6b19849557b486ca15afe47c84d1251ec80d8d94c4c038427396095c264ea7f",
-    "chapter23_remote_sha256": "4dd15eb4cb972acc0f6c5fb706a782fc1a6fb1cded778095ef971dd764eb4f86",
-    "all_chapter_sha256_and_visible_char_count_passed": 23,
-    "derived_assembly_sha256_passed": true,
-    "official_chapter_paths": 23,
-    "private_main_verified": true,
-    "old_chapter23_ending_not_present": true,
-    "no_local_check_script_or_independent_literary_review_claimed": true
-  }
+  "status": "pending_remote_readback",
+  "date": "2026-11-11",
+  "base_head": "7e96e32a1c9c67e7370e240108c8c02077b08b1f",
+  "content_commit": null,
+  "source_name": "粘贴的文本 (1)(20261111-072842).txt",
+  "source_raw_file_bytes": 35247,
+  "source_raw_sha256": "b68f5a4374be832b9362701b4192a2be5905848479d4b209de27fc0f055d8b76",
+  "source_description": "user-provided TXT chapters 24-28 under standing immediate archive authorization",
+  "previous_total_chapters": 23,
+  "previous_visible_chars": 52480,
+  "new_chapters": [
+    {
+      "number": 24,
+      "path": "正文/第24章_雪岭深处，别有天地.md",
+      "sha256": "d13cdff4bcfb979a7584962630c0a3f1804e708745b7651e75f7aaf73e8955d3",
+      "blob": "80e12ad213748e928e95ced00344265e1ec30531",
+      "visible_chars": 2236
+    },
+    {
+      "number": 25,
+      "path": "正文/第25章_九阳真经，终于到手！.md",
+      "sha256": "b415f20120383e1d6945efc78b849e6ef9a4d523ef6cb860d98880cf27ea5423",
+      "blob": "6bef3ce7f333986709a55f397f77e2679df555bc",
+      "visible_chars": 2281
+    },
+    {
+      "number": 26,
+      "path": "正文/第26章_三年九阳，重返人间.md",
+      "sha256": "a412d813736d6d36a85916cab4634c0127bbf01698c4b088172092a23086b993",
+      "blob": "ddbfe05960959102e0df46f87d95a84a31f73e71",
+      "visible_chars": 2193
+    },
+    {
+      "number": 27,
+      "path": "正文/第27章_朱庄主，这回你拦不住我.md",
+      "sha256": "3b31c9deb64870c182154af6b6f307a1fddd95ea02e9e42a89b795322a6fb7f8",
+      "blob": "bd4a9f8b72a400d2880807b78aa99ae02a5caebb",
+      "visible_chars": 2265
+    },
+    {
+      "number": 28,
+      "path": "正文/第28章_青书，回来就好.md",
+      "sha256": "55e2541c8949fc545cd6772f450d49df0e98ccf553423914e66f539187cf4c7f",
+      "blob": "25c8f444a8f33a1a62eda5d4c41db8c6c98995d4",
+      "visible_chars": 2298
+    }
+  ],
+  "expected_total_chapters": 28,
+  "expected_total_visible_chars": 63753,
+  "expected_combined_sha256": "e4e0911a35fdec9b6f5c84b8437dea32d08f5fd6035e4ca719167cbd08efbc87",
+  "expected_combined_blob": "e8bc4683c82e3594c41c52acc3e612f9ef821eaf",
+  "record": "versions/2026-11-11_第24—28章作者原文归档记录.md",
+  "archive_permission": "user standing authorization: submitted chapters are to be archived",
+  "review_scope": "mechanical publication and source fidelity; no independent Work literary audit or new full S01 original text check",
+  "note": "本回执随正文提交先标待核，待实际remote main SHA、private、全文各章与manifest读回后，再更新published_verified。"
 }

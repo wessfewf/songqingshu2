@@ -2,16 +2,16 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-10_第22—23章作者修订正式版",
+  "current_version": "2026-11-11_作者第24—28章正式归档版",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-10",
-    "record": "versions/2026-11-10_第22—23章替换归档记录.md",
-    "scope": "用户授权以当前消息的21—23章替换上一版。21正文原字节不变；22仅末尾增加朱九真3段内心反应；23整章按最新作者原文替换。旧22、23不在当前正式树并列保留；其他现行章节保持不变。"
+    "date": "2026-11-11",
+    "record": "versions/2026-11-11_第24—28章作者原文归档记录.md",
+    "scope": "用户在已明确的交稿即归档权限下提供24—28章完整TXT文本，按原稿逐章新增至main；原01—23章Git对象及正文不变；不会重启旧撤销的后续章节。"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 23,
-  "total_visible_chars": 52480,
+  "last_archived_chapter": 28,
+  "total_visible_chars": 63753,
   "chapters": [
     {
       "number": 1,
@@ -277,17 +277,72 @@
       "normalized_body_sha256": "e2d84c5e38d3543cb59b9a89a07af33566422d6d260e209f80c1fe93b7afa1d5",
       "version": "2026-11-10作者整章替换版",
       "status": "authorized_current"
+    },
+    {
+      "number": 24,
+      "title": "雪岭深处，别有天地",
+      "visible_chars": 2236,
+      "source_file_bytes": 6867,
+      "sha256": "d13cdff4bcfb979a7584962630c0a3f1804e708745b7651e75f7aaf73e8955d3",
+      "normalized_body_sha256": "8c67f0a261aa87d05f1b2cab53f2dfebdaf2b741b09888da513179f69d5ecdcc",
+      "path": "正文/第24章_雪岭深处，别有天地.md",
+      "version": "2026-11-11作者完整TXT归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 25,
+      "title": "九阳真经，终于到手！",
+      "visible_chars": 2281,
+      "source_file_bytes": 7013,
+      "sha256": "b415f20120383e1d6945efc78b849e6ef9a4d523ef6cb860d98880cf27ea5423",
+      "normalized_body_sha256": "9ed22b07b5f9acdbbb59ca0e4ed84032b5e14f71580bd54a3b56e719c3c63051",
+      "path": "正文/第25章_九阳真经，终于到手！.md",
+      "version": "2026-11-11作者完整TXT归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 26,
+      "title": "三年九阳，重返人间",
+      "visible_chars": 2193,
+      "source_file_bytes": 6719,
+      "sha256": "a412d813736d6d36a85916cab4634c0127bbf01698c4b088172092a23086b993",
+      "normalized_body_sha256": "71ccf7a73295d632f4b7464d98c3412f604aad1a725d25d9bde8a50c64c01ba9",
+      "path": "正文/第26章_三年九阳，重返人间.md",
+      "version": "2026-11-11作者完整TXT归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 27,
+      "title": "朱庄主，这回你拦不住我",
+      "visible_chars": 2265,
+      "source_file_bytes": 6964,
+      "sha256": "3b31c9deb64870c182154af6b6f307a1fddd95ea02e9e42a89b795322a6fb7f8",
+      "normalized_body_sha256": "0eaeb408f582891ca6eecf73bb56f9cb55d1130391f7a6e815a502e4250a9f73",
+      "path": "正文/第27章_朱庄主，这回你拦不住我.md",
+      "version": "2026-11-11作者完整TXT归档",
+      "status": "authorized_current"
+    },
+    {
+      "number": 28,
+      "title": "青书，回来就好",
+      "visible_chars": 2298,
+      "source_file_bytes": 7063,
+      "sha256": "55e2541c8949fc545cd6772f450d49df0e98ccf553423914e66f539187cf4c7f",
+      "normalized_body_sha256": "7fbd1505dd2e25a92ded88b60f808f5a21c858fb91e6b5cac3d6483f86c4126a",
+      "path": "正文/第28章_青书，回来就好.md",
+      "version": "2026-11-11作者完整TXT归档",
+      "status": "authorized_current"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "92bea230bbe5cd5426afd68320e01588033a4b5a4e61e64eeeb2a83bd30ace70"
+    "sha256": "e4e0911a35fdec9b6f5c84b8437dea32d08f5fd6035e4ca719167cbd08efbc87"
   },
-  "content_version": "01—21保持既有正式版；22新增3段朱九真反应；23作者新全文覆盖",
+  "content_version": "01—23沿用现行正式版；24—28采用2026-11-11作者上传TXT全文",
   "content_authorization": {
-    "date": "2026-11-10",
-    "record": "versions/2026-11-10_第22—23章替换归档记录.md",
-    "scope": "作者明示删除上一版；仅新22/23作为现行，21无变化"
+    "date": "2026-11-11",
+    "record": "versions/2026-11-11_第24—28章作者原文归档记录.md",
+    "scope": "本批只新增作者提供的24—28章原文，系统奖励与事件依新正文生效，29章及以后没有新的正式正文"
   }
 }
