@@ -8,7 +8,7 @@
 
 | 任务 | 主入口 | 执行边界 |
 | --- | --- | --- |
-| Chat全局／阶段主干与详细逐章章纲 | [剧情规划](yitian-plot-planning/SKILL.md) | Chat负责连续主干及可直接写正文的详细章纲；Work独立审读并提出修正；Codex按作者采用稿写正文 |
+| Chat全局／阶段主干与详细逐章章纲 | [剧情规划](yitian-plot-planning/SKILL.md) | Chat制作连续主干及详细章纲，Work按需提前独立审读，Chat整合，作者最后审查确定；Codex只按作者采用稿写正文 |
 | Codex新写与连续正文 | [正文创作](yitian-chapter-writing/SKILL.md) | 按有效框架和真实前文；读完整武侠文风与本库适配，成稿后命名 |
 | 局修或整章精修 | [修订执行](yitian-revision-executor/SKILL.md) | 按实际授权范围；仅改措辞不扩大成改线 |
 | 全部或局部章名 | [章节命名](yitian-chapter-titles/SKILL.md) | 本库唯一现行命名入口；通用webnovel-chapter-titling只作参考 |

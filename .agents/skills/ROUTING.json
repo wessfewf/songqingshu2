@@ -116,7 +116,8 @@
         "templates/canon-check.md",
         "templates/canon-inventory.template.json"
       ],
-      "write_policy": "authorized_planning_only"
+      "write_policy": "authorized_planning_only",
+      "description": "Chat形成连续主干，Work在作者终审前按需独立审读（轮数不固定），Chat整合唯一候选，最后由作者审查并采用。"
     },
     "chapter_plan": {
       "owner": "Chat",
@@ -139,7 +140,7 @@
         "templates/canon-inventory.template.json"
       ],
       "write_policy": "authorized_planning_only",
-      "description": "Chat依据作者采用的连续主干制作可直接指导正文的详细逐章章纲（每章正文目标2000—2300字）；Work独立审读并提出具体缺口，Chat整合唯一版本。"
+      "description": "Chat依据作者采用的连续主干制作可直接指导正文的详细逐章章纲（每章正文目标2000—2300字）；Work前置独立审读次数按需，Chat整合唯一版本，最后由作者审查并确定章纲，才交Codex。"
     },
     "draft": {
       "owner": "Codex",
@@ -327,6 +328,7 @@
   "notes": [
     "每轮仅一个primary或protocol负责交付，专项不另起流程",
     "owner是默认分工不是应用调用或权限证明",
+    "Work独立审读在送作者前完成且次数按需；作者为总纲、章纲及正文采用前最后内容审查者，不在作者确认章纲后默认追加Work放行",
     "features由当前任务需要选择，工具只生成读取清单，不代表已读",
     "写库授权始终来自作者实际指令，配置不授予权限",
     "正文默认读取完整pro-final-v1.0方法和fanqie-wuxia适配；可选prose专项同样按SKILL入口读取两层，研究来源不加入常规读单",
