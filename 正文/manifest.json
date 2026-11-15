@@ -7,7 +7,11 @@
   "authorization": {
     "date": "2026-11-15",
     "record": "versions/2026-11-15_第29—36章作者原文归档记录.md",
-    "scope": "用户按既定交稿即归档授权提供第29—36章完整TXT；新增8章，01—28章正文原样保留。"
+    "scope": "作者在本归档对话中按既定交稿即归档授权提供第29—36章完整TXT。八章已在content_commit进入main，本轮逐章与上传文件完全一致；01—28章Git对象保持不变。补齐缺失版本记录与状态台账，不重复写入或修改正文。",
+    "source_name": "粘贴的文本 (1)(20261115-014931).txt",
+    "source_raw_file_bytes": 54070,
+    "source_raw_sha256": "c94e46075fd41e3e45647fa5bc087083776a06c0c6329d45b8b26b7fd63b9f67",
+    "content_commit": "40b89e49e6130d3a7d89f1b178385a51cc977ded"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 36,
@@ -425,7 +429,7 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "df4ee46171c4856de8a8fe2851a29417abbfdf6d07f6f5877fac8bccc4a198cf"
+    "sha256": "a9af67f25aacde51136c8e7e36c832a284428b4fc1c4979893892e023980c35b"
   },
   "content_version": "01—28沿用既有正式版；29—36采用2026-11-15作者上传TXT全文",
   "content_authorization": {
