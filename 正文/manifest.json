@@ -2,20 +2,18 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-15_作者第29—36章正式归档版",
+  "current_version": "2026-11-16_作者第37—39章聊天原文归档版",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-15",
-    "record": "versions/2026-11-15_第29—36章作者原文归档记录.md",
-    "scope": "作者在本归档对话中按既定交稿即归档授权提供第29—36章完整TXT。八章已在content_commit进入main，本轮逐章与上传文件完全一致；01—28章Git对象保持不变。补齐缺失版本记录与状态台账，不重复写入或修改正文。",
-    "source_name": "粘贴的文本 (1)(20261115-014931).txt",
-    "source_raw_file_bytes": 54070,
-    "source_raw_sha256": "c94e46075fd41e3e45647fa5bc087083776a06c0c6329d45b8b26b7fd63b9f67",
-    "content_commit": "40b89e49e6130d3a7d89f1b178385a51cc977ded"
+    "date": "2026-11-16",
+    "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
+    "scope": "作者在本归档对话中直接粘贴第37—39章完整正文，按已确认的交稿即归档授权录入指定三章；旧第01—36章保持原状。",
+    "source_name": "2026-11-16本归档对话粘贴的第37—39章",
+    "source_format": "chat_text"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 36,
-  "total_visible_chars": 81079,
+  "last_archived_chapter": 39,
+  "total_visible_chars": 87344,
   "chapters": [
     {
       "number": 1,
@@ -424,17 +422,50 @@
       "source_file_bytes": 7002,
       "sha256": "6f2694c63db057dbd607364036fafd9a5c9fd8eec2ded5181fd230b444a3316a",
       "normalized_body_sha256": "d215d79428cad955d183fc880c1b65f58ad115bf023791c6172c2a00ff086bff"
+    },
+    {
+      "number": 37,
+      "title": "六叔终于成婚",
+      "path": "正文/第37章_六叔终于成婚.md",
+      "version": "2026-11-16作者聊天原文归档",
+      "status": "authorized_current",
+      "visible_chars": 2101,
+      "source_file_bytes": 6453,
+      "sha256": "c86f0e6d55ddff1bcc9154559d5e8d40eee7e8fc0ee885cebaf49d3a1c034430",
+      "normalized_body_sha256": "f9a956888ea3d71ec110d78cb9d64877ca667500ecf4be5f61a3376ad1e6ef7b"
+    },
+    {
+      "number": 38,
+      "title": "这封信，我来回",
+      "path": "正文/第38章_这封信，我来回.md",
+      "version": "2026-11-16作者聊天原文归档",
+      "status": "authorized_current",
+      "visible_chars": 2122,
+      "source_file_bytes": 6509,
+      "sha256": "bf62395d96b399dfafda1f745c3c4a31941a56ee0b77ae13bc834d93f78c0f44",
+      "normalized_body_sha256": "477c25fc17608070ffd7a89c70a9711ae7e5387841a261b7bd4e5bd1a198fccd"
+    },
+    {
+      "number": 39,
+      "title": "东海寻人",
+      "path": "正文/第39章_东海寻人.md",
+      "version": "2026-11-16作者聊天原文归档",
+      "status": "authorized_current",
+      "visible_chars": 2042,
+      "source_file_bytes": 6258,
+      "sha256": "4631222a1227eb7b708054788907a384c6cc50a28e482ff7e8f6bf07c5a82514",
+      "normalized_body_sha256": "6f01ba3d1a54961043a9d63f17b1183c8d3a646e10455de3a80deec4c093c989"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "a9af67f25aacde51136c8e7e36c832a284428b4fc1c4979893892e023980c35b"
+    "sha256": "74eb6630c78c87222e3a83a59c8c2853a0472754193d4abff2ccd120020cb853"
   },
-  "content_version": "01—28沿用既有正式版；29—36采用2026-11-15作者上传TXT全文",
+  "content_version": "01—36沿用此前正式版；37—39采用2026-11-16作者本对话所贴全文",
   "content_authorization": {
-    "date": "2026-11-15",
-    "record": "versions/2026-11-15_第29—36章作者原文归档记录.md",
-    "scope": "仅新增29—36章原文；后续章不自动创作或采用。"
+    "date": "2026-11-16",
+    "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
+    "scope": "新增37—39章并同步派生记录；40章以后未采用、87章以后暂停。"
   }
 }

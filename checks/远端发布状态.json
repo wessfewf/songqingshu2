@@ -1,113 +1,52 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "date": "2026-11-15",
-  "source_name": "粘贴的文本 (1)(20261115-014931).txt",
-  "source_raw_file_bytes": 54070,
-  "source_raw_sha256": "c94e46075fd41e3e45647fa5bc087083776a06c0c6329d45b8b26b7fd63b9f67",
-  "source_lines": 917,
-  "source_description": "User-provided complete TXT chapters 29-36 under standing immediate archive authorization",
-  "previous_total_chapters": 28,
-  "previous_total_visible_chars": 63753,
-  "content_commit": "40b89e49e6130d3a7d89f1b178385a51cc977ded",
-  "verification_commit": "d664bacc0c5404ba6a6225000a73e773db4c71b5",
+  "status": "prepared_unverified",
+  "date": "2026-11-16",
+  "source_name": "本归档对话用户直接粘贴第37—39章",
+  "source_format": "chat_text",
+  "previous_total_chapters": 36,
+  "previous_total_visible_chars": 81079,
   "new_chapters": [
     {
-      "number": 29,
-      "title": "九阳，不止我一个人练",
-      "path": "正文/第29章_九阳，不止我一个人练.md",
-      "visible_chars": 2211,
-      "source_file_bytes": 6779,
-      "sha256": "72c399baf1100581fd2a1fac74852db590d200d718c7191570baf50097d20b4e",
-      "git_blob": "b71f9101660a031bf77d0f7b911bc99c7383b10c"
+      "number": 37,
+      "title": "六叔终于成婚",
+      "path": "正文/第37章_六叔终于成婚.md",
+      "visible_chars": 2101,
+      "source_file_bytes": 6453,
+      "sha256": "c86f0e6d55ddff1bcc9154559d5e8d40eee7e8fc0ee885cebaf49d3a1c034430",
+      "git_blob": "e4f1f2344263cfc9d62d09ed3cbb66fcbd5c6f68"
     },
     {
-      "number": 30,
-      "title": "五叔还没有回家",
-      "path": "正文/第30章_五叔还没有回家.md",
-      "visible_chars": 2152,
-      "source_file_bytes": 6595,
-      "sha256": "9d1eff39d42f5bcf83e17ffd0a4582c4195597a7c7a3188474f1c5a53331783d",
-      "git_blob": "7e05008ab122b611f9d09fa842cd4d3cb2d4a28a"
-    },
-    {
-      "number": 31,
-      "title": "谁在找白龟寿？",
-      "path": "正文/第31章_谁在找白龟寿？.md",
-      "visible_chars": 2142,
-      "source_file_bytes": 6563,
-      "sha256": "15cc44260db1e626c865f244220b7816cb4bdf5a36e73fd406a47288d76d9ba2",
-      "git_blob": "0038e6bc0cb8a1117310b53a4a7cf0fa8cbaf3fa"
-    },
-    {
-      "number": 32,
-      "title": "彭和尚为什么救他",
-      "path": "正文/第32章_彭和尚为什么救他.md",
-      "visible_chars": 2136,
-      "source_file_bytes": 6568,
-      "sha256": "202f5a1e2d9329bfad97403deb509c487244ac76d1eb116ba6e291bd41eef62f",
-      "git_blob": "237268f9834d54d8e9b47c1977a572bbbeb3cefb"
-    },
-    {
-      "number": 33,
-      "title": "你们认得武当的剑吗？",
-      "path": "正文/第33章_你们认得武当的剑吗？.md",
-      "visible_chars": 2074,
-      "source_file_bytes": 6378,
-      "sha256": "05f6337f6aa6328a25ee78c73e2ba090f7f1199dbf58c71bf9383b9b287170e1",
-      "git_blob": "dfa5dfe1b90022b7330888cfbb187d0cfe53f711"
-    },
-    {
-      "number": 34,
-      "title": "人救下来，才算赢",
-      "path": "正文/第34章_人救下来，才算赢.md",
-      "visible_chars": 2121,
+      "number": 38,
+      "title": "这封信，我来回",
+      "path": "正文/第38章_这封信，我来回.md",
+      "visible_chars": 2122,
       "source_file_bytes": 6509,
-      "sha256": "f753b4dc75b49bcebbb4a42cb55b2f79bba1ea51a7cd6c30dcbbe4ce83c01a4e",
-      "git_blob": "d831177b4baf8310fb0685fdcfa49099d27dc3cf"
+      "sha256": "bf62395d96b399dfafda1f745c3c4a31941a56ee0b77ae13bc834d93f78c0f44",
+      "git_blob": "c803354f546416103cf181f98bd1d0fac3b40ae9"
     },
     {
-      "number": 35,
-      "title": "谁的仇，找谁算",
-      "path": "正文/第35章_谁的仇，找谁算.md",
-      "visible_chars": 2201,
-      "source_file_bytes": 6768,
-      "sha256": "8a4aa192889d96ab3197f82d6d6b7b7ab1d9b9d6359876d8f898a0fede4b032e",
-      "git_blob": "836ad22be3fc37610706572fa9fa63b9da27b27"
-    },
-    {
-      "number": 36,
-      "title": "武当宋青书",
-      "path": "正文/第36章_武当宋青书.md",
-      "visible_chars": 2289,
-      "source_file_bytes": 7002,
-      "sha256": "6f2694c63db057dbd607364036fafd9a5c9fd8eec2ded5181fd230b444a3316a",
-      "git_blob": "60cfe67b682b0903d049fabd8570ca3c7743e5d7"
+      "number": 39,
+      "title": "东海寻人",
+      "path": "正文/第39章_东海寻人.md",
+      "visible_chars": 2042,
+      "source_file_bytes": 6258,
+      "sha256": "4631222a1227eb7b708054788907a384c6cc50a28e482ff7e8f6bf07c5a82514",
+      "git_blob": "b1068b899905a13983009e18be343909ec62eaca"
     }
   ],
-  "total_chapters": 36,
-  "total_visible_chars": 81079,
-  "combined_sha256": "a9af67f25aacde51136c8e7e36c832a284428b4fc1c4979893892e023980c35b",
-  "combined_git_blob": "14b18cb964443e418bf0c7ad0632a08c93ab6986",
-  "record": "versions/2026-11-15_第29—36章作者原文归档记录.md",
+  "total_chapters": 39,
+  "total_visible_chars": 87344,
+  "combined_sha256": "74eb6630c78c87222e3a83a59c8c2853a0472754193d4abff2ccd120020cb853",
+  "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
   "verification": {
-    "upload_read_and_hash_verified": true,
-    "new_chapters_exact_source_match": 8,
-    "first_28_chapter_files_unchanged": true,
-    "full_36_chapter_assembly_manifest_sha_and_visible_counts_verified": 36,
-    "total_visible_chars": 81079,
-    "chapter_paths_contiguous": 36,
-    "private_main_verified": true,
-    "combined_sha_corrected_from_previous_mismatch": true,
-    "canon_research_reused": [
-      "project/canon-research/2026-11-05_王盘山核验.md",
-      "project/canon-research/2026-11-05_王盘山独立复核.md",
-      "project/canon-research/王盘山_源头清单.json"
-    ],
-    "original_S01_fulltext_reopened_this_turn": false,
+    "author_chat_text_not_binary_attachment": true,
+    "new_chapter_git_objects_created": true,
+    "previous_chapter_files_not_in_stage": true,
+    "combined_prepared": true,
     "local_check_script_not_run": true,
-    "independent_work_literary_audit_not_claimed": true
+    "independent_work_audit_not_claimed": true
   },
-  "note": "八章正文已由content_commit归档；本轮新增缺失的版本记录并同步状态台账。d664...为先前远端验证提交，本轮docs-only提交不改动任何正文章节。"
+  "note": "预备状态，待原子提交main并逐章读回后另写远端发布核验。"
 }
