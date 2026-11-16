@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "songqingshu2",
-  "version": "4.0.1-songqingshu2-ch13-reset",
+  "version": "4.1.0-songqingshu2-narrative-outline",
   "workflow": "创作工作流.md",
   "common_documents": [
     "AGENTS.md",
@@ -117,7 +117,7 @@
         "templates/canon-inventory.template.json"
       ],
       "write_policy": "authorized_planning_only",
-      "description": "Chat形成连续主干，Work在作者终审前按需独立审读（轮数不固定），Chat整合唯一候选，最后由作者审查并采用。"
+      "description": "阶段总纲：Chat规划→Work前置审读→Chat整合→作者最终审查→采用总纲。只确定阶段方向、主要事件、关键结果和后续接口，不预先拆章。"
     },
     "chapter_plan": {
       "owner": "Chat",
@@ -140,7 +140,7 @@
         "templates/canon-inventory.template.json"
       ],
       "write_policy": "authorized_planning_only",
-      "description": "Chat依据作者采用的连续主干制作可直接指导正文的详细逐章章纲（每章正文目标2000—2300字）；Work前置独立审读次数按需，Chat整合唯一版本，最后由作者审查并确定章纲，才交Codex。"
+      "description": "作者采用详细叙述性纲领后，Chat直接按真实事件转折、场景容量和节奏拆分可执行章纲（每章正文目标2000—2300字）；Work按需前置审读执行性，Chat整合后交Codex。作者不重复审批纯章节分配；若必须改变重大剧情则退回叙述性纲领阶段由作者决定。"
     },
     "draft": {
       "owner": "Codex",
@@ -323,6 +323,28 @@
         ".agents/skills/yitian-jinyong-style/references/fanqie-wuxia.md"
       ],
       "write_policy": "read_only"
+    },
+    "narrative_outline": {
+      "owner": "Chat",
+      "primary": "yitian-plot-planning",
+      "defaults": [
+        "yitian-canon-butterfly",
+        "yitian-crisis-expectation",
+        "yitian-serial-pacing"
+      ],
+      "post": [],
+      "documents": [
+        "planning/下一批事实接口.md",
+        "当前创作快照.md",
+        "正文/manifest.json",
+        "project/01_原著核验.md",
+        "project/canon-source-index.json",
+        "docs/CANON_COVERAGE.md",
+        "templates/canon-check.md",
+        "templates/canon-inventory.template.json"
+      ],
+      "write_policy": "authorized_planning_only",
+      "description": "总纲采用后，Chat制作与详细章纲同等剧情因果细度、但不划章节的连续叙述性纲领；Work前置独立审读，Chat整合，作者最终修改并采用。此阶段锁定重大剧情设计。"
     }
   },
   "notes": [
@@ -344,6 +366,8 @@
     "2026-11-05修补：S01全文八包已找回；已迁原著研究复用，版次认证与文本身份分开。重大事件先源头事项清单，再逐ID处置；普通批次仅核新增与过期部分。",
     "yitian2方法与历史研究可用，其顾长衡专属剧情和反噬系统不属于宋青书。当前人物入口及所有mode依赖须为本库真实路径。",
     "章名统一yitian-chapter-titles；更名或措辞任务不自动扩大为原著改线。全局主干使用叙述性段落，机器记录不要求Chat改交分章卡。",
-    "2026-11-05：正式正文仅01—13章，已删除的未来规划不构成有效情节或读单依赖。"
+    "2026-11-05：正式正文仅01—13章，已删除的未来规划不构成有效情节或读单依赖。",
+    "2026-11-16流程调整：阶段总纲保留Chat规划→Work前置审读→Chat整合→作者最终审查→采用总纲；其后增加详细叙述性纲领，细度与章纲相当但不划章，作者在此阶段完成剧情修改和采用；采用后Chat直接拆章，Work按需审执行性，作者不重复审纯拆分。若拆章必须改变重大剧情，退回叙述性纲领由作者决定。",
+    "不设置独立过渡大纲。详细叙述性纲领不含章号、章名、单章字数或章末悬念；逐章章纲是对已采用故事的技术拆分，不是重新设计重大剧情。"
   ]
 }
