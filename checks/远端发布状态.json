@@ -1,7 +1,7 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "prepared_unverified",
+  "status": "published_verified",
   "date": "2026-11-16",
   "source_name": "本归档对话用户直接粘贴第37—39章",
   "source_format": "chat_text",
@@ -42,11 +42,21 @@
   "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
   "verification": {
     "author_chat_text_not_binary_attachment": true,
+    "source_authorized_in_archive_chat": true,
     "new_chapter_git_objects_created": true,
-    "previous_chapter_files_not_in_stage": true,
-    "combined_prepared": true,
+    "chapter_37_39_git_blobs_read_back_verified": 3,
+    "first_36_chapter_files_unchanged_in_diff": true,
+    "combined_manifest_synchronized": true,
+    "all_39_headings_in_combined": true,
+    "manifest_total_visible_chars_recomputed": 87344,
+    "private_main_verified": true,
     "local_check_script_not_run": true,
     "independent_work_audit_not_claimed": true
   },
-  "note": "预备状态，待原子提交main并逐章读回后另写远端发布核验。"
+  "note": "正文及台账于main内容提交8768080aadec2ce3da4e6924f2b9bf7ed38930e9发布；随后以GitHub读回检查private、main、3章Git对象、39章汇编与旧章差异。该回执另次提交，不改小说正文。本地check_project.py因当前环境未能克隆私有仓库而未执行。",
+  "content_commit": "8768080aadec2ce3da4e6924f2b9bf7ed38930e9",
+  "remote_commit": "8768080aadec2ce3da4e6924f2b9bf7ed38930e9",
+  "verified_default_branch": "main",
+  "verified_visibility": "private",
+  "verified_at": "2026-11-16"
 }
