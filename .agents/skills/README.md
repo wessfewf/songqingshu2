@@ -15,9 +15,10 @@
 | 单章、多章与批量只读审稿 | [文本审查](yitian-text-audit/SKILL.md) | 逐段实读；不给固定问题配额；未授权不改正文、台账和核验回执 |
 | 原著疑点及蝴蝶效应 | [原著核验](yitian-canon-butterfly/SKILL.md) | 复用已有研究，具体变动定点查源；不自动启动全书考据 |
 | 正式归档 | [工作流的归档步骤](../../创作工作流.md) | 以具体稿采用／归档授权为准；读回核验 |
-| 方法与Skill维护 | [AGENTS](../../AGENTS.md)、[迁移说明](../../docs/MIGRATION.md)、[Skill修改日志规范](../../docs/skill-change-log/README.md) | 作者要求实际更新Skill时，规则与日志同步提交；日志只供维护复盘，不是剧情输入 |
+| 日常创作反馈沉淀 | [反馈日志规范](../../docs/creative-feedback-log/README.md)、[AGENTS](../../AGENTS.md) | 作者针对纲领、章纲、正文或审查提出实质改动时，当轮记录一条FBK；注明抽象候选与适用边界，但不把单次剧情选择自动升为Skill |
+| 方法与Skill维护 | [AGENTS](../../AGENTS.md)、[迁移说明](../../docs/MIGRATION.md)、[Skill修改日志规范](../../docs/skill-change-log/README.md) | 作者直接要求或确有可复用方法时，实际更新Skill并同步SKL记录；周期合并时核对FBK、SKL与现行规则 |
 
-Skill维护任务须先读取上述[日志规范](../../docs/skill-change-log/README.md)，核对历史变更是否已合并、是否与现行规则冲突；一次用户明确要求的Skill变更对应至少一条记录。不把一般剧情讨论自动升级成全局规则。**普通规划/正文执行不读修改日志，不在ROUTING.json生产依赖中加入它。**
+Skill维护任务须读取[Skill修改日志规范](../../docs/skill-change-log/README.md)，周期整合还须读取[日常创作反馈日志规范](../../docs/creative-feedback-log/README.md)，核对历史变更与现行规则。每次实际修改Skill必须同步SKL；日常收到实质修改意见则同步FBK，单次剧情偏好不自动升级为全局硬规则。**普通规划/正文执行不通读历史日志，只登记本轮反馈；两套日志均不加入ROUTING.json生产依赖。**
 
 ## 原著入口与强度
 
