@@ -1,62 +1,9 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "date": "2026-11-16",
-  "source_name": "本归档对话用户直接粘贴第37—39章",
-  "source_format": "chat_text",
-  "previous_total_chapters": 36,
-  "previous_total_visible_chars": 81079,
-  "new_chapters": [
-    {
-      "number": 37,
-      "title": "六叔终于成婚",
-      "path": "正文/第37章_六叔终于成婚.md",
-      "visible_chars": 2101,
-      "source_file_bytes": 6453,
-      "sha256": "c86f0e6d55ddff1bcc9154559d5e8d40eee7e8fc0ee885cebaf49d3a1c034430",
-      "git_blob": "e4f1f2344263cfc9d62d09ed3cbb66fcbd5c6f68"
-    },
-    {
-      "number": 38,
-      "title": "这封信，我来回",
-      "path": "正文/第38章_这封信，我来回.md",
-      "visible_chars": 2122,
-      "source_file_bytes": 6509,
-      "sha256": "bf62395d96b399dfafda1f745c3c4a31941a56ee0b77ae13bc834d93f78c0f44",
-      "git_blob": "c803354f546416103cf181f98bd1d0fac3b40ae9"
-    },
-    {
-      "number": 39,
-      "title": "东海寻人",
-      "path": "正文/第39章_东海寻人.md",
-      "visible_chars": 2042,
-      "source_file_bytes": 6258,
-      "sha256": "4631222a1227eb7b708054788907a384c6cc50a28e482ff7e8f6bf07c5a82514",
-      "git_blob": "b1068b899905a13983009e18be343909ec62eaca"
-    }
-  ],
-  "total_chapters": 39,
-  "total_visible_chars": 87344,
-  "combined_sha256": "74eb6630c78c87222e3a83a59c8c2853a0472754193d4abff2ccd120020cb853",
-  "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
-  "verification": {
-    "author_chat_text_not_binary_attachment": true,
-    "source_authorized_in_archive_chat": true,
-    "new_chapter_git_objects_created": true,
-    "chapter_37_39_git_blobs_read_back_verified": 3,
-    "first_36_chapter_files_unchanged_in_diff": true,
-    "combined_manifest_synchronized": true,
-    "all_39_headings_in_combined": true,
-    "manifest_total_visible_chars_recomputed": 87344,
-    "private_main_verified": true,
-    "local_check_script_not_run": true,
-    "independent_work_audit_not_claimed": true
-  },
-  "note": "正文及台账于main内容提交8768080aadec2ce3da4e6924f2b9bf7ed38930e9发布；随后以GitHub读回检查private、main、3章Git对象、39章汇编与旧章差异。该回执另次提交，不改小说正文。本地check_project.py因当前环境未能克隆私有仓库而未执行。",
-  "content_commit": "8768080aadec2ce3da4e6924f2b9bf7ed38930e9",
-  "remote_commit": "8768080aadec2ce3da4e6924f2b9bf7ed38930e9",
-  "verified_default_branch": "main",
-  "verified_visibility": "private",
-  "verified_at": "2026-11-16"
+  "status": "pending_remote_readback",
+  "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
+  "total_chapters": 43,
+  "total_visible_chars": 94588,
+  "combined_sha256": "ca3fd6bad59d97a204f3f5cf601b669466af1d5459cb3b804fed5d068e2c55eb"
 }

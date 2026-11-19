@@ -2,470 +2,463 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-16_作者第37—39章聊天原文归档版",
+  "current_version": "2026-11-19_第01—43章完整修订稿",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-16",
-    "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
-    "scope": "作者在本归档对话中直接粘贴第37—39章完整正文，按已确认的交稿即归档授权录入指定三章；旧第01—36章保持原状。",
-    "source_name": "2026-11-16本归档对话粘贴的第37—39章",
-    "source_format": "chat_text"
+    "date": "2026-11-19",
+    "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
+    "scope": "作者指定所附Word第01—43章完整修订稿归档。",
+    "source_name": "倚天：我宋青书，执掌武当_第01—43章完整修订稿.docx",
+    "source_format": "docx",
+    "source_sha256": "00758a683ead768d81534797a3a8bc2050abceacb0b337930a7f57dbf83495c5"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 39,
-  "total_visible_chars": 87344,
+  "last_archived_chapter": 43,
+  "total_visible_chars": 94588,
   "chapters": [
     {
       "number": 1,
       "title": "三叔等不了我长大",
       "path": "正文/第01章_三叔等不了我长大.md",
-      "version": "2026-11-04作者授权局修版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2359,
-      "sha256": "8cb7f415f9c52e3ccb7902e3f47be33648c38f175bded3924ab81b3812ceb63e",
-      "source_file_bytes": 7259,
-      "normalized_body_sha256": "961ce60a2d2cfd68377f24bc4f432c7dad9c13cff6b0d22b6db8d58e9ba683e9",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2068,
+      "sha256": "ddccd6052951c4a52438f87f5d4c549e2603ba543017b3bf2ab7c33f3ce653ba",
+      "normalized_body_sha256": "b118b6ebce48d54bc20f4dbe864b675f892c5ee0a8ab96a11e97dc8c90b3d8e7"
     },
     {
       "number": 2,
       "title": "八年内力，来得正好",
       "path": "正文/第02章_八年内力，来得正好.md",
-      "version": "2026-11-04作者授权局修版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2380,
-      "sha256": "fed0637d6c19f13345741799878433c5d4b25e73dc16c846f90b7f1067587609",
-      "source_file_bytes": 7307,
-      "normalized_body_sha256": "50bcedc14ef5920675cfd687eaec57b1d0558f72f472e27aac69a875c1843500",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2250,
+      "sha256": "1ee56a269f8e587cfb066d6e5c1521ffefab691f576114943cd22e71b2e52f5c",
+      "normalized_body_sha256": "c5fc87498e0729b0ae57970c40cb7c67a91f24405c87bad3093e2a84a8a814cb"
     },
     {
       "number": 3,
       "title": "哪来的武当六侠？",
       "path": "正文/第03章_哪来的武当六侠？.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2300,
-      "sha256": "1f022f6b93473f145ab60de0e1b59bc324370f561d59658307838b45eef4266a",
-      "source_file_bytes": 7078,
-      "normalized_body_sha256": "240799255982d0e5d6f9dba1fce3739c55b2dd413e87ea7185222bb5765e6b0a",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2146,
+      "sha256": "ce7c8e225f22c3c7bbc97916515037b31aad0e3d20230778ee15c28e925324d8",
+      "normalized_body_sha256": "f61f3ed43db7f8fc6f82abf4e0ab410d0e33103ef9354086a25cbcb0771a6e59"
     },
     {
       "number": 4,
       "title": "抢命",
       "path": "正文/第04章_抢命.md",
-      "version": "2026-11-04作者授权局修版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2318,
-      "sha256": "bbc9ad26996059a823afe042067b893dfefc86f2fe398deb83ad5a727536d594",
-      "source_file_bytes": 7098,
-      "normalized_body_sha256": "9984540deb67e462da3da526af2f6b81b981f7702bdbe9872906ca52ed7132a4",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2181,
+      "sha256": "01c370712c6a68fad95d46258d01ad84334f7703b05b1f172e2581cfdb640ddc",
+      "normalized_body_sha256": "4837b0777571d834836d353252084227a8bb2ebe2ad1e54a573643957e92dc8d"
     },
     {
       "number": 5,
       "title": "英雄也要爹抱",
       "path": "正文/第05章_英雄也要爹抱.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2140,
-      "sha256": "1e61acef516ec14e7cd3717cebde311764a3de599c90089319f52cc334fe700b",
-      "source_file_bytes": 6572,
-      "normalized_body_sha256": "97352f0512e910039a6c3d96398ee15557a9b49e0598d126ed27fbd5ee9712d9",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2082,
+      "sha256": "59d6508d935ab24c00e90ab2f23cc446c20d0081e8d8a179c97afe36e6b272d6",
+      "normalized_body_sha256": "718284fb827cd67e3a4d9836d0cd1e39847c91f4e1e5d4c0fca1e98af9a285c1"
     },
     {
       "number": 6,
       "title": "三叔的后半生，改了",
       "path": "正文/第06章_三叔的后半生，改了.md",
-      "version": "2026-11-04作者授权局修版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2304,
-      "sha256": "5cdc946dd34cb337d1e0eef0f59f3b949fc9c8c38416779d2355f408cdf507b7",
-      "source_file_bytes": 7096,
-      "normalized_body_sha256": "4804d7455b10cfedad397a5def13cd9a6b987a5d9297a1c12cb06d9e4ce4ac11",
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2279,
+      "sha256": "341ed7ff90b6f5eed9fae8908c64353248c51ed8f5a957612c50002c05467905",
+      "normalized_body_sha256": "ba4683a18f1b5de682253c943010ed6e6824596c3dadc8fcdb53f18057096963"
     },
     {
       "number": 7,
       "title": "我记得那场灭门",
       "path": "正文/第07章_我记得那场灭门.md",
-      "version": "2026-11-02作者归档版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2249,
-      "sha256": "a41b9cb63bc0c5a794238e80f45a710b5a7ef8bf788b00b7e79fa804a23447df",
-      "normalized_body_sha256": "d7aa0944c9a0297906131715ce069e9e35fe36fdcc6909c50ea3ad85ad7bac18",
-      "source_file_bytes": 6920,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2284,
+      "sha256": "3fcde77546221b6c2ec79591dbeb4cdacde58ceacb03747fe5f9d06518ab2335",
+      "normalized_body_sha256": "2fb87f97fcce617e38f801e1715f5761f684bc0b58fe13383fd25d0915b8f702"
     },
     {
       "number": 8,
       "title": "火光里的“张五侠”",
       "path": "正文/第08章_火光里的“张五侠”.md",
-      "version": "2026-11-04作者授权龙门动机局修",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2301,
-      "sha256": "d79387866697a0c722b7097306606669667772451a5273909c6c3b6133b7eb0f",
-      "normalized_body_sha256": "d1198f0980ebb9723358a13ab787046a3c35d1f9c0cf266a7ef7b3610e300c21",
-      "source_file_bytes": 7078,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2290,
+      "sha256": "f9e5781e094f4869698a8a3910c47dbe0be900b9e4c6808d0dddb3317930b9ad",
+      "normalized_body_sha256": "7722101fcad022ddd3b160fd03d8c13921ab557f219b61898ac9008d11da9ec2"
     },
     {
       "number": 9,
       "title": "八岁的守门人",
       "path": "正文/第09章_八岁的守门人.md",
-      "version": "2026-11-04作者授权局修版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2095,
-      "sha256": "21af62730c87ae83783a346cce52d535f46c36c71a4cf7dc7792c368cc73eb66",
-      "normalized_body_sha256": "740a9ac21d81496f92309a2b0f92783a913d6d99b229456572069fdd8fea8e84",
-      "source_file_bytes": 6437,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2088,
+      "sha256": "2921bf02338f07b67e9ab3b5c0405ae7fddf75a9d703197bfe41b62223f109d7",
+      "normalized_body_sha256": "0258ac6892f68c4c9cef88192126a70a6dfb299a21452b4a20936799ca41f8e4"
     },
     {
       "number": 10,
       "title": "烧不尽的龙门",
       "path": "正文/第10章_烧不尽的龙门.md",
-      "version": "2026-11-04作者确认第10章精简心理版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2121,
-      "sha256": "88da22b87c5a43cd08a07b189acd195ebe8d581a0d05371237714e9a96d7c0fb",
-      "normalized_body_sha256": "f86337b39177da06999dd422ef4a0ae207c9e858cbff4e92aa42b2a32cd7b2a7",
-      "source_file_bytes": 6499,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2067,
+      "sha256": "9a0ba77b36385b24c8ec76cfe10e229c0e6c25927041848e4ced80eeaaffeca9",
+      "normalized_body_sha256": "06785cab90574637acb219ff0920d3db49d35193fd7445e175cea8135ad0dddc"
     },
     {
       "number": 11,
       "title": "这一步，算我张翠山的",
       "path": "正文/第11章_这一步，算我张翠山的.md",
-      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 3149,
-      "sha256": "0c6345dd59a062dd4d3b561fd63f5832f48c4d4cb6e3aa4dd6008f33a43f0e69",
-      "normalized_body_sha256": "7758d0df2defc17e938983ab5a51fa73de5199746b4ec7606e0b6c66e3104654",
-      "source_file_bytes": 9675,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2133,
+      "sha256": "dea37ed5ac345ad2b22e050dd3019a8118fc99dada9c2a3d5ede7f65ff8094a3",
+      "normalized_body_sha256": "7f9d106086c861e6108b4592a35c62037ff79c0fc318f84268e3142fd4714dd2"
     },
     {
       "number": 12,
       "title": "救你，确有私心",
       "path": "正文/第12章_救你，确有私心.md",
-      "version": "2026-11-04作者授权交手脱身渔棚亲治局修",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2608,
-      "sha256": "084409e71e29a646b03a3b5ba9172ceac6aa44e9e9d4c3ce4da597e72363960c",
-      "normalized_body_sha256": "c97fd801ebc0488e7ccb1fc6963f1a7ff334fdeaa9bda009ab00914583bcd45f",
-      "source_file_bytes": 7983,
-      "title_version": "2026-11-04_章节命名Skill_v1.0全量更名"
+      "visible_chars": 2064,
+      "sha256": "d0b5cc7e8cc681d4347d78a27fbd8092de7a0092cebba8c39fe3fac5387845b7",
+      "normalized_body_sha256": "bfbaea86543ef704055874376baa3d69902039d5abb53e184dcf1a400d09fe05"
     },
     {
       "number": 13,
       "title": "龙门还有人作证",
       "path": "正文/第13章_龙门还有人作证.md",
-      "version": "2026-11-05作者Word精简版",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2319,
-      "sha256": "0d2c250d6f36c51b65b37c524d89f2f6ac4bff29afa0719d5f5f10c2443b5fd2",
-      "normalized_body_sha256": "b22f1a9464bb8874d03fa17c09f718923fb1a76705fa566f7429128d2720b44b",
-      "source_file_bytes": 7103
+      "visible_chars": 2295,
+      "sha256": "180619734c56572e4ea2ae993ecf9c26f3d3f67127f4a6aef5b6d4e947bbfbd4",
+      "normalized_body_sha256": "f9d73a44b5f8e1bfa2fc1b47b082800519b49e1d4f09277a534b26dff7200845"
     },
     {
       "number": 14,
       "title": "五叔不在，三叔还在",
       "path": "正文/第14章_五叔不在，三叔还在.md",
-      "visible_chars": 2244,
-      "source_file_bytes": 6889,
-      "sha256": "f83a38576bd9d4f52d5dc3028e48ad6ad3ea91cf00c9231b6e8d2bdc9fc08b6e",
-      "normalized_body_sha256": "e5617773b152a5ae2b761651211d4f95c79b2af8cff5162a1855bf653c7cc6ff",
-      "version": "2026-11-06作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2214,
+      "sha256": "41edf62abd0d8972b39c37a6ecbf9f12bc2d7c6b4351e507bf6a570954820dc1",
+      "normalized_body_sha256": "f0da12969224cfc9a83fe1c76f8ca53c0a9e9df787d42927c9c4bd5a4e77f2ec"
     },
     {
       "number": 15,
       "title": "三叔，这回不用人扶了",
       "path": "正文/第15章_三叔，这回不用人扶了.md",
-      "visible_chars": 2098,
-      "source_file_bytes": 6452,
-      "sha256": "ab3a543b6680915d4944f679a328ba27f3f24dfc96aa82318cc404040fc24a1c",
-      "normalized_body_sha256": "e1f2f572ce9d41eb8c14916685c5e8941a76aca2b86cea803912e31e2fa038a6",
-      "version": "2026-11-06作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2038,
+      "sha256": "5c55cddde757a2e558f8d013fb6d2cf8e94975545e09b10914e8e41c2b2c529c",
+      "normalized_body_sha256": "0361285d3abdd4f8882b5ef49b3cb3f6c5dd4c2631ce2088c5c57136e6dd2111"
     },
     {
       "number": 16,
       "title": "太师父，我找到一条练武的路",
       "path": "正文/第16章_太师父，我找到一条练武的路.md",
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
       "visible_chars": 2142,
-      "source_file_bytes": 6584,
-      "sha256": "53307b6b3800ccb30b786bb6787746746182331e1558618f7cfd6335e82e53ea",
-      "normalized_body_sha256": "6283bf38a21415c92b2f24489c990f304b63d3e4a226c6ec42bee1ad2053847d",
-      "version": "2026-11-06作者原文归档",
-      "status": "authorized_current"
+      "sha256": "5a40ce02908e3c17f826e65c76c63d00dc0caa1b90767710af79e86bad696755",
+      "normalized_body_sha256": "c68ae028402cd59fcc44ae38b3da4cdfcfd030a92f68fe1c322bbb81854534ba"
     },
     {
       "number": 17,
       "title": "九阳，我要自己去取",
       "path": "正文/第17章_九阳，我要自己去取.md",
-      "visible_chars": 2257,
-      "source_file_bytes": 6950,
-      "sha256": "9f8f5f281f0031fa72b62e1d81671b972a4bbc5f88920a3148811d79e672805c",
-      "normalized_body_sha256": "739ceb12669cf1625c140b787b46cb8690cdd1f8b32328c1a104eaecadcdf341",
-      "version": "2026-11-06作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2283,
+      "sha256": "7f002c70cac1ff88850a3c80c525e3694c7da1e23c2ced311ebb380d75db7b95",
+      "normalized_body_sha256": "1875eb58d600c388c79a457fbce96c3e6e6e3c67bb6dbe765481c3f92a937aab"
     },
     {
       "number": 18,
       "title": "那个白衣人，一直跟着她",
       "path": "正文/第18章_那个白衣人，一直跟着她.md",
-      "visible_chars": 2249,
-      "source_file_bytes": 6928,
-      "sha256": "bb804add36d7102ec266b676b6ab4c125cf2aec5e3da3c8e5eb341e20e2fa1e8",
-      "normalized_body_sha256": "1661669546f3f030b8350307ec71eefe6bd1f2632aea799d60e5c3ad5579a8fe",
-      "version": "2026-11-10作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2287,
+      "sha256": "ac99de152455497d044b605720c0c8af5b6a5853109ec9b4e6614a80491333d3",
+      "normalized_body_sha256": "c0c64d8014153f3b9c4677473b2e74419e7d2540cf30e4b90402e8ff64485848"
     },
     {
       "number": 19,
       "title": "杨逍，你带不走她",
       "path": "正文/第19章_杨逍，你带不走她.md",
-      "visible_chars": 2188,
-      "source_file_bytes": 6720,
-      "sha256": "4cf5b14b55bd37beb13272e6d3d0c47e4fcb4ce916067b85a5ae39a49a4c2a22",
-      "normalized_body_sha256": "600c23b69640b779e93c3e8c64c7fb0358671431f6bd807a61ff476623585cd3",
-      "version": "2026-11-10作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2225,
+      "sha256": "749f1c43b7a5eaea43dd36528744c4c2f89f1436cb44dd5d5c93d7c131928329",
+      "normalized_body_sha256": "6d0fb33cecf4de2c58aacd09440f68edd38f507b1b10b7eac73f40b1e6ccf111"
     },
     {
       "number": 20,
       "title": "婚约不是拿来还命的",
       "path": "正文/第20章_婚约不是拿来还命的.md",
-      "visible_chars": 2135,
-      "source_file_bytes": 6581,
-      "sha256": "2da7f4e5d20916c7d73da6832f0b8ae9feb27730b6b265b4d53d07f747746226",
-      "normalized_body_sha256": "972df9221855328939f93a034654b4370c64e323b227ce084242bd8f6c6e28a8",
-      "version": "2026-11-10作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2277,
+      "sha256": "6f58a87a9cef752197c72e591b8e9c3345ee6f3bb6e32b959679609368fb985a",
+      "normalized_body_sha256": "e0785d4e96187c00505e86429d05dc7879c85528a77c3996584896659ef6a760"
     },
     {
       "number": 21,
       "title": "客人只说来历练",
       "path": "正文/第21章_客人只说来历练.md",
-      "visible_chars": 2151,
-      "source_file_bytes": 6624,
-      "sha256": "75a69043635ee5f7e69fb4c8cf994ce3a066f037509eb4b8cb75569763f7592d",
-      "normalized_body_sha256": "0692acd115253eaec01536204a3ebc13626a2f5cdab892fbfab15e29bd10501b",
-      "version": "2026-11-10作者原文归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2219,
+      "sha256": "6913decaa0123a1c3a0fbb81184bedd9f389ad51bb436cb67dfec35a7f04c3f7",
+      "normalized_body_sha256": "2b2b9cb8d10ba6624b85d77cb1242df395f74d49b8c2bbf2bb7fd7976cb7bd30"
     },
     {
       "number": 22,
       "title": "一枝梅，压住长剑",
       "path": "正文/第22章_一枝梅，压住长剑.md",
-      "visible_chars": 2277,
-      "source_file_bytes": 6989,
-      "sha256": "e6b19849557b486ca15afe47c84d1251ec80d8d94c4c038427396095c264ea7f",
-      "normalized_body_sha256": "b6b6a1503b5e3e3b0970ddefeb35a255e825a7ee37a7b7c636a84366bf7b64a6",
-      "version": "2026-11-10作者追加修订版",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2267,
+      "sha256": "5b8f536eb39331fead918b34c33f55114892f053be8b23a938b365839138a444",
+      "normalized_body_sha256": "bffdebf5920a3638eb59745770d2dc67e960717d95d1ce893a376aa4fdd929dd"
     },
     {
       "number": 23,
       "title": "朱庄主，这条路我自己走",
       "path": "正文/第23章_朱庄主，这条路我自己走.md",
-      "visible_chars": 2096,
-      "source_file_bytes": 6469,
-      "sha256": "4dd15eb4cb972acc0f6c5fb706a782fc1a6fb1cded778095ef971dd764eb4f86",
-      "normalized_body_sha256": "e2d84c5e38d3543cb59b9a89a07af33566422d6d260e209f80c1fe93b7afa1d5",
-      "version": "2026-11-10作者整章替换版",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2217,
+      "sha256": "d4c2184b3ab165db1e57abbb3452c0f26eca729b067b92216b1657a5bd4f8c87",
+      "normalized_body_sha256": "cbd7718bb7d25e278ccf4851345f4466c91cd2889ccae985a3245fb0ba26e215"
     },
     {
       "number": 24,
       "title": "雪岭深处，别有天地",
-      "visible_chars": 2236,
-      "source_file_bytes": 6867,
-      "sha256": "d13cdff4bcfb979a7584962630c0a3f1804e708745b7651e75f7aaf73e8955d3",
-      "normalized_body_sha256": "8c67f0a261aa87d05f1b2cab53f2dfebdaf2b741b09888da513179f69d5ecdcc",
       "path": "正文/第24章_雪岭深处，别有天地.md",
-      "version": "2026-11-11作者完整TXT归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2249,
+      "sha256": "e810cb5f5adc0bc586a243692a11fc0dfac5979ef01437ff435fbbd48408f99a",
+      "normalized_body_sha256": "b52b8cf5a60cfcec765ebfed7b7547a81cd42fcb890df67692d54bd89b7f07a6"
     },
     {
       "number": 25,
       "title": "九阳真经，终于到手！",
-      "visible_chars": 2281,
-      "source_file_bytes": 7013,
-      "sha256": "b415f20120383e1d6945efc78b849e6ef9a4d523ef6cb860d98880cf27ea5423",
-      "normalized_body_sha256": "9ed22b07b5f9acdbbb59ca0e4ed84032b5e14f71580bd54a3b56e719c3c63051",
       "path": "正文/第25章_九阳真经，终于到手！.md",
-      "version": "2026-11-11作者完整TXT归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2287,
+      "sha256": "84e71dd3a0a3bd21f420380b73ce16ef0d89a4880940a0b9e7e3c53d586acee4",
+      "normalized_body_sha256": "29573cbf88ee4b84f476ac9c3b334e0382c532082d0f25a8d06ceaac8988f0d7"
     },
     {
       "number": 26,
       "title": "三年九阳，重返人间",
-      "visible_chars": 2193,
-      "source_file_bytes": 6719,
-      "sha256": "a412d813736d6d36a85916cab4634c0127bbf01698c4b088172092a23086b993",
-      "normalized_body_sha256": "71ccf7a73295d632f4b7464d98c3412f604aad1a725d25d9bde8a50c64c01ba9",
       "path": "正文/第26章_三年九阳，重返人间.md",
-      "version": "2026-11-11作者完整TXT归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2292,
+      "sha256": "3ed877cd35b73dfdaf318dcc0c77401fd35817b3ef21ba83e908d5f235eb7285",
+      "normalized_body_sha256": "7c8c5f959adc5e7c891e10cfff12887a83c4cdb15aae95bf60dbd049f2b8bfb6"
     },
     {
       "number": 27,
       "title": "朱庄主，这回你拦不住我",
-      "visible_chars": 2265,
-      "source_file_bytes": 6964,
-      "sha256": "3b31c9deb64870c182154af6b6f307a1fddd95ea02e9e42a89b795322a6fb7f8",
-      "normalized_body_sha256": "0eaeb408f582891ca6eecf73bb56f9cb55d1130391f7a6e815a502e4250a9f73",
       "path": "正文/第27章_朱庄主，这回你拦不住我.md",
-      "version": "2026-11-11作者完整TXT归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2294,
+      "sha256": "b36feb7b39f0b333fe13dbd73591d0911a7bad0a29a6b1903e3895daeea19717",
+      "normalized_body_sha256": "afcaf873b8e00d578131fc91d0aa51e4b0569a2eaadb19e137e7417acaa74483"
     },
     {
       "number": 28,
       "title": "青书，回来就好",
-      "visible_chars": 2298,
-      "source_file_bytes": 7063,
-      "sha256": "55e2541c8949fc545cd6772f450d49df0e98ccf553423914e66f539187cf4c7f",
-      "normalized_body_sha256": "7fbd1505dd2e25a92ded88b60f808f5a21c858fb91e6b5cac3d6483f86c4126a",
       "path": "正文/第28章_青书，回来就好.md",
-      "version": "2026-11-11作者完整TXT归档",
-      "status": "authorized_current"
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2291,
+      "sha256": "a5e62cfff48b90921c6f7b14194b416093d06201e83aa7b79c93f0f4a7ef60d6",
+      "normalized_body_sha256": "c69c79261b3c5003ff03aa720a1a541aa6d696a7b84f29544c0e1904c10a9aea"
     },
     {
       "number": 29,
       "title": "九阳，不止我一个人练",
       "path": "正文/第29章_九阳，不止我一个人练.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2211,
-      "source_file_bytes": 6779,
-      "sha256": "72c399baf1100581fd2a1fac74852db590d200d718c7191570baf50097d20b4e",
-      "normalized_body_sha256": "5ec518256599da047e67195effd6121c3aebef21f0679e823f547f6eb91b7a07"
+      "visible_chars": 2201,
+      "sha256": "2450dc74cad595959aa5bfbd4d3d5b08abd70ea192cd68f70a85eb945eddc4a4",
+      "normalized_body_sha256": "4af3271f8211d092c64cfec42fea88172292d9f0070145d5d8bb7f7ccec6c6a1"
     },
     {
       "number": 30,
       "title": "五叔还没有回家",
       "path": "正文/第30章_五叔还没有回家.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2152,
-      "source_file_bytes": 6595,
-      "sha256": "9d1eff39d42f5bcf83e17ffd0a4582c4195597a7c7a3188474f1c5a53331783d",
-      "normalized_body_sha256": "c299fea748a7ae90ccae9ecb40831a23f3ddf4c8ff27cfb16a767528041908cc"
+      "visible_chars": 2151,
+      "sha256": "744129f9f580c3073ef2b626b8d220e00af80d5e53153e28c3119a8efb8f379e",
+      "normalized_body_sha256": "a8493280e14cb1a7493b3495d1a460848d2cfce6136398a75a2654a2b802c267"
     },
     {
       "number": 31,
       "title": "谁在找白龟寿？",
       "path": "正文/第31章_谁在找白龟寿？.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2142,
-      "source_file_bytes": 6563,
-      "sha256": "15cc44260db1e626c865f244220b7816cb4bdf5a36e73fd406a47288d76d9ba2",
-      "normalized_body_sha256": "426c83aee7628d3ae9a8a509689d616a9fac4946ba8597ae64d2a8f4883ce796"
+      "visible_chars": 2121,
+      "sha256": "171d95d275819377af5918595c9339092149020c610d8ce35ccf6b9d634cf851",
+      "normalized_body_sha256": "0d8ce2d18d69b5278c406b2c9ac046fa4ec41cb15e2da44fe8bf2884e2a934c0"
     },
     {
       "number": 32,
       "title": "彭和尚为什么救他",
       "path": "正文/第32章_彭和尚为什么救他.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2136,
-      "source_file_bytes": 6568,
-      "sha256": "202f5a1e2d9329bfad97403deb509c487244ac76d1eb116ba6e291bd41eef62f",
-      "normalized_body_sha256": "7ed3e58b5e756509f1e9092e8a0c92766ccda145c12e06821181edb45d0ed474"
+      "visible_chars": 2128,
+      "sha256": "9624acea4ff280bb03bdda250342e14e1ed21f8422f11875785822ed60ad1fb3",
+      "normalized_body_sha256": "fe7681a875d48ac9d3011d26b4968673c37dbbb7acb90c28dd5d0f25629dd765"
     },
     {
       "number": 33,
       "title": "你们认得武当的剑吗？",
       "path": "正文/第33章_你们认得武当的剑吗？.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2074,
-      "source_file_bytes": 6378,
-      "sha256": "05f6337f6aa6328a25ee78c73e2ba090f7f1199dbf58c71bf9383b9b287170e1",
-      "normalized_body_sha256": "9a8e9213adc5be5bde1764fe12b401685266b8e16d6c11580c01cc1b4ae6d259"
+      "visible_chars": 2123,
+      "sha256": "373f2b9dda9bdd2f4ab36c65b2a21661c284f804af95e35dfd3655638e58f007",
+      "normalized_body_sha256": "995609d4bdff524fcca29b2f2d03194e6eafc73efec15494d2de2908c828ad4b"
     },
     {
       "number": 34,
       "title": "人救下来，才算赢",
       "path": "正文/第34章_人救下来，才算赢.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2121,
-      "source_file_bytes": 6509,
-      "sha256": "f753b4dc75b49bcebbb4a42cb55b2f79bba1ea51a7cd6c30dcbbe4ce83c01a4e",
-      "normalized_body_sha256": "a0ee21a6099a9d5451fd5da91a899e18cde7ddb5770aaf5aa43ce1c8430c63bf"
+      "visible_chars": 2216,
+      "sha256": "2b86bb20cc79e530e88ec0e629f96044cce811e12b5e2adb3d8b9e40d90980c1",
+      "normalized_body_sha256": "8616c405488dbd816c9746fce7b19fdb5daa35191579c3708250a185642012f5"
     },
     {
       "number": 35,
       "title": "谁的仇，找谁算",
       "path": "正文/第35章_谁的仇，找谁算.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2201,
-      "source_file_bytes": 6768,
-      "sha256": "8a4aa192889d96ab3197f82d6d6b7b7ab1d9b9d6359876d8f898a0fede4b032e",
-      "normalized_body_sha256": "24ab65e952944435f58a56a600f55b790fdcb95b703be6dc541d9b8755d9ab93"
+      "visible_chars": 2285,
+      "sha256": "726ddaca43fb21f66b78c081da0e9f44e982b9db95842b7edfc3cab6f7c17c16",
+      "normalized_body_sha256": "6bc05537e6d062e119f7abb282ac41a28eb18d7acf7d24ba0d7541f4803640a1"
     },
     {
       "number": 36,
       "title": "武当宋青书",
       "path": "正文/第36章_武当宋青书.md",
-      "version": "2026-11-15作者完整TXT归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2289,
-      "source_file_bytes": 7002,
-      "sha256": "6f2694c63db057dbd607364036fafd9a5c9fd8eec2ded5181fd230b444a3316a",
-      "normalized_body_sha256": "d215d79428cad955d183fc880c1b65f58ad115bf023791c6172c2a00ff086bff"
+      "visible_chars": 2287,
+      "sha256": "ca687639b38766622f2921004f6154d467cd3cb610e6eef3deb9c1f6ae98e102",
+      "normalized_body_sha256": "54f507664a2ac469491f9c38814d1178123702dee6f11320a96be3b694b9981d"
     },
     {
       "number": 37,
       "title": "六叔终于成婚",
       "path": "正文/第37章_六叔终于成婚.md",
-      "version": "2026-11-16作者聊天原文归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2101,
-      "source_file_bytes": 6453,
-      "sha256": "c86f0e6d55ddff1bcc9154559d5e8d40eee7e8fc0ee885cebaf49d3a1c034430",
-      "normalized_body_sha256": "f9a956888ea3d71ec110d78cb9d64877ca667500ecf4be5f61a3376ad1e6ef7b"
+      "visible_chars": 2088,
+      "sha256": "f6b0235b05c31c2da6bf4748aa1e163ec80125bc297ffb5f2f9ab00568de1ee1",
+      "normalized_body_sha256": "0a41711cb1d782cbac6a75ce37e8916bc23f60a2453ae0d9f622a6f6fd013b19"
     },
     {
       "number": 38,
       "title": "这封信，我来回",
       "path": "正文/第38章_这封信，我来回.md",
-      "version": "2026-11-16作者聊天原文归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2122,
-      "source_file_bytes": 6509,
-      "sha256": "bf62395d96b399dfafda1f745c3c4a31941a56ee0b77ae13bc834d93f78c0f44",
-      "normalized_body_sha256": "477c25fc17608070ffd7a89c70a9711ae7e5387841a261b7bd4e5bd1a198fccd"
+      "visible_chars": 2134,
+      "sha256": "ab755f6f9a1e2d06d31c1cf6e93f32e9eabee7f738a638ce7406edb0edec9d06",
+      "normalized_body_sha256": "458fbe4cca4812aca9ee65d07c7db9246b34ab028bdc98e309c32279ffb6ab16"
     },
     {
       "number": 39,
       "title": "东海寻人",
       "path": "正文/第39章_东海寻人.md",
-      "version": "2026-11-16作者聊天原文归档",
+      "version": "2026-11-19作者完整修订稿",
       "status": "authorized_current",
-      "visible_chars": 2042,
-      "source_file_bytes": 6258,
-      "sha256": "4631222a1227eb7b708054788907a384c6cc50a28e482ff7e8f6bf07c5a82514",
-      "normalized_body_sha256": "6f01ba3d1a54961043a9d63f17b1183c8d3a646e10455de3a80deec4c093c989"
+      "visible_chars": 2099,
+      "sha256": "c15175c7903d81d3049539ce57e72d1d28c4d1153ad8df82aed687f9d68f9a49",
+      "normalized_body_sha256": "d45755927b98f02091d5e9a122fdbcadad4e8cf6fc20534832e7fa35881a2963"
+    },
+    {
+      "number": 40,
+      "title": "这人，我护着",
+      "path": "正文/第40章_这人，我护着.md",
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2265,
+      "sha256": "04dc28ed116816978ec01ca81dcb07c50d528b065e7f50c6989af89ffaafa593",
+      "normalized_body_sha256": "46e5928be9f1337d4b0e4bc28786df9e426a70295289c401c007bcbc745e3dc6"
+    },
+    {
+      "number": 41,
+      "title": "五叔，终于回来了！",
+      "path": "正文/第41章_五叔，终于回来了！.md",
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2270,
+      "sha256": "2528a4c6e276ea025cadf40be9bb66862472cbd5d1bcc555119fcae06a2b8e01",
+      "normalized_body_sha256": "b5f73c6dd11f2d95749683e1af0e50c2d52b2c3f1134b056cb40a94991d31ba0"
+    },
+    {
+      "number": 42,
+      "title": "先让五叔歇一歇",
+      "path": "正文/第42章_先让五叔歇一歇.md",
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2143,
+      "sha256": "cc357f4f401211fe42797a608b25738cd6a5d9e8263487a785f71cf702601a78",
+      "normalized_body_sha256": "8171fcf5cda42a26cc7c203e67aba3a8637b919dcba0f0ef3300a61c2ad3a593"
+    },
+    {
+      "number": 43,
+      "title": "话要活着说清楚",
+      "path": "正文/第43章_话要活着说清楚.md",
+      "version": "2026-11-19作者完整修订稿",
+      "status": "authorized_current",
+      "visible_chars": 2268,
+      "sha256": "25ad25d92fee899b4b4971652c7cf020cb58c23fdc52c037ae1ef3d6efff2ea0",
+      "normalized_body_sha256": "2a1bcf142b4b5c259fb0a7ad80208f922ed762c1cd5967f7d9ee608b313a74cd"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "74eb6630c78c87222e3a83a59c8c2853a0472754193d4abff2ccd120020cb853"
+    "sha256": "ca3fd6bad59d97a204f3f5cf601b669466af1d5459cb3b804fed5d068e2c55eb"
   },
-  "content_version": "01—36沿用此前正式版；37—39采用2026-11-16作者本对话所贴全文",
+  "content_version": "第01—43章采用作者交付的完整修订稿",
   "content_authorization": {
-    "date": "2026-11-16",
-    "record": "versions/2026-11-16_第37—39章作者聊天原文归档记录.md",
-    "scope": "新增37—39章并同步派生记录；40章以后未采用、87章以后暂停。"
+    "date": "2026-11-19",
+    "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
+    "scope": "作者指定所附Word第01—43章完整修订稿归档。",
+    "source_name": "倚天：我宋青书，执掌武当_第01—43章完整修订稿.docx",
+    "source_format": "docx",
+    "source_sha256": "00758a683ead768d81534797a3a8bc2050abceacb0b337930a7f57dbf83495c5"
   }
 }
