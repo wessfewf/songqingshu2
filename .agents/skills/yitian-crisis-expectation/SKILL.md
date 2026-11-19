@@ -17,7 +17,7 @@ description: 为 songqingshu2 的阶段方向、情节主干、章节框架与�
 
 阶段方向、下一章构思、连续章节规划、施工卡、剧情改线、后续讨论，默认由 [plot-planning](../yitian-plot-planning/SKILL.md) 加载本技能；不必等用户再次说“制造紧迫感”。用户指出剧情平、没有大事、路上全是能力证明、消息很多但不想看下一章时，必须用本技能定位事件结构问题。
 
-本技能是专项，不是第二个主规划。唯一交付仍由 plot-planning 汇总；Pro与Work按原工作流负责不同粒度，章节分配形成后，[serial-pacing](../yitian-serial-pacing/SKILL.md) 只复核重复、节奏与回报位置。共用资料和已完成检查直接复用。
+本技能是专项，不是第二个主规划。Chat通过 plot-planning 汇总唯一方案，Work按需独审；章节分配形成后，[serial-pacing](../yitian-serial-pacing/SKILL.md) 只复核重复、节奏与回报位置。共用资料和已完成检查直接复用。
 
 首次使用读本文件和 [宋青书项目适配](references/project-profile.md)。设计新阶段、重构路途或需要比较机制时，从 [原著案例库](references/canon-cases.md) 选相关案例；无需每章通读五十条。审查使用 [审查与交付](references/audit-and-handoff.md)。同会话文件未变可复用，但不能只看技能名便声称用过方法。
 
