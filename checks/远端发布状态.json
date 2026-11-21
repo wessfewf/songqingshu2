@@ -1,10 +1,23 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
   "total_chapters": 46,
   "total_visible_chars": 101263,
   "combined_sha256": "5f715bc926451c2604abc7a52e8ba9a21790a61a83478525ecf4117012dce230",
-  "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
+  "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557",
+  "remote_commit": "0e7c98be85ada9f3345692e93489c5d95d9e72e7",
+  "content_commit": "0e7c98be85ada9f3345692e93489c5d95d9e72e7",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-21",
+  "verified_new_chapters": [
+    44,
+    45,
+    46
+  ],
+  "verified_nonempty_lines_including_headings": 164,
+  "prior_43_chapters_sha256_unchanged": true,
+  "remote_check_project": "PASS"
 }
