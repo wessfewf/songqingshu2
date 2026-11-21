@@ -2,19 +2,17 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-21_沿江归途第44—46章",
+  "current_version": "2026-11-21_系统奖励与铜陵擒拿回填",
   "archive_status": "authorized_current",
   "authorization": {
     "date": "2026-11-21",
-    "scope": "作者指定第44—46章完整正文候选稿TXT归档。",
-    "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
-    "source_format": "txt",
-    "source_name": "第44—46章_完整正文候选稿.txt",
-    "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
+    "scope": "作者确认四次结算方案并要求按正式第46章进度修订，正文变更限定为第36、40、44章。",
+    "record": "versions/2026-11-21_第36、40、44章奖励回填记录.md",
+    "base_commit": "abe2f4f47258724241973d81cf367cf9db73904c"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
   "last_archived_chapter": 46,
-  "total_visible_chars": 101263,
+  "total_visible_chars": 101834,
   "chapters": [
     {
       "number": 1,
@@ -370,11 +368,11 @@
       "number": 36,
       "title": "武当宋青书",
       "path": "正文/第36章_武当宋青书.md",
-      "version": "2026-11-19作者完整修订稿",
+      "version": "2026-11-21_系统奖励与铜陵擒拿回填",
       "status": "authorized_current",
-      "visible_chars": 2287,
-      "sha256": "ca687639b38766622f2921004f6154d467cd3cb610e6eef3deb9c1f6ae98e102",
-      "normalized_body_sha256": "54f507664a2ac469491f9c38814d1178123702dee6f11320a96be3b694b9981d"
+      "visible_chars": 2668,
+      "sha256": "30ad4503b3088f72a2a68f515b36d69bda3d26204fbaf78db62ce03ec765a7d6",
+      "normalized_body_sha256": "5b880679289762c57df9d5f45f0a5a9556b522714b44bea55da66ef39a58842a"
     },
     {
       "number": 37,
@@ -410,11 +408,11 @@
       "number": 40,
       "title": "这人，我护着",
       "path": "正文/第40章_这人，我护着.md",
-      "version": "2026-11-19作者完整修订稿",
+      "version": "2026-11-21_系统奖励与铜陵擒拿回填",
       "status": "authorized_current",
-      "visible_chars": 2265,
-      "sha256": "04dc28ed116816978ec01ca81dcb07c50d528b065e7f50c6989af89ffaafa593",
-      "normalized_body_sha256": "46e5928be9f1337d4b0e4bc28786df9e426a70295289c401c007bcbc745e3dc6"
+      "visible_chars": 2454,
+      "sha256": "bd463c1d488d0bfa55b40a0180678d876520bba85032378842f1542f925f25e3",
+      "normalized_body_sha256": "51a5309c3729f14db0bc92440b4ab3d39299463a306ba09db98aba0129f6e55f"
     },
     {
       "number": 41,
@@ -450,11 +448,11 @@
       "number": 44,
       "title": "青书哥哥，陪我去看蛇",
       "path": "正文/第44章_青书哥哥，陪我去看蛇.md",
-      "version": "2026-11-21作者TXT归档",
+      "version": "2026-11-21_系统奖励与铜陵擒拿回填",
       "status": "authorized_current",
-      "visible_chars": 2145,
-      "sha256": "ac122112b2febfe1741101aa0e833b2bb79a58313e8d3af3a410af7b61e1947a",
-      "normalized_body_sha256": "7a2c710b9f2fd14276ec71b2328735b48cda51728f0c5c1310e250532312e2e5"
+      "visible_chars": 2146,
+      "sha256": "ce5d6c44c85c300d932a1505b295b455be7d8bf5fbbd90fe2503b1570c77b9c0",
+      "normalized_body_sha256": "fe400bc713456a2d949315a12c4ed6caa171f9f176ffd997a8b1039029389102"
     },
     {
       "number": 45,
@@ -480,15 +478,13 @@
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "5f715bc926451c2604abc7a52e8ba9a21790a61a83478525ecf4117012dce230"
+    "sha256": "abb21ba425d2aa6ad25462829bf4001fb667ede58b542f9fd36a4d9b62d90b6b"
   },
-  "content_version": "第01—43章沿用11月19日正式版，第44—46章采用作者本轮交付TXT。",
+  "content_version": "以正式01—46章为底稿，第36、40、44章按作者确认的系统奖励方案修订。",
   "content_authorization": {
     "date": "2026-11-21",
-    "scope": "作者指定第44—46章完整正文候选稿TXT归档。",
-    "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
-    "source_format": "txt",
-    "source_name": "第44—46章_完整正文候选稿.txt",
-    "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
+    "scope": "作者确认四次结算方案并要求按正式第46章进度修订，正文变更限定为第36、40、44章。",
+    "record": "versions/2026-11-21_第36、40、44章奖励回填记录.md",
+    "base_commit": "abe2f4f47258724241973d81cf367cf9db73904c"
   }
 }
