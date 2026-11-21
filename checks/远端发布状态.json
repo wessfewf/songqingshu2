@@ -1,18 +1,10 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
-  "total_chapters": 43,
-  "total_visible_chars": 94588,
-  "combined_sha256": "ca3fd6bad59d97a204f3f5cf601b669466af1d5459cb3b804fed5d068e2c55eb",
-  "date": "2026-11-19",
-  "remote_commit": "56bc0ffe371b49f6ff75888a4d94d08189c2cf45",
-  "content_commit": "56bc0ffe371b49f6ff75888a4d94d08189c2cf45",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "source_sha256": "00758a683ead768d81534797a3a8bc2050abceacb0b337930a7f57dbf83495c5",
-  "verified_chapters": 43,
-  "verified_nonempty_paragraphs_including_headings": 2732,
-  "remote_check_project": "PASS"
+  "status": "pending_remote_readback",
+  "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
+  "total_chapters": 46,
+  "total_visible_chars": 101263,
+  "combined_sha256": "5f715bc926451c2604abc7a52e8ba9a21790a61a83478525ecf4117012dce230",
+  "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
 }

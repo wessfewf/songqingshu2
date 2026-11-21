@@ -2,19 +2,19 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-19_第01—43章完整修订稿",
+  "current_version": "2026-11-21_沿江归途第44—46章",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-19",
-    "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
-    "scope": "作者指定所附Word第01—43章完整修订稿归档。",
-    "source_name": "倚天：我宋青书，执掌武当_第01—43章完整修订稿.docx",
-    "source_format": "docx",
-    "source_sha256": "00758a683ead768d81534797a3a8bc2050abceacb0b337930a7f57dbf83495c5"
+    "date": "2026-11-21",
+    "scope": "作者指定第44—46章完整正文候选稿TXT归档。",
+    "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
+    "source_format": "txt",
+    "source_name": "第44—46章_完整正文候选稿.txt",
+    "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 43,
-  "total_visible_chars": 94588,
+  "last_archived_chapter": 46,
+  "total_visible_chars": 101263,
   "chapters": [
     {
       "number": 1,
@@ -445,20 +445,50 @@
       "visible_chars": 2268,
       "sha256": "25ad25d92fee899b4b4971652c7cf020cb58c23fdc52c037ae1ef3d6efff2ea0",
       "normalized_body_sha256": "2a1bcf142b4b5c259fb0a7ad80208f922ed762c1cd5967f7d9ee608b313a74cd"
+    },
+    {
+      "number": 44,
+      "title": "青书哥哥，陪我去看蛇",
+      "path": "正文/第44章_青书哥哥，陪我去看蛇.md",
+      "version": "2026-11-21作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2145,
+      "sha256": "ac122112b2febfe1741101aa0e833b2bb79a58313e8d3af3a410af7b61e1947a",
+      "normalized_body_sha256": "7a2c710b9f2fd14276ec71b2328735b48cda51728f0c5c1310e250532312e2e5"
+    },
+    {
+      "number": 45,
+      "title": "六舟横江",
+      "path": "正文/第45章_六舟横江.md",
+      "version": "2026-11-21作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2238,
+      "sha256": "d773d4b909a49f3145aa8a4d4cc40f6f936f50533cf8a271c2a236b0b3dfe4ef",
+      "normalized_body_sha256": "8025d9d66013e7d9818ad820889e571cc7d303afff32bfd728c0b04021110f21"
+    },
+    {
+      "number": 46,
+      "title": "二伯，我求你一件事",
+      "path": "正文/第46章_二伯，我求你一件事.md",
+      "version": "2026-11-21作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2292,
+      "sha256": "b794a3480a794fd024a34c13b0cc5b817b9997a956268661c09c2e1d8e8fb7d7",
+      "normalized_body_sha256": "a06b9579ac8a2831437aca2a156503beb290ef29cdb00586dbe45036a9ed1b46"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "ca3fd6bad59d97a204f3f5cf601b669466af1d5459cb3b804fed5d068e2c55eb"
+    "sha256": "5f715bc926451c2604abc7a52e8ba9a21790a61a83478525ecf4117012dce230"
   },
-  "content_version": "第01—43章采用作者交付的完整修订稿",
+  "content_version": "第01—43章沿用11月19日正式版，第44—46章采用作者本轮交付TXT。",
   "content_authorization": {
-    "date": "2026-11-19",
-    "record": "versions/2026-11-19_第01—43章完整修订稿归档记录.md",
-    "scope": "作者指定所附Word第01—43章完整修订稿归档。",
-    "source_name": "倚天：我宋青书，执掌武当_第01—43章完整修订稿.docx",
-    "source_format": "docx",
-    "source_sha256": "00758a683ead768d81534797a3a8bc2050abceacb0b337930a7f57dbf83495c5"
+    "date": "2026-11-21",
+    "scope": "作者指定第44—46章完整正文候选稿TXT归档。",
+    "record": "versions/2026-11-21_第44—46章沿江归途归档记录.md",
+    "source_format": "txt",
+    "source_name": "第44—46章_完整正文候选稿.txt",
+    "source_sha256": "402938a018bb39c27f32f4dfb4b62125882be4c826b12b7590a25cd1d4b82557"
   }
 }
