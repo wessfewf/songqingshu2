@@ -38,7 +38,7 @@ Skill维护任务须读取[Skill修改日志规范](../../docs/skill-change-log/
 | [对白](yitian-dialogue-writing/SKILL.md) | 成段交流与多人信息；普通回答不机械扩成互怼 |
 | [危机与期待](yitian-crisis-expectation/SKILL.md) | 实际构思默认追加；危机、画外推进和成果兑现使用本库project-profile |
 | [连续节奏](yitian-serial-pacing/SKILL.md) | 连续事件分配、压力与回报、场景同构和无效拖延 |
-| [武侠文风](yitian-jinyong-style/SKILL.md) | 完整正文与明确文风任务；保留传统13部分及原创正例，叠加本库fanqie-wuxia |
+| [武侠文风](yitian-jinyong-style/SKILL.md) | 完整正文与明确文风任务；规划或比较详略方法涉及“跟谁看、从哪个动作放慢、反应写到哪里收”时，按需查叙述距离、详略与收束小节 |
 
 危机 [50条原著案例](yitian-crisis-expectation/references/canon-cases.md) 是可复用研究，不是必须复刻的情节清单。文风 [SOURCE](yitian-jinyong-style/references/SOURCE.md)、对白来源锁和规划 [择优方法](yitian-plot-planning/references/choice-review.md) 保留历史来源；旧仓测试或旧应用结果不冒称本库已验证。
 
