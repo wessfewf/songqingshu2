@@ -1,15 +1,9 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "remote_commit": "e31d47abefc4868c29158bb3dbd0f5828d63fae9",
-  "content_commit": "e31d47abefc4868c29158bb3dbd0f5828d63fae9",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "verified_at": "2026-11-21",
-  "verified_revised_chapters": [36, 40, 44],
-  "record": "versions/2026-11-21_第36、40、44章奖励回填记录.md",
-  "total_chapters": 46,
-  "total_visible_chars": 101834,
-  "combined_sha256": "abb21ba425d2aa6ad25462829bf4001fb667ede58b542f9fd36a4d9b62d90b6b"
+  "status": "pending_remote_readback",
+  "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
+  "total_chapters": 51,
+  "total_visible_chars": 112701,
+  "combined_sha256": "8241afa5c61b070b6e33f0edc0f4e1e11195d5f2acf7258c62f9d373adc01a2c"
 }

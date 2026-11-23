@@ -2,17 +2,44 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-21_系统奖励与铜陵擒拿回填",
+  "current_version": "2026-11-23_第47—51章作者归档版",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-21",
-    "scope": "作者确认四次结算方案并要求按正式第46章进度修订，正文变更限定为第36、40、44章。",
-    "record": "versions/2026-11-21_第36、40、44章奖励回填记录.md",
-    "base_commit": "abe2f4f47258724241973d81cf367cf9db73904c"
+    "date": "2026-11-23",
+    "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
+    "scope": "作者指定第51章并确认采用第47—50章四份单章TXT，连续归档至第51章。",
+    "source_format": "txt",
+    "sources": [
+      {
+        "number": 47,
+        "name": "第47章_这一掌，我替无忌接了.txt",
+        "sha256": "b2e93a28b210a38e26e8bea0238d1d9bf19a3a6c57bd74a8b8ef005a1e43a3d2"
+      },
+      {
+        "number": 48,
+        "name": "第48章_明日，我给她停马.txt",
+        "sha256": "2dba30469aa8c533808769d473088a1e1c48b2faea7e5edcb5e1945b09d17ffb"
+      },
+      {
+        "number": 49,
+        "name": "第49章_爹刚才是不是写了个字？.txt",
+        "sha256": "1a49d9a805c0519e4480764a85ac28782955afd1ec63d473cc54182924306a63"
+      },
+      {
+        "number": 50,
+        "name": "第50章_求俞二侠一句话.txt",
+        "sha256": "2a6c10b1b5adbbaef376b3557823e489a4dc84100f82acc7d55f6de7bf08e6e4"
+      },
+      {
+        "number": 51,
+        "name": "第51章_弟妹，昨儿请的可有你.txt",
+        "sha256": "4801a47b2b07c5285aaabdfa5bb1ac356dce9a4b7b28f55ac288a8814ab5ac6f"
+      }
+    ]
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 46,
-  "total_visible_chars": 101834,
+  "last_archived_chapter": 51,
+  "total_visible_chars": 112701,
   "chapters": [
     {
       "number": 1,
@@ -473,18 +500,95 @@
       "visible_chars": 2292,
       "sha256": "b794a3480a794fd024a34c13b0cc5b817b9997a956268661c09c2e1d8e8fb7d7",
       "normalized_body_sha256": "a06b9579ac8a2831437aca2a156503beb290ef29cdb00586dbe45036a9ed1b46"
+    },
+    {
+      "number": 47,
+      "title": "这一掌，我替无忌接了",
+      "path": "正文/第47章_这一掌，我替无忌接了.md",
+      "version": "2026-11-23作者单章TXT",
+      "status": "authorized_current",
+      "visible_chars": 2185,
+      "sha256": "cf45cee1fb51cf3b2b7827bb8ab959339abbf98b0f1288c0b0c8e8918ac8cad7",
+      "normalized_body_sha256": "07e15c4ae6a7c7575a5ccc78fc1672ff07837e4db9f936625afecb0b7f425866"
+    },
+    {
+      "number": 48,
+      "title": "明日，我给她停马",
+      "path": "正文/第48章_明日，我给她停马.md",
+      "version": "2026-11-23作者单章TXT",
+      "status": "authorized_current",
+      "visible_chars": 2050,
+      "sha256": "7ffda3a66d5c12502f2a7eb5900e57cff10022f6769af17788f2b2d0b09f349b",
+      "normalized_body_sha256": "fa0d4024f8f0cd531244b8bc15cca2e6292c02b4c0fab50b66f35e1776753c78"
+    },
+    {
+      "number": 49,
+      "title": "爹刚才是不是写了个字？",
+      "path": "正文/第49章_爹刚才是不是写了个字？.md",
+      "version": "2026-11-23作者单章TXT",
+      "status": "authorized_current",
+      "visible_chars": 2150,
+      "sha256": "d00aeeb4c75fd24678aa73801acf70932910c60c59346dbdb23d2aeafa9107df",
+      "normalized_body_sha256": "b4f45fabe378b8af0912b8d7182dd7300a113775cdf954c82889e0a25774afaf"
+    },
+    {
+      "number": 50,
+      "title": "求俞二侠一句话",
+      "path": "正文/第50章_求俞二侠一句话.md",
+      "version": "2026-11-23作者单章TXT",
+      "status": "authorized_current",
+      "visible_chars": 2185,
+      "sha256": "7107d5082efb3e1b3b820d4c0d7c08ea6943f375540c3a3148a00f2adff8929c",
+      "normalized_body_sha256": "1804d63ec6172c5d8f6460533857514c715fd1f6fd66a04cd09ef3d30838d2f5"
+    },
+    {
+      "number": 51,
+      "title": "弟妹，昨儿请的可有你",
+      "path": "正文/第51章_弟妹，昨儿请的可有你.md",
+      "version": "2026-11-23作者单章TXT",
+      "status": "authorized_current",
+      "visible_chars": 2297,
+      "sha256": "8f74e1f21d8388ee6efed5a3d974cfb025d01a3cf98d606f130366eb7c6fceeb",
+      "normalized_body_sha256": "9bd22719eb7f1d1fff92c3bd08c05949decf9a7649ff6e90b8b3d89539107554"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "abb21ba425d2aa6ad25462829bf4001fb667ede58b542f9fd36a4d9b62d90b6b"
+    "sha256": "8241afa5c61b070b6e33f0edc0f4e1e11195d5f2acf7258c62f9d373adc01a2c"
   },
-  "content_version": "以正式01—46章为底稿，第36、40、44章按作者确认的系统奖励方案修订。",
+  "content_version": "以含第36、40、44章奖励回填的正式01—46章为底稿，续入第47—51章。",
   "content_authorization": {
-    "date": "2026-11-21",
-    "scope": "作者确认四次结算方案并要求按正式第46章进度修订，正文变更限定为第36、40、44章。",
-    "record": "versions/2026-11-21_第36、40、44章奖励回填记录.md",
-    "base_commit": "abe2f4f47258724241973d81cf367cf9db73904c"
+    "date": "2026-11-23",
+    "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
+    "scope": "作者指定第51章并确认采用第47—50章四份单章TXT，连续归档至第51章。",
+    "source_format": "txt",
+    "sources": [
+      {
+        "number": 47,
+        "name": "第47章_这一掌，我替无忌接了.txt",
+        "sha256": "b2e93a28b210a38e26e8bea0238d1d9bf19a3a6c57bd74a8b8ef005a1e43a3d2"
+      },
+      {
+        "number": 48,
+        "name": "第48章_明日，我给她停马.txt",
+        "sha256": "2dba30469aa8c533808769d473088a1e1c48b2faea7e5edcb5e1945b09d17ffb"
+      },
+      {
+        "number": 49,
+        "name": "第49章_爹刚才是不是写了个字？.txt",
+        "sha256": "1a49d9a805c0519e4480764a85ac28782955afd1ec63d473cc54182924306a63"
+      },
+      {
+        "number": 50,
+        "name": "第50章_求俞二侠一句话.txt",
+        "sha256": "2a6c10b1b5adbbaef376b3557823e489a4dc84100f82acc7d55f6de7bf08e6e4"
+      },
+      {
+        "number": 51,
+        "name": "第51章_弟妹，昨儿请的可有你.txt",
+        "sha256": "4801a47b2b07c5285aaabdfa5bb1ac356dce9a4b7b28f55ac288a8814ab5ac6f"
+      }
+    ]
   }
 }
