@@ -1,9 +1,24 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
   "total_chapters": 51,
   "total_visible_chars": 112701,
-  "combined_sha256": "8241afa5c61b070b6e33f0edc0f4e1e11195d5f2acf7258c62f9d373adc01a2c"
+  "combined_sha256": "8241afa5c61b070b6e33f0edc0f4e1e11195d5f2acf7258c62f9d373adc01a2c",
+  "remote_commit": "fa43461457680f7f1c6c9a5ccfadc274ddb71acf",
+  "content_commit": "fa43461457680f7f1c6c9a5ccfadc274ddb71acf",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-23",
+  "verified_new_chapters": [
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "prior_46_chapters_sha256_unchanged": true,
+  "source_text_verified": true,
+  "remote_check_project": "PASS"
 }
