@@ -1,10 +1,23 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
   "total_chapters": 54,
   "total_visible_chars": 119277,
   "combined_sha256": "0cb5620ca66c00e9a3810f6acaa53de6ca7fe3249b8df794bbbad9098ae1290c",
-  "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6"
+  "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6",
+  "remote_commit": "a59a88be866c990cd67a1f243f771878fc0dfe78",
+  "content_commit": "a59a88be866c990cd67a1f243f771878fc0dfe78",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-24",
+  "verified_new_chapters": [
+    52,
+    53,
+    54
+  ],
+  "prior_51_chapters_sha256_unchanged": true,
+  "source_text_verified": true,
+  "remote_check_project": "PASS"
 }
