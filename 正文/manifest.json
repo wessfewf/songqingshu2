@@ -2,44 +2,19 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-23_第47—51章作者归档版",
+  "current_version": "2026-11-24_百岁寿堂第52—54章",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-23",
-    "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
-    "scope": "作者指定第51章并确认采用第47—50章四份单章TXT，连续归档至第51章。",
+    "date": "2026-11-24",
+    "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
+    "scope": "作者指定百岁寿堂第52—54章合稿归档。",
+    "source_name": "第52—54章_完整正文候选稿.txt",
     "source_format": "txt",
-    "sources": [
-      {
-        "number": 47,
-        "name": "第47章_这一掌，我替无忌接了.txt",
-        "sha256": "b2e93a28b210a38e26e8bea0238d1d9bf19a3a6c57bd74a8b8ef005a1e43a3d2"
-      },
-      {
-        "number": 48,
-        "name": "第48章_明日，我给她停马.txt",
-        "sha256": "2dba30469aa8c533808769d473088a1e1c48b2faea7e5edcb5e1945b09d17ffb"
-      },
-      {
-        "number": 49,
-        "name": "第49章_爹刚才是不是写了个字？.txt",
-        "sha256": "1a49d9a805c0519e4480764a85ac28782955afd1ec63d473cc54182924306a63"
-      },
-      {
-        "number": 50,
-        "name": "第50章_求俞二侠一句话.txt",
-        "sha256": "2a6c10b1b5adbbaef376b3557823e489a4dc84100f82acc7d55f6de7bf08e6e4"
-      },
-      {
-        "number": 51,
-        "name": "第51章_弟妹，昨儿请的可有你.txt",
-        "sha256": "4801a47b2b07c5285aaabdfa5bb1ac356dce9a4b7b28f55ac288a8814ab5ac6f"
-      }
-    ]
+    "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 51,
-  "total_visible_chars": 112701,
+  "last_archived_chapter": 54,
+  "total_visible_chars": 119277,
   "chapters": [
     {
       "number": 1,
@@ -550,45 +525,50 @@
       "visible_chars": 2297,
       "sha256": "8f74e1f21d8388ee6efed5a3d974cfb025d01a3cf98d606f130366eb7c6fceeb",
       "normalized_body_sha256": "9bd22719eb7f1d1fff92c3bd08c05949decf9a7649ff6e90b8b3d89539107554"
+    },
+    {
+      "number": 52,
+      "title": "师父，我回来了",
+      "path": "正文/第52章_师父，我回来了.md",
+      "version": "2026-11-24作者百岁寿堂TXT",
+      "status": "authorized_current",
+      "visible_chars": 2176,
+      "sha256": "cfba70d4f00760f6b9e9477413f72d247cc79323c836e32b9526f05e010011f8",
+      "normalized_body_sha256": "d4eca3ef7e3997d3f99bf7af7a9bbd335e6ee8285951aee88dc4c1ad57135176"
+    },
+    {
+      "number": 53,
+      "title": "我看见我五叔了",
+      "path": "正文/第53章_我看见我五叔了.md",
+      "version": "2026-11-24作者百岁寿堂TXT",
+      "status": "authorized_current",
+      "visible_chars": 2128,
+      "sha256": "ef97b27e429525016de951d3e89cc56787cad0e82ba93e3bd947608606b5c36e",
+      "normalized_body_sha256": "6005a1affefd750a82a125663356e07f1c924950b9a6e45a599d07de0fd895b2"
+    },
+    {
+      "number": 54,
+      "title": "方丈，我知道",
+      "path": "正文/第54章_方丈，我知道.md",
+      "version": "2026-11-24作者百岁寿堂TXT",
+      "status": "authorized_current",
+      "visible_chars": 2272,
+      "sha256": "541f0e769225a4cbc535898c377c7974fd6938c13b7ca45e3c186588b564767b",
+      "normalized_body_sha256": "8d5b916b4b3b33b046306f0e8a8309995c14275542bf3888df020b4f6a099835"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "8241afa5c61b070b6e33f0edc0f4e1e11195d5f2acf7258c62f9d373adc01a2c"
+    "sha256": "0cb5620ca66c00e9a3810f6acaa53de6ca7fe3249b8df794bbbad9098ae1290c"
   },
-  "content_version": "以含第36、40、44章奖励回填的正式01—46章为底稿，续入第47—51章。",
+  "content_version": "沿用正式第01—51章，续入百岁寿堂第52—54章。",
   "content_authorization": {
-    "date": "2026-11-23",
-    "record": "versions/2026-11-23_第47—51章作者单章归档记录.md",
-    "scope": "作者指定第51章并确认采用第47—50章四份单章TXT，连续归档至第51章。",
+    "date": "2026-11-24",
+    "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
+    "scope": "作者指定百岁寿堂第52—54章合稿归档。",
+    "source_name": "第52—54章_完整正文候选稿.txt",
     "source_format": "txt",
-    "sources": [
-      {
-        "number": 47,
-        "name": "第47章_这一掌，我替无忌接了.txt",
-        "sha256": "b2e93a28b210a38e26e8bea0238d1d9bf19a3a6c57bd74a8b8ef005a1e43a3d2"
-      },
-      {
-        "number": 48,
-        "name": "第48章_明日，我给她停马.txt",
-        "sha256": "2dba30469aa8c533808769d473088a1e1c48b2faea7e5edcb5e1945b09d17ffb"
-      },
-      {
-        "number": 49,
-        "name": "第49章_爹刚才是不是写了个字？.txt",
-        "sha256": "1a49d9a805c0519e4480764a85ac28782955afd1ec63d473cc54182924306a63"
-      },
-      {
-        "number": 50,
-        "name": "第50章_求俞二侠一句话.txt",
-        "sha256": "2a6c10b1b5adbbaef376b3557823e489a4dc84100f82acc7d55f6de7bf08e6e4"
-      },
-      {
-        "number": 51,
-        "name": "第51章_弟妹，昨儿请的可有你.txt",
-        "sha256": "4801a47b2b07c5285aaabdfa5bb1ac356dce9a4b7b28f55ac288a8814ab5ac6f"
-      }
-    ]
+    "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6"
   }
 }
