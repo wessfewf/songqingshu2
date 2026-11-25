@@ -1,10 +1,24 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
   "total_chapters": 58,
   "total_visible_chars": 127926,
   "combined_sha256": "bce0308c2ac575a35990dd679b5b33959985c3419934c954fb0dd54704727edd",
-  "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
+  "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640",
+  "remote_commit": "f67da7eb65109c6959c4432fd5a043b10d9c3ffe",
+  "content_commit": "f67da7eb65109c6959c4432fd5a043b10d9c3ffe",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-25",
+  "verified_new_chapters": [
+    55,
+    56,
+    57,
+    58
+  ],
+  "prior_54_chapters_sha256_unchanged": true,
+  "source_text_verified": true,
+  "remote_check_project": "PASS"
 }
