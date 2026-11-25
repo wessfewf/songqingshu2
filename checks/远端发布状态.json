@@ -1,23 +1,10 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "published_verified",
-  "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
-  "total_chapters": 54,
-  "total_visible_chars": 119277,
-  "combined_sha256": "0cb5620ca66c00e9a3810f6acaa53de6ca7fe3249b8df794bbbad9098ae1290c",
-  "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6",
-  "remote_commit": "a59a88be866c990cd67a1f243f771878fc0dfe78",
-  "content_commit": "a59a88be866c990cd67a1f243f771878fc0dfe78",
-  "verified_visibility": "private",
-  "verified_default_branch": "main",
-  "verified_at": "2026-11-24",
-  "verified_new_chapters": [
-    52,
-    53,
-    54
-  ],
-  "prior_51_chapters_sha256_unchanged": true,
-  "source_text_verified": true,
-  "remote_check_project": "PASS"
+  "status": "pending_remote_readback",
+  "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
+  "total_chapters": 58,
+  "total_visible_chars": 127926,
+  "combined_sha256": "bce0308c2ac575a35990dd679b5b33959985c3419934c954fb0dd54704727edd",
+  "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
 }

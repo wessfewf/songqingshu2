@@ -2,19 +2,19 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-24_百岁寿堂第52—54章",
+  "current_version": "2026-11-25_寿堂比武与补寿第55—58章",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-24",
-    "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
-    "scope": "作者指定百岁寿堂第52—54章合稿归档。",
-    "source_name": "第52—54章_完整正文候选稿.txt",
+    "date": "2026-11-25",
+    "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
+    "scope": "作者要求归档更新的正文，取寿堂比武与补寿第55—58章完整正文，与同目录四份单章逐章核对。",
+    "source_name": "第55—58章_完整正文候选稿.txt",
     "source_format": "txt",
-    "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6"
+    "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 54,
-  "total_visible_chars": 119277,
+  "last_archived_chapter": 58,
+  "total_visible_chars": 127926,
   "chapters": [
     {
       "number": 1,
@@ -555,20 +555,60 @@
       "visible_chars": 2272,
       "sha256": "541f0e769225a4cbc535898c377c7974fd6938c13b7ca45e3c186588b564767b",
       "normalized_body_sha256": "8d5b916b4b3b33b046306f0e8a8309995c14275542bf3888df020b4f6a099835"
+    },
+    {
+      "number": 55,
+      "title": "我回来亲口告诉你",
+      "path": "正文/第55章_我回来亲口告诉你.md",
+      "version": "2026-11-25作者寿堂比武与补寿TXT",
+      "status": "authorized_current",
+      "visible_chars": 2059,
+      "sha256": "09bdfdd13d6219f46f994072b4b955a74fcb7a29fbe6205f7207267426a83b0f",
+      "normalized_body_sha256": "fa3db3b027e5fd95629ca0902b3acee8351c88042ee1b4491afefe26b6707506"
+    },
+    {
+      "number": 56,
+      "title": "三哥在他身后",
+      "path": "正文/第56章_三哥在他身后.md",
+      "version": "2026-11-25作者寿堂比武与补寿TXT",
+      "status": "authorized_current",
+      "visible_chars": 2084,
+      "sha256": "b049efe3e82c19283415e6ae096314fdc4be306db35a73f61fc35508ade45c9f",
+      "normalized_body_sha256": "81a5bc63ef8b62b7fc99268124b031b354720ed8abef02c66256a01cb167dc1e"
+    },
+    {
+      "number": 57,
+      "title": "末后这半招，老衲没接住",
+      "path": "正文/第57章_末后这半招，老衲没接住.md",
+      "version": "2026-11-25作者寿堂比武与补寿TXT",
+      "status": "authorized_current",
+      "visible_chars": 2268,
+      "sha256": "34ea7d7a933de65cb368b3e8aca29fa553bc64df4684bdc5798bb23dd2794058",
+      "normalized_body_sha256": "6aebed69d485575bb80d78156459f8629aca9c1a94426df4184ddf4737e99ce5"
+    },
+    {
+      "number": 58,
+      "title": "你也过来，菜都要凉了",
+      "path": "正文/第58章_你也过来，菜都要凉了.md",
+      "version": "2026-11-25作者寿堂比武与补寿TXT",
+      "status": "authorized_current",
+      "visible_chars": 2238,
+      "sha256": "cd3699a2db5fcc2dd0db978889bb5e41dd5a441d84d430edcf4b0fb4c318816d",
+      "normalized_body_sha256": "1d84a8e0be274df6cd17c9b4457082e0063b99930a10cadde4dcdf6e7b1f9e03"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "0cb5620ca66c00e9a3810f6acaa53de6ca7fe3249b8df794bbbad9098ae1290c"
+    "sha256": "bce0308c2ac575a35990dd679b5b33959985c3419934c954fb0dd54704727edd"
   },
-  "content_version": "沿用正式第01—51章，续入百岁寿堂第52—54章。",
+  "content_version": "正式第01—54章续入第55—58章。",
   "content_authorization": {
-    "date": "2026-11-24",
-    "record": "versions/2026-11-24_第52—54章百岁寿堂归档记录.md",
-    "scope": "作者指定百岁寿堂第52—54章合稿归档。",
-    "source_name": "第52—54章_完整正文候选稿.txt",
+    "date": "2026-11-25",
+    "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
+    "scope": "作者要求归档更新的正文，取寿堂比武与补寿第55—58章完整正文，与同目录四份单章逐章核对。",
+    "source_name": "第55—58章_完整正文候选稿.txt",
     "source_format": "txt",
-    "source_sha256": "f4b28d299c0c806990867a6668cdeed91f457a72983fe9ecdfd99e7075ebdbd6"
+    "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
   }
 }
