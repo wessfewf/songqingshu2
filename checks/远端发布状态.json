@@ -1,9 +1,26 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-28_第51章修订及第59—63章归档记录.md",
   "total_chapters": 63,
   "total_visible_chars": 138623,
-  "combined_sha256": "dd5da6db6a542ee86dbb79a041cb2f7bb9a32e94562847657c2f5bd8e04a257b"
+  "combined_sha256": "dd5da6db6a542ee86dbb79a041cb2f7bb9a32e94562847657c2f5bd8e04a257b",
+  "content_commit": "e30dc588f196ebe2b88dac1f8fd1b203863a2512",
+  "remote_commit": "e30dc588f196ebe2b88dac1f8fd1b203863a2512",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-28",
+  "verified_new_chapters": [
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "verified_revised_chapters": [
+    51
+  ],
+  "source_text_verified": true,
+  "remote_check_project": "PASS"
 }
