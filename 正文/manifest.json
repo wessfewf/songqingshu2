@@ -2,19 +2,51 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-25_寿堂比武与补寿第55—58章",
+  "current_version": "2026-11-28_第51章回填及第59—63章",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-25",
-    "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
-    "scope": "作者要求归档更新的正文，取寿堂比武与补寿第55—58章完整正文，与同目录四份单章逐章核对。",
-    "source_name": "第55—58章_完整正文候选稿.txt",
+    "date": "2026-11-28",
+    "record": "versions/2026-11-28_第51章修订及第59—63章归档记录.md",
+    "scope": "作者指定归档所有新的正文。第51章采用更新的同名单章，第59—63章采用汉水相逢、蝶谷医毒两批合稿及相符单章。",
     "source_format": "txt",
-    "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
+    "sources": [
+      {
+        "file": "第51章_弟妹，昨儿请的可有你.txt",
+        "sha256": "0ca528be061cb855e91d7fdfd51ea9c5be5fa7c69e685827989ce9d6d0eb4e48"
+      },
+      {
+        "file": "第59章_下游还有船.txt",
+        "sha256": "0360a840c57ea101f72cc052effde9bfacd3547a9d89a212f34aaef63d8d9284"
+      },
+      {
+        "file": "第60章_你给我引路，我送你去.txt",
+        "sha256": "c76f3d15687bf1eb3cfed6983487f40c0ca490b54c9abbd2b87dc263f75a3256"
+      },
+      {
+        "file": "第61章_那扇窗开了一夜.txt",
+        "sha256": "08a43f54e5fbe677de645fb8128cf89052180f01d91571d4bde1f6d4fde34db5"
+      },
+      {
+        "file": "第62章_那声“胡先生”喊错了.txt",
+        "sha256": "5dc569a5a61a09b1ee25b51fd782fdf1e385a18760bc15de671bdf4c057a944d"
+      },
+      {
+        "file": "第63章_金花婆婆停了杖.txt",
+        "sha256": "f43b6bb7fb872e1bdfa13242313fee8520df151780787631bb7e86ac26e70afb"
+      },
+      {
+        "file": "第59—60章_完整正文候选稿.txt",
+        "sha256": "7ef0ccf7e6e5bff8570c39d688dfa98e33c81a9707e166fda5664b57a6adbe9f"
+      },
+      {
+        "file": "第61—63章_完整正文候选稿.txt",
+        "sha256": "a6cfd6e0196c1ee5831188e90a1d1c08f8b952bb90ddacb914f4a71cfbc68e81"
+      }
+    ]
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 58,
-  "total_visible_chars": 127926,
+  "last_archived_chapter": 63,
+  "total_visible_chars": 138623,
   "chapters": [
     {
       "number": 1,
@@ -520,11 +552,11 @@
       "number": 51,
       "title": "弟妹，昨儿请的可有你",
       "path": "正文/第51章_弟妹，昨儿请的可有你.md",
-      "version": "2026-11-23作者单章TXT",
+      "version": "2026-11-28作者TXT归档",
       "status": "authorized_current",
-      "visible_chars": 2297,
-      "sha256": "8f74e1f21d8388ee6efed5a3d974cfb025d01a3cf98d606f130366eb7c6fceeb",
-      "normalized_body_sha256": "9bd22719eb7f1d1fff92c3bd08c05949decf9a7649ff6e90b8b3d89539107554"
+      "visible_chars": 2290,
+      "sha256": "0da51be94bc4435cbd1d36e439dab771217b218c4a01caaeb56d117d5666638b",
+      "normalized_body_sha256": "823b1236b4b3b20d7e4b576e8d834f83cad39b1a7dcfd60ff14718fd46f81e7c"
     },
     {
       "number": 52,
@@ -595,20 +627,102 @@
       "visible_chars": 2238,
       "sha256": "cd3699a2db5fcc2dd0db978889bb5e41dd5a441d84d430edcf4b0fb4c318816d",
       "normalized_body_sha256": "1d84a8e0be274df6cd17c9b4457082e0063b99930a10cadde4dcdf6e7b1f9e03"
+    },
+    {
+      "number": 59,
+      "title": "下游还有船",
+      "path": "正文/第59章_下游还有船.md",
+      "version": "2026-11-28作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2087,
+      "sha256": "cc9863c553a001d818b9bf57d64ad77a941c68dfec5b5d009a3804d1393757e2",
+      "normalized_body_sha256": "4007a2936fff3267ed895818614263505cddecca38b24cd5d12c949603075d69"
+    },
+    {
+      "number": 60,
+      "title": "你给我引路，我送你去",
+      "path": "正文/第60章_你给我引路，我送你去.md",
+      "version": "2026-11-28作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2019,
+      "sha256": "7df47f1e3c717062e8024de276bb390c52a4fb72bac06dcc98bbed9d990cbd5e",
+      "normalized_body_sha256": "642d2f356403932de191c6cae81eddc32bb48d465d245cf30fa73a5b4ba01384"
+    },
+    {
+      "number": 61,
+      "title": "那扇窗开了一夜",
+      "path": "正文/第61章_那扇窗开了一夜.md",
+      "version": "2026-11-28作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2236,
+      "sha256": "bf0d2904277237d56ed3d94d3aed5e203da617c322d7eacd7d3dc838fb5bd235",
+      "normalized_body_sha256": "2ebd451f305d7fdbb846bc23b03891d35ed39ba1b222776a09afb0fbe8cc3288"
+    },
+    {
+      "number": 62,
+      "title": "那声“胡先生”喊错了",
+      "path": "正文/第62章_那声“胡先生”喊错了.md",
+      "version": "2026-11-28作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2067,
+      "sha256": "0854927c746ebf36516869273e570bbfe7daa4ea3fe3d549ba7dd34aaa9031ec",
+      "normalized_body_sha256": "84519b5a184d3aeb8ca54337a2bbaad68512c185beadf3750df4d73e88797792"
+    },
+    {
+      "number": 63,
+      "title": "金花婆婆停了杖",
+      "path": "正文/第63章_金花婆婆停了杖.md",
+      "version": "2026-11-28作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2295,
+      "sha256": "190598d249c2fe4761a6c3fb9c9635ce2f9d90e56fbb3702e0824eb887e32e5e",
+      "normalized_body_sha256": "2b9d8ffe20da4f697ad82f0dc479c4db63242afa8ba594e5eadb5924a1d2e0c8"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "bce0308c2ac575a35990dd679b5b33959985c3419934c954fb0dd54704727edd"
+    "sha256": "dd5da6db6a542ee86dbb79a041cb2f7bb9a32e94562847657c2f5bd8e04a257b"
   },
-  "content_version": "正式第01—54章续入第55—58章。",
+  "content_version": "在正式第01—58章基础上更新第51章，续入第59—63章。",
   "content_authorization": {
-    "date": "2026-11-25",
-    "record": "versions/2026-11-25_第55—58章寿堂比武与补寿归档记录.md",
-    "scope": "作者要求归档更新的正文，取寿堂比武与补寿第55—58章完整正文，与同目录四份单章逐章核对。",
-    "source_name": "第55—58章_完整正文候选稿.txt",
+    "date": "2026-11-28",
+    "record": "versions/2026-11-28_第51章修订及第59—63章归档记录.md",
+    "scope": "作者指定归档所有新的正文。第51章采用更新的同名单章，第59—63章采用汉水相逢、蝶谷医毒两批合稿及相符单章。",
     "source_format": "txt",
-    "source_sha256": "4f5632c69a939e5eed969bbfac2ba2e0c4f2cfb2292cdbcd9d05b0ccca6b0640"
+    "sources": [
+      {
+        "file": "第51章_弟妹，昨儿请的可有你.txt",
+        "sha256": "0ca528be061cb855e91d7fdfd51ea9c5be5fa7c69e685827989ce9d6d0eb4e48"
+      },
+      {
+        "file": "第59章_下游还有船.txt",
+        "sha256": "0360a840c57ea101f72cc052effde9bfacd3547a9d89a212f34aaef63d8d9284"
+      },
+      {
+        "file": "第60章_你给我引路，我送你去.txt",
+        "sha256": "c76f3d15687bf1eb3cfed6983487f40c0ca490b54c9abbd2b87dc263f75a3256"
+      },
+      {
+        "file": "第61章_那扇窗开了一夜.txt",
+        "sha256": "08a43f54e5fbe677de645fb8128cf89052180f01d91571d4bde1f6d4fde34db5"
+      },
+      {
+        "file": "第62章_那声“胡先生”喊错了.txt",
+        "sha256": "5dc569a5a61a09b1ee25b51fd782fdf1e385a18760bc15de671bdf4c057a944d"
+      },
+      {
+        "file": "第63章_金花婆婆停了杖.txt",
+        "sha256": "f43b6bb7fb872e1bdfa13242313fee8520df151780787631bb7e86ac26e70afb"
+      },
+      {
+        "file": "第59—60章_完整正文候选稿.txt",
+        "sha256": "7ef0ccf7e6e5bff8570c39d688dfa98e33c81a9707e166fda5664b57a6adbe9f"
+      },
+      {
+        "file": "第61—63章_完整正文候选稿.txt",
+        "sha256": "a6cfd6e0196c1ee5831188e90a1d1c08f8b952bb90ddacb914f4a71cfbc68e81"
+      }
+    ]
   }
 }
