@@ -1,9 +1,24 @@
 {
   "target": "wessfewf/songqingshu2",
   "required_visibility": "private",
-  "status": "pending_remote_readback",
+  "status": "published_verified",
   "record": "versions/2026-11-29_第64—68章芷若择师与均州三河船行归档记录.md",
   "total_chapters": 68,
   "total_visible_chars": 149476,
-  "combined_sha256": "a75536ca8838e531bd7da508ba810e9a888e8e26861b4c1afe9129ac40fc3941"
+  "combined_sha256": "a75536ca8838e531bd7da508ba810e9a888e8e26861b4c1afe9129ac40fc3941",
+  "content_commit": "c229f5e971c17652cd844e38cf4df1a535357cdb",
+  "remote_commit": "c229f5e971c17652cd844e38cf4df1a535357cdb",
+  "verified_visibility": "private",
+  "verified_default_branch": "main",
+  "verified_at": "2026-11-29",
+  "verified_new_chapters": [
+    64,
+    65,
+    66,
+    67,
+    68
+  ],
+  "prior_63_chapters_sha256_unchanged": true,
+  "source_text_verified": true,
+  "remote_check_project": "PASS"
 }
