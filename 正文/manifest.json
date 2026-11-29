@@ -2,51 +2,47 @@
   "schema_version": 1,
   "project": "wessfewf/songqingshu2",
   "edition": "rewrite",
-  "current_version": "2026-11-28_第51章回填及第59—63章",
+  "current_version": "2026-11-29_第64—68章",
   "archive_status": "authorized_current",
   "authorization": {
-    "date": "2026-11-28",
-    "record": "versions/2026-11-28_第51章修订及第59—63章归档记录.md",
-    "scope": "作者指定归档所有新的正文。第51章采用更新的同名单章，第59—63章采用汉水相逢、蝶谷医毒两批合稿及相符单章。",
+    "date": "2026-11-29",
+    "record": "versions/2026-11-29_第64—68章芷若择师与均州三河船行归档记录.md",
+    "scope": "归档交稿目录最新两批正文，第64—68章合稿与对应单章逐章一致。",
     "source_format": "txt",
     "sources": [
       {
-        "file": "第51章_弟妹，昨儿请的可有你.txt",
-        "sha256": "0ca528be061cb855e91d7fdfd51ea9c5be5fa7c69e685827989ce9d6d0eb4e48"
+        "file": "第64章_汉水上差的那几寸.txt",
+        "sha256": "0ab2fcd440ae85f26d8dbce827b4958e619f9fb5621bf1a8bc21d2e7bc9fb9df"
       },
       {
-        "file": "第59章_下游还有船.txt",
-        "sha256": "0360a840c57ea101f72cc052effde9bfacd3547a9d89a212f34aaef63d8d9284"
+        "file": "第65章_纪姨，我想拜您做师父.txt",
+        "sha256": "9e6fd4dd67a424e4b9a0420f14cfca6e32c71b2af65eb29c9795a6c20fe28275"
       },
       {
-        "file": "第60章_你给我引路，我送你去.txt",
-        "sha256": "c76f3d15687bf1eb3cfed6983487f40c0ca490b54c9abbd2b87dc263f75a3256"
+        "file": "第66章_扶我起来的是彭和尚.txt",
+        "sha256": "3eea78a4ad7e880bcce4d77f0115c3f754f83f24310a48ee6da7dedbe6212583"
       },
       {
-        "file": "第61章_那扇窗开了一夜.txt",
-        "sha256": "08a43f54e5fbe677de645fb8128cf89052180f01d91571d4bde1f6d4fde34db5"
+        "file": "第67章_等会上船，我走你右边.txt",
+        "sha256": "b078f3e3b03df44493635c8033b43fca1295940855d5113ae9aad0c8558bf638"
       },
       {
-        "file": "第62章_那声“胡先生”喊错了.txt",
-        "sha256": "5dc569a5a61a09b1ee25b51fd782fdf1e385a18760bc15de671bdf4c057a944d"
+        "file": "第68章_成昆的霹雳拳.txt",
+        "sha256": "b78e06ecb2c5802ddd5ea662cfea8c2f27d5fa1ede8f3a1edeb8ccb7bc85275f"
       },
       {
-        "file": "第63章_金花婆婆停了杖.txt",
-        "sha256": "f43b6bb7fb872e1bdfa13242313fee8520df151780787631bb7e86ac26e70afb"
+        "file": "第64—65章_完整正文候选稿.txt",
+        "sha256": "a33e160e3ad84568fbc100c2ca994218670600472e60a61730faec3c7e39b58f"
       },
       {
-        "file": "第59—60章_完整正文候选稿.txt",
-        "sha256": "7ef0ccf7e6e5bff8570c39d688dfa98e33c81a9707e166fda5664b57a6adbe9f"
-      },
-      {
-        "file": "第61—63章_完整正文候选稿.txt",
-        "sha256": "a6cfd6e0196c1ee5831188e90a1d1c08f8b952bb90ddacb914f4a71cfbc68e81"
+        "file": "第66—68章_完整正文候选稿.txt",
+        "sha256": "03bb7cefde1646eb362d88548ff631e6bfdb71ea86ec7805c821cce51984621c"
       }
     ]
   },
   "counting_rule": "去章节标题和全部空白，保留汉字、字母、数字、标点及系统方括号；正文无其他Markdown格式标记。",
-  "last_archived_chapter": 63,
-  "total_visible_chars": 138623,
+  "last_archived_chapter": 68,
+  "total_visible_chars": 149476,
   "chapters": [
     {
       "number": 1,
@@ -677,51 +673,97 @@
       "visible_chars": 2295,
       "sha256": "190598d249c2fe4761a6c3fb9c9635ce2f9d90e56fbb3702e0824eb887e32e5e",
       "normalized_body_sha256": "2b9d8ffe20da4f697ad82f0dc479c4db63242afa8ba594e5eadb5924a1d2e0c8"
+    },
+    {
+      "number": 64,
+      "title": "汉水上差的那几寸",
+      "path": "正文/第64章_汉水上差的那几寸.md",
+      "version": "2026-11-29作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2137,
+      "sha256": "aa201a21a6a6a66685a6ad35cb9714c2317d56fe83038a0e146bd821cf7d5779",
+      "normalized_body_sha256": "e1999db32eaead7a08647adf0dca184f6ac6abcb364f9bbdc0803af9a8d7f402"
+    },
+    {
+      "number": 65,
+      "title": "纪姨，我想拜您做师父",
+      "path": "正文/第65章_纪姨，我想拜您做师父.md",
+      "version": "2026-11-29作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2192,
+      "sha256": "783a849fa6b0a987865ae978cba39c1ddb1ddca69568b39e3c8d1eff1da3d4ad",
+      "normalized_body_sha256": "8e005a05e564a4d04bbe6b40df21d15c791c053a7ec7901a02342edaa934a333"
+    },
+    {
+      "number": 66,
+      "title": "扶我起来的是彭和尚",
+      "path": "正文/第66章_扶我起来的是彭和尚.md",
+      "version": "2026-11-29作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2145,
+      "sha256": "f71e72dd674df82af926c4a7bf4ddd605fc6b377aef0dd1ab75606d996b9d3a7",
+      "normalized_body_sha256": "bb178dbb0f3fcd9d48338e6782a9660b4f643af9ab062405f6050efb1c1fa8ef"
+    },
+    {
+      "number": 67,
+      "title": "等会上船，我走你右边",
+      "path": "正文/第67章_等会上船，我走你右边.md",
+      "version": "2026-11-29作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2085,
+      "sha256": "63de702aa3ee65a758d5f9ee2230039bbf7e477e8ec6e7858428a8c99f1ff2af",
+      "normalized_body_sha256": "1440a6885c7115afc0a47c975a08ba72ce66e6b7c95d80cd763904663dbbe77c"
+    },
+    {
+      "number": 68,
+      "title": "成昆的霹雳拳",
+      "path": "正文/第68章_成昆的霹雳拳.md",
+      "version": "2026-11-29作者TXT归档",
+      "status": "authorized_current",
+      "visible_chars": 2294,
+      "sha256": "10c405599f0f5987b97691d9324b650e918eb9975a17e317bd1406c981b331e5",
+      "normalized_body_sha256": "0b578b0e8cb8ae67ef717cc14ebebffc8b34b5a5f3cf08242d245a52e428435d"
     }
   ],
   "combined": {
     "path": "汇编/当前正文.md",
     "derived": true,
-    "sha256": "dd5da6db6a542ee86dbb79a041cb2f7bb9a32e94562847657c2f5bd8e04a257b"
+    "sha256": "a75536ca8838e531bd7da508ba810e9a888e8e26861b4c1afe9129ac40fc3941"
   },
-  "content_version": "在正式第01—58章基础上更新第51章，续入第59—63章。",
+  "content_version": "沿用正式第01—63章，续入芷若择师与均州三河船行两批正文。",
   "content_authorization": {
-    "date": "2026-11-28",
-    "record": "versions/2026-11-28_第51章修订及第59—63章归档记录.md",
-    "scope": "作者指定归档所有新的正文。第51章采用更新的同名单章，第59—63章采用汉水相逢、蝶谷医毒两批合稿及相符单章。",
+    "date": "2026-11-29",
+    "record": "versions/2026-11-29_第64—68章芷若择师与均州三河船行归档记录.md",
+    "scope": "归档交稿目录最新两批正文，第64—68章合稿与对应单章逐章一致。",
     "source_format": "txt",
     "sources": [
       {
-        "file": "第51章_弟妹，昨儿请的可有你.txt",
-        "sha256": "0ca528be061cb855e91d7fdfd51ea9c5be5fa7c69e685827989ce9d6d0eb4e48"
+        "file": "第64章_汉水上差的那几寸.txt",
+        "sha256": "0ab2fcd440ae85f26d8dbce827b4958e619f9fb5621bf1a8bc21d2e7bc9fb9df"
       },
       {
-        "file": "第59章_下游还有船.txt",
-        "sha256": "0360a840c57ea101f72cc052effde9bfacd3547a9d89a212f34aaef63d8d9284"
+        "file": "第65章_纪姨，我想拜您做师父.txt",
+        "sha256": "9e6fd4dd67a424e4b9a0420f14cfca6e32c71b2af65eb29c9795a6c20fe28275"
       },
       {
-        "file": "第60章_你给我引路，我送你去.txt",
-        "sha256": "c76f3d15687bf1eb3cfed6983487f40c0ca490b54c9abbd2b87dc263f75a3256"
+        "file": "第66章_扶我起来的是彭和尚.txt",
+        "sha256": "3eea78a4ad7e880bcce4d77f0115c3f754f83f24310a48ee6da7dedbe6212583"
       },
       {
-        "file": "第61章_那扇窗开了一夜.txt",
-        "sha256": "08a43f54e5fbe677de645fb8128cf89052180f01d91571d4bde1f6d4fde34db5"
+        "file": "第67章_等会上船，我走你右边.txt",
+        "sha256": "b078f3e3b03df44493635c8033b43fca1295940855d5113ae9aad0c8558bf638"
       },
       {
-        "file": "第62章_那声“胡先生”喊错了.txt",
-        "sha256": "5dc569a5a61a09b1ee25b51fd782fdf1e385a18760bc15de671bdf4c057a944d"
+        "file": "第68章_成昆的霹雳拳.txt",
+        "sha256": "b78e06ecb2c5802ddd5ea662cfea8c2f27d5fa1ede8f3a1edeb8ccb7bc85275f"
       },
       {
-        "file": "第63章_金花婆婆停了杖.txt",
-        "sha256": "f43b6bb7fb872e1bdfa13242313fee8520df151780787631bb7e86ac26e70afb"
+        "file": "第64—65章_完整正文候选稿.txt",
+        "sha256": "a33e160e3ad84568fbc100c2ca994218670600472e60a61730faec3c7e39b58f"
       },
       {
-        "file": "第59—60章_完整正文候选稿.txt",
-        "sha256": "7ef0ccf7e6e5bff8570c39d688dfa98e33c81a9707e166fda5664b57a6adbe9f"
-      },
-      {
-        "file": "第61—63章_完整正文候选稿.txt",
-        "sha256": "a6cfd6e0196c1ee5831188e90a1d1c08f8b952bb90ddacb914f4a71cfbc68e81"
+        "file": "第66—68章_完整正文候选稿.txt",
+        "sha256": "03bb7cefde1646eb362d88548ff631e6bfdb71ea86ec7805c821cce51984621c"
       }
     ]
   }
